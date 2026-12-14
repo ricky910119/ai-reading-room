@@ -1,0 +1,10 @@
+.DS_Store
+*.log
+*.tgz
+*.zip
+node_modules/
+.env*
+!.env.example
+.wrangler/
+.tmp/
+*.tmp
