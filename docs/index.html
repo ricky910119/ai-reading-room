@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#fbfbf8">
+  <title>Folio · AI Reading Room</title>
+  <link rel="icon" href="./mark.svg">
+  <link rel="preload" href="./fonts/Fraunces_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="./fonts/Lora_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./landscape.js" defer></script>
+  <script src="./reader.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to reading</a>
+  <header class="mast">
+    <div class="container head">
+      <a href="./" class="brand" aria-label="Folio, latest AI reading"><img src="./mark.svg" alt="" width="41" height="38"><b>Folio</b><span>AI Reading Room</span></a>
+      <nav aria-label="Pages" class="tabs">
+        <a id="reading" href="#reading"><i data-icon="book"></i>Reading</a>
+        <a id="vocabulary" href="#vocabulary"><i data-icon="layers"></i>Vocabulary</a>
+      </nav>
+      <div class="utils">
+        <div class="calendar-wrap">
+          <button type="button" class="date-btn" id="show-calendar" aria-expanded="false" aria-controls="calendar"><i data-icon="calendar"></i><span id="date-label">Editions</span><i data-icon="chevron"></i></button>
+          <section id="calendar" hidden aria-label="Select an edition"></section>
+        </div>
+        <button id="theme" class="square" aria-label="Dark mode" title="Dark mode"><i data-icon="moon"></i></button>
+      </div>
+    </div>
+  </header>
+  <main class="container layout" id="layout">
+    <aside aria-label="Daily articles" id="side"></aside>
+    <div id="content" tabindex="-1">
+      <p class="loading" role="status">Opening your reading room…</p>
+      <noscript>Enable JavaScript to choose a date and read the articles.</noscript>
+    </div>
+  </main>
+  <footer class="container colophon">
+    <details>
+      <summary>About Folio &amp; sources</summary>
+      <p>Folio is an independent English reading project. Each brief links to its source and lists the source date. Choose an edition by its reading date in the calendar.</p>
+      <p>These AI-assisted summaries, Traditional Chinese translations and vocabulary notes are for language practice. The translations follow the summaries. See the linked sources for original research, full results and corrections.</p>
+      <p>Reading progress stays in this browser. Illustrations are drawn locally. Font licenses for <a href="./fonts/dm-sans-OFL.txt">DM Sans</a>, <a href="./fonts/fraunces-OFL.txt">Fraunces</a> and <a href="./fonts/lora-OFL.txt">Lora</a> are included.</p>
+    </details>
+  </footer>
+  <dialog class="lookup" id="lookup" aria-labelledby="term"></dialog>
+  <output role="status" id="status" class="sr-only"></output>
+</body>
+</html>
