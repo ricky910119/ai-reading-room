@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-06",
+  "articles": [
+    {
+      "title": "CellGemma Predicts How Cells May Respond to Treatments",
+      "zhTitle": "CellGemma 預測細胞對治療可能產生的反應",
+      "topic": "Cell Biology",
+      "source": "Google DeepMind",
+      "published": "2026-12-01",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "paragraphs": [
+        [
+          ["Google DeepMind introduced CellGemma, an open biological foundation model that estimates the effects of candidate treatments on human cells.", "Google DeepMind 推出開放式生物學基礎模型 CellGemma，用來預測候選療法對人體細胞的影響。"],
+          ["Instead of testing every possible drug and gene target in a laboratory, researchers can use the model to run virtual screens and identify the most promising experiments to test first.", "研究人員可以先用模型進行虛擬篩選，找出最值得優先做的實驗，省去在實驗室逐一測試所有可能藥物與基因標的的工夫。"]
+        ],
+        [
+          ["The project focuses on transcriptional responses: changes in gene activity inside a cell after a chemical, genetic, or immune-system intervention.", "這項計畫聚焦於轉錄反應，也就是透過化學、基因或免疫系統等途徑介入後，細胞內基因活性出現的變化。"],
+          ["DeepMind says it used CellGemma to run more than one million virtual simulations across nearly 20,000 human genes and 15,000 drugs.", "DeepMind 表示，團隊用 CellGemma 進行了超過 100 萬次虛擬模擬，涵蓋近 2 萬個人類基因和 1 萬 5 千種藥物。"],
+          ["The goal was to identify ways to increase GPNMB expression on tumor cells, potentially making resistant tumors more vulnerable to CAR T immunotherapy.", "研究目標是找出提高腫瘤細胞表面 GPNMB 表現量的方法，讓原本具有抗性的腫瘤有機會對 CAR T 細胞免疫療法更敏感。"]
+        ],
+        [
+          ["The most meaningful part of the announcement is that the researchers report laboratory verification with academic collaborators.", "這份公告中最具意義的一點，是研究人員表示，他們與學術界的合作夥伴一起在實驗室進行了驗證。"],
+          ["This is stronger evidence than a benchmark result alone, because it tests whether a model’s predictions correspond to real cellular behavior.", "這比單看基準測試結果更有說服力，因為實驗能檢驗模型的預測是否與細胞的實際行為相符。"]
+        ],
+        [
+          ["Still, CellGemma is a research tool, not a clinical system.", "不過，CellGemma 是研究工具，並非臨床系統。"],
+          ["A prediction about cells in a dataset cannot establish that a treatment will be safe or effective in people.", "根據資料集中的細胞資料做出的預測，無法證明某種療法用在人體上是否安全或有效。"],
+          ["Drug development also requires work on toxicity, delivery, dosage, animal studies, and clinical trials.", "藥物開發還需要研究毒性、藥物遞送方式和劑量，並進行動物實驗與臨床試驗。"],
+          ["The model can help prioritize research, but it does not replace biological experiments or medical judgment.", "這個模型能協助研究人員排定研究的優先順序，但無法取代生物實驗或醫學專業判斷。"]
+        ]
+      ],
+      "words": [
+        ["candidate", "adj.", "Being considered for possible use or selection.", "候選的，尚待評估的"],
+        ["intervention", "n.", "An action taken to change a process or its outcome.", "介入，干預措施"],
+        ["vulnerable", "adj.", "Easily affected or harmed by something.", "易受影響的，易受傷害的"],
+        ["correspond to", "phr. v.", "To match or agree with something.", "與……相符"],
+        ["prioritize", "v.", "To decide which things deserve attention first.", "排定優先順序"]
+      ]
+    },
+    {
+      "title": "Claude Moves Into Customer Data Centers Through AWS AI Factories",
+      "zhTitle": "Claude 透過 AWS AI Factories 進駐客戶自家資料中心",
+      "topic": "AI Infrastructure",
+      "source": "Anthropic",
+      "published": "2026-12-02",
+      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "paragraphs": [
+        [
+          ["Anthropic announced that eligible customers can run Claude in their own data centers using AWS AI Factories, with AWS building and operating the infrastructure for inference.", "Anthropic 宣布，符合條件的客戶可透過 AWS AI Factories 在自家資料中心執行 Claude，由 AWS 建置並營運推論所需的基礎設施。"],
+          ["Inference is the stage where a trained model receives an input and produces an answer, summary, code suggestion, or other output.", "推論是指訓練完成的模型收到輸入後，產生答案、摘要、程式碼建議或其他輸出內容的階段。"]
+        ],
+        [
+          ["This matters for organizations with strict requirements around data sovereignty, security, or regulation.", "對資料主權、資安或法規遵循有嚴格要求的機構來說，這一點很重要。"],
+          ["In many normal cloud deployments, prompts and outputs travel to a provider’s remote infrastructure.", "在許多常見的雲端部署方式中，提示詞與輸出內容都會傳送至服務供應商的遠端基礎設施。"],
+          ["Under the new arrangement, Anthropic says that Claude is served through Amazon Bedrock on AI infrastructure located in the customer’s own facility, allowing inputs and outputs to remain on premises.", "Anthropic 表示，採用新方案後，客戶可透過 Amazon Bedrock 使用在自家機房 AI 基礎設施上運行的 Claude，讓輸入和輸出內容都留在機房內。"]
+        ],
+        [
+          ["The announcement reflects a larger enterprise trend: companies want advanced models, but some cannot move sensitive data outside tightly controlled environments.", "這項公告反映出企業界的普遍趨勢，許多企業都想使用先進模型，但有些企業不能將敏感資料移出管控嚴格的環境。"],
+          ["Financial institutions, governments, healthcare organizations, and critical-infrastructure operators are common examples.", "金融機構、政府部門、醫療機構和關鍵基礎設施的營運單位，都是常見的例子。"]
+        ],
+        [
+          ["Running a frontier model locally does not automatically make a system secure.", "即使在自家環境執行最先進的模型，也無法保證系統安全。"],
+          ["Organizations still need to manage identity controls, prompt-injection risks, internal permissions, audit logs, data retention, and model outputs.", "各機構仍須管理身分驗證與存取控制、提示詞注入風險、內部權限、稽核紀錄、資料留存和模型輸出。"],
+          ["It can also be expensive to operate specialized AI hardware.", "運作專用 AI 硬體的費用也可能相當高。"],
+          ["The new option broadens where Claude can be deployed, but it does not remove the governance work required to use an AI system responsibly.", "這個新選項讓 Claude 能部署在更多地方，但要負責任地使用 AI 系統，該做的治理工作依然不能少。"]
+        ]
+      ],
+      "words": [
+        ["inference", "n.", "The process of using a trained model to produce an output.", "推論，指訓練好的模型根據輸入產生結果的過程"],
+        ["data sovereignty", "n.", "The principle that data is subject to the laws of the jurisdiction that governs it.", "資料主權，指資料受所屬司法管轄區的法律規範"],
+        ["on premises", "adv. phr.", "At an organization’s own physical location.", "在機構自有的場所或機房內"],
+        ["data retention", "n.", "The practice of keeping stored information for a period of time.", "資料留存"],
+        ["governance", "n.", "The rules and processes used to direct and oversee an activity.", "治理，管理與監督的制度和流程"]
+      ]
+    },
+    {
+      "title": "Chronos-3 Lets Users Steer Forecasts With Natural Language",
+      "zhTitle": "Chronos-3 讓使用者用自然語言引導預測",
+      "topic": "Forecasting",
+      "source": "Amazon Science",
+      "published": "2026-12-04",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "paragraphs": [
+        [
+          ["Amazon Science released Chronos-3, a family of time-series forecasting models that can use natural-language instructions alongside numerical history.", "Amazon Science 推出 Chronos-3 系列時間序列預測模型，可同時參考自然語言指令和歷史數據。"],
+          ["Time-series forecasting predicts how a quantity may change over time, such as product demand, electricity consumption, traffic, or inventory needs.", "時間序列預測用來推估某個數量隨時間可能出現的變化，例如產品需求量、用電量、交通流量或庫存需求。"]
+        ],
+        [
+          ["Traditional forecasting systems learn mainly from historical numbers.", "傳統預測系統主要從過去的數據中學習。"],
+          ["That can be a problem when an unusual event is coming, such as a store opening on a new day, a planned promotion, a supply disruption, or a major holiday.", "碰到即將發生的特殊情況，這種做法就可能出問題，例如商店新增營業日、即將舉辦促銷活動、供應中斷或重要節日將至。"],
+          ["Chronos-3 can use written context to steer its forecast.", "Chronos-3 可以根據文字提供的背景資訊調整預測。"],
+          ["In Amazon’s simulated supermarket example, a note about full trading on Saturdays and expected sales patterns helped the model adjust its predictions.", "在 Amazon 的超市模擬案例中，週六全面營業與預期銷售模式的文字說明，協助模型調整了預測。"]
+        ],
+        [
+          ["Chronos-3 can also forecast aggregate demand over a period, such as the total number of items a store will sell next week.", "Chronos-3 也能預測一段期間的總需求，例如一家店下週的商品銷售總量。"],
+          ["Adding up the most likely sales figure for each day can give a misleading estimate of the weekly total.", "把每天最可能出現的銷量加在一起，有時會誤估整週的銷售總量。"]
+        ],
+        [
+          ["Amazon reports large cost savings compared with using a general-purpose language model to revise forecasts directly.", "Amazon 表示，與直接用通用語言模型修正預測相比，這種做法可大幅節省成本。"],
+          ["However, forecasts remain uncertain, especially during sudden economic shifts or events with little historical precedent.", "不過，預測仍有不確定性，尤其是在經濟情勢突然轉變或發生罕有先例的事件時。"],
+          ["Natural-language instructions can also introduce ambiguity or incorrect assumptions.", "自然語言指令也可能帶來歧義，或引入錯誤的假設。"],
+          ["Chronos-3 may make forecasting workflows more flexible, but businesses still need back-testing, monitoring, and human review before acting on predictions.", "Chronos-3 或許能讓預測流程更有彈性，但企業根據預測採取行動之前，仍須進行歷史資料回測、持續監測和人工審查。"]
+        ]
+      ],
+      "words": [
+        ["disruption", "n.", "An interruption that prevents something from continuing as usual.", "中斷，干擾正常運作的情況"],
+        ["steer", "v.", "To guide something in a particular direction.", "引導，調整方向"],
+        ["aggregate", "adj.", "Combining several amounts into a single total.", "合計的，彙總的"],
+        ["precedent", "n.", "An earlier event that can serve as an example for a similar situation.", "先例，可供參考的過往事件"],
+        ["ambiguity", "n.", "A lack of clarity that allows more than one interpretation.", "歧義，語意不明"]
+      ]
+    },
+    {
+      "title": "MiniMax M4 Expands the Race for Long-Context Multimodal Models",
+      "zhTitle": "MiniMax M4 加入長上下文多模態模型的競爭",
+      "topic": "Multimodal Models",
+      "source": "MiniMax",
+      "published": "2026-12-04",
+      "url": "https://www.minimax.io/blog/m4",
+      "paragraphs": [
+        [
+          ["MiniMax announced M4, its new flagship multimodal model.", "MiniMax 發表新一代旗艦多模態模型 M4。"],
+          ["MiniMax reports a context window of one million tokens and says that the model uses 66 billion of its 2.74 trillion parameters to process each token.", "MiniMax 表示，模型的上下文視窗可容納 100 萬個詞元，每處理一個詞元，會動用 2.74 兆個參數中的 660 億個。"],
+          ["“Active parameters” refers to the portion of the model used for a particular token; this is commonly associated with Mixture-of-Experts architectures.", "「啟用參數」是指模型處理某個詞元時實際動用的那部分參數，這個概念常見於混合專家架構。"]
+        ],
+        [
+          ["The release shows how rapidly long-context systems are becoming a standard competitive feature.", "這次發表顯示，支援長上下文正迅速成為模型競爭時的基本配備。"],
+          ["A one-million-token context can support large codebases, collections of documents, long research sessions, and workflows involving text, images, or other media.", "容量達 100 萬個詞元的上下文視窗，能支援處理大型程式碼庫、大量文件、長時間的研究工作，以及結合文字、圖片或其他媒體的工作流程。"],
+          ["MiniMax says M4 is natively multimodal and targets coding, long-horizon agent tasks, and complex reasoning.", "MiniMax 表示，M4 原生支援多種模態，主要用於撰寫程式、需要長時間規劃與執行的代理任務，以及複雜推理。"]
+        ],
+        [
+          ["The distinction between total and active parameters is important.", "區分參數總數與實際啟用的參數量很重要。"],
+          ["A model can have enormous total capacity while limiting the computation required for each response by routing work to a smaller subset of experts.", "即使模型的總容量十分龐大，只要將工作分派給少數專家模組，依然能控制每次回應所需的運算量。"],
+          ["This can improve efficiency, but serving such systems still requires substantial infrastructure.", "這種做法能提升效率，但要讓這類系統對外提供服務，仍需要相當大規模的基礎設施。"]
+        ],
+        [
+          ["MiniMax’s published claims about intelligence and benchmark leadership should be treated as vendor-reported results until independently reproduced.", "在獨立團隊重現相關結果之前，MiniMax 公布的模型智慧表現與基準測試領先成績，都應視為廠商自行報告的結果。"],
+          ["Long context also has practical limits: relevant information may be missed, inference costs can rise, and large contexts can include irrelevant or misleading material.", "長上下文在實務上也有限制，模型可能遺漏相關資訊，推論成本可能上升，大量上下文中也可能夾雜無關或誤導性的資料。"],
+          ["The model’s planned open-weight release will be more meaningful for independent evaluation than an API-only launch.", "相較於只開放 API，今後若按計畫公開模型權重，將更有助於獨立評估。"]
+        ]
+      ],
+      "words": [
+        ["flagship", "adj.", "Describing the leading or most important product in a range.", "旗艦級的，主打的"],
+        ["context window", "n.", "The amount of information a model can consider at one time.", "上下文視窗，模型一次能處理的資訊範圍"],
+        ["distinction", "n.", "A difference that helps you tell two things apart.", "區別，差異"],
+        ["subset", "n.", "A smaller group within a larger group.", "子集，整體中的一部分"],
+        ["misleading", "adj.", "Likely to give someone a wrong impression.", "容易造成誤解的，具有誤導性的"]
+      ]
+    },
+    {
+      "title": "Salesforce Releases an Open Model for Speech-Based Agents",
+      "zhTitle": "Salesforce 推出供語音代理使用的開放模型",
+      "topic": "Voice Agents",
+      "source": "Salesforce Sovereign Intelligence",
+      "published": "2026-12-03",
+      "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+      "paragraphs": [
+        [
+          ["Salesforce has opened the weights of SOV-Omni-1-Mini, a model that interprets speech and reasons about a request before producing text or tool calls.", "Salesforce 公開了 SOV-Omni-1-Mini 的模型權重。這款模型能理解語音、針對請求推理，再輸出文字或發出工具呼叫。"],
+          ["A tool call is a structured instruction that allows an AI system to interact with software, such as checking a database, creating a calendar event, or looking up an order.", "工具呼叫是一種結構化指令，讓 AI 系統能與軟體互動，例如查詢資料庫、新增行事曆活動或查找訂單。"]
+        ],
+        [
+          ["Many voice systems use separate stages: speech recognition first, then language-model reasoning, then an action layer.", "許多語音系統會分階段處理，先辨識語音，接著由語言模型進行推理，最後交由執行層採取行動。"],
+          ["SOV-Omni-1-Mini aims to bring speech understanding and reasoning closer together.", "SOV-Omni-1-Mini 的目標是讓語音理解與推理更緊密地結合。"],
+          ["The model is built around a speech encoder and a language-model backbone, allowing it to interpret audio directly before producing a response or action.", "模型以語音編碼器和語言模型主幹為核心，因此能直接解讀音訊，再做出回應或採取行動。"]
+        ],
+        [
+          ["The weights are released under the Apache 2.0 license, making the model more accessible to developers who want to inspect, adapt, or self-host it.", "模型權重採用 Apache 2.0 授權條款釋出，讓開發者更容易檢視、調整模型，或在自己的環境中架設服務。"],
+          ["Open speech-agent models could be valuable for companies that need domain-specific vocabulary, local deployment, or stronger control over their audio data.", "對於需要處理專業詞彙、在自家環境部署模型，或希望更嚴格掌控音訊資料的企業來說，開放式語音代理模型可能很有價值。"]
+        ],
+        [
+          ["However, voice agents face difficult real-world conditions: background noise, overlapping speakers, changing accents, unclear requests, and mistaken assumptions about what a user intended.", "不過，語音代理在真實環境中會遇到不少難題，包括背景雜音、多人同時說話、口音變化、語意不清的請求，以及對使用者意圖的誤判。"],
+          ["Tool use raises the stakes further, since an incorrect interpretation can lead to an incorrect action.", "一旦涉及工具的使用，出錯的代價就更高了，因為解讀錯誤可能導致系統採取錯誤的行動。"],
+          ["Benchmark performance is helpful, but practical deployments still need confirmation steps, permission controls, and careful testing with representative audio.", "基準測試成績有參考價值，但實際部署時仍需設計確認步驟、控管權限，並用能代表實際使用情境的音訊仔細測試。"]
+        ]
+      ],
+      "words": [
+        ["tool call", "n.", "An instruction from an AI model asking software to perform a task.", "工具呼叫，模型要求軟體執行任務的指令"],
+        ["backbone", "n.", "The main structure that supports the rest of a system.", "主幹，支撐整個系統的核心架構"],
+        ["domain-specific", "adj.", "Used in or designed for a particular field.", "特定領域專用的"],
+        ["raises the stakes", "idiom", "Makes the consequences of success or failure more significant.", "使成敗的影響更大，提高出錯的代價"],
+        ["representative", "adj.", "Typical of the larger group or situation being studied.", "具有代表性的"]
+      ]
+    }
+  ]
+}

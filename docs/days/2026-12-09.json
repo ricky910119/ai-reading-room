@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-09",
+  "articles": [
+    {
+      "title": "SPECTER3 Improves Search Across Scientific Papers and Patents",
+      "zhTitle": "SPECTER3 改善科學論文與專利的搜尋效果",
+      "topic": "Scientific Search",
+      "source": "Ai2 / Hugging Face",
+      "published": "2026-12-08",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "paragraphs": [
+        [
+          ["Ai2 released SPECTER3, a family of embedding models designed for scientific literature and patent search.", "Ai2 發布了 SPECTER3 系列嵌入模型，專為搜尋科學文獻與專利而設計。"],
+          ["An embedding is a numerical representation of text: documents with similar meanings are placed closer together in a mathematical space.", "「嵌入」是以數值表示文字的方式，意思相近的文件在數學空間中的位置也會比較接近。"],
+          ["This allows a search system to find relevant work even when a query does not use the same words as the target document.", "因此，即使查詢用語和目標文件的措辭不同，搜尋系統仍能找到相關研究。"]
+        ],
+        [
+          ["The release also introduces SPECTER-Bench, a benchmark for testing how well models retrieve useful scientific papers and patents.", "這次發布的還有 SPECTER-Bench，這項基準測試用來評估模型找出有用的科學論文與專利的能力。"],
+          ["This matters because research is growing faster than people can read it.", "這項能力很重要，因為新研究不斷問世，人們根本來不及一一讀完。"],
+          ["Better retrieval can help researchers, patent analysts, and AI assistants identify related methods, prior art, or useful evidence more efficiently.", "改善檢索效果，可以幫助研究人員、專利分析師和 AI 助理更有效率地找出相關方法、先前技術或有用的證據。"]
+        ],
+        [
+          ["Still, retrieval is not the same as understanding.", "不過，檢索到資料並不代表就能理解內容。"],
+          ["A model may find papers that appear relevant while missing an important detail, a contradictory result, or a source written in another language.", "模型可能找到了看似相關的論文，卻漏掉某個重要細節、相互矛盾的研究結果，或以另一種語言寫成的資料。"],
+          ["Benchmark scores also cannot guarantee that a system will make good scientific judgments.", "基準測試的分數也無法保證系統能做出妥善的科學判斷。"],
+          ["SPECTER3 looks most useful as an improved first step in research workflows, where people still inspect the original sources and evaluate their quality.", "在研究流程中，SPECTER3 看來最能發揮作用的地方是改善第一步的文獻搜尋，接下來仍得由人查閱原始資料並評估其品質。"]
+        ]
+      ],
+      "words": [
+        ["embedding", "n.", "A set of numbers that represents the meaning or features of something, such as a text.", "嵌入向量，以一組數值表示文字等資料的意義或特徵"],
+        ["query", "n.", "A question or set of words entered into a search system.", "查詢內容、搜尋字詞"],
+        ["retrieval", "n.", "The process of finding and returning stored information.", "資訊檢索"],
+        ["prior art", "n.", "Publicly available information that can show whether an invention is new.", "先前技術，可據以判斷發明是否具新穎性的公開資訊"],
+        ["contradictory", "adj.", "In conflict with another statement or result.", "相互矛盾的"]
+      ]
+    },
+    {
+      "title": "Nano Banana 3 Aims for More Controlled Image Editing",
+      "zhTitle": "Nano Banana 3 力求讓使用者更精準掌控影像編輯",
+      "topic": "Image Editing",
+      "source": "Google",
+      "published": "2026-12-08",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "paragraphs": [
+        [
+          ["Google announced Nano Banana 3, describing it as its most capable image model so far.", "Google 發表了 Nano Banana 3，並稱這是該公司迄今能力最強的影像模型。"],
+          ["The company emphasizes precision: users can ask for changes to a specific object, preserve a character across several edits, create transparent backgrounds, and continue refining an image over multiple turns.", "Google 強調精準度，使用者可以要求只修改特定物件、在多次編輯後維持角色外觀一致、製作透明背景，並透過多輪對話持續微調影像。"],
+          ["These features address a familiar weakness of generative-image systems: an apparently small request can unintentionally alter faces, layouts, text, or other parts of a picture.", "這些功能針對的是生成式影像系統常見的弱點，即使只是看似微小的修改要求，也可能意外改變畫面中的臉孔、版面配置、文字或其他部分。"]
+        ],
+        [
+          ["If these controls work reliably, they could make image generation more practical for design drafts, product mock-ups, teaching materials, and creative experimentation.", "如果這些控制功能運作可靠，生成影像就能更實際地應用在設計草稿、產品示意圖、教材和創意實驗上。"],
+          ["The important shift is from generating a single attractive image to supporting a more editable workflow.", "這項重要轉變在於，使用者除了能一次生成一張好看的圖片，還能在後續工作中更輕鬆地編修圖片。"],
+          ["That distinction matters when users need to revise an asset rather than simply create a one-off illustration.", "如果使用者需要反覆修改素材，而非只製作一張供單次使用的插圖，這個差別就很重要。"]
+        ],
+        [
+          ["However, the announced capabilities are company claims, not independent proof of reliability.", "不過，這些功能是公司自行公布的，還不足以作為證明其可靠性的獨立證據。"],
+          ["Image models can still produce visual errors, inconsistent details, or misleading outputs.", "影像模型仍可能產生視覺錯誤、前後不一致的細節，或讓人誤解的內容。"],
+          ["They may also raise copyright, consent, and provenance questions when used with real people, brands, or reference material.", "如果涉及真實人物、品牌或參考素材，這類模型也可能引發著作權、當事人同意與素材來源等問題。"],
+          ["Careful human review remains necessary before using generated images publicly or commercially.", "在公開使用生成影像或將其用於商業用途之前，仍有必要由人仔細審查。"]
+        ]
+      ],
+      "words": [
+        ["precision", "n.", "The ability to make an exact change or get an exact result.", "精準度"],
+        ["refining", "v.", "Improving something through small, careful changes.", "微調、逐步改進"],
+        ["unintentionally", "adv.", "Without meaning to do something.", "無意間、非刻意地"],
+        ["one-off", "adj.", "Made or done for a single occasion.", "一次性的、僅此一次的"],
+        ["provenance", "n.", "The history of where something came from and how it was created or passed along.", "來源與流傳經過"]
+      ]
+    },
+    {
+      "title": "OpenAI Highlights Coordinated Responses to Critical Vulnerabilities",
+      "zhTitle": "OpenAI 強調各方協同應對重大資安漏洞的重要性",
+      "topic": "Cybersecurity",
+      "source": "OpenAI Security",
+      "published": "2026-12-08",
+      "url": "https://openai.com/index/vulnerability-response-with-ai/",
+      "paragraphs": [
+        [
+          ["OpenAI published a security update titled “Scaling a coordinated response to critical vulnerabilities.”", "OpenAI 發布了一篇名為〈擴大重大資安漏洞的協同應變規模〉的資安近況說明。"],
+          ["The title itself points to an important reality of modern AI and software systems: discovering a serious weakness is only the beginning.", "光看標題就能看出現代 AI 與軟體系統面對的一項重要現實，那就是發現嚴重弱點只是起點。"],
+          ["Organizations must trace where the problem appears, communicate with affected parties, develop fixes, test them, and help users deploy those fixes quickly.", "各機構必須查明問題出在哪些地方、與受影響的各方溝通、開發並測試修補程式，還要協助使用者儘快部署這些修補程式。"]
+        ],
+        [
+          ["This topic is especially relevant as AI systems become part of larger technical stacks.", "隨著 AI 系統成為更龐大技術架構的一環，這個議題也格外重要。"],
+          ["A vulnerability can involve models, software libraries, cloud infrastructure, user accounts, or the tools an AI agent is allowed to operate.", "漏洞可能牽涉模型、軟體函式庫、雲端基礎設施、使用者帳號，或 AI 代理獲准操作的工具。"],
+          ["Coordinated vulnerability response therefore depends on researchers, vendors, customers, and sometimes public authorities sharing information responsibly.", "因此，要協同應對資安漏洞，研究人員、供應商、客戶，有時還包括政府機關，都得以負責任的方式分享資訊。"]
+        ],
+        [
+          ["OpenAI says it has expanded access to its Daybreak program for trusted researchers, software maintainers and organizations that protect essential services.", "OpenAI 表示，已擴大 Daybreak 計畫的開放範圍，讓更多值得信賴的研究人員、軟體維護者及負責保護關鍵民生服務的機構得以參與。"],
+          ["The company describes several responses, but its account alone cannot establish how consistently these efforts help users receive fixes sooner.", "該公司描述了幾起應變案例，但單憑這些說明，還無法判斷這些做法能否一貫地讓使用者更早取得修補程式。"],
+          ["The main lesson is broader: security work needs operational capacity and trusted coordination, not only better detection tools.", "從更廣的角度來看，資安工作除了需要更好的偵測工具，還得有實際應變的能力，以及能夠互信合作的各方。"],
+          ["AI may assist defenders, but it does not remove the need for clear responsibility and rapid patching.", "AI 或許能協助防守方，但各方仍得釐清權責、迅速修補漏洞。"]
+        ]
+      ],
+      "words": [
+        ["coordinated", "adj.", "Planned so that several people or groups can work together effectively.", "經過協調的、各方合作的"],
+        ["affected parties", "n.", "People or organizations that experience the effects of an event or decision.", "受影響的各方"],
+        ["deploy", "v.", "To put software or an update into use.", "部署、讓軟體或更新上線運作"],
+        ["vulnerability", "n.", "A weakness that puts a system at risk.", "資安漏洞、弱點"],
+        ["consistently", "adv.", "In a way that gives similar results each time.", "一貫地、穩定地"]
+      ]
+    },
+    {
+      "title": "Perplexity Computer Brings AI Agents Closer to Local Hardware",
+      "zhTitle": "Perplexity Computer 讓 AI 代理走向本機運算",
+      "topic": "On-Device AI",
+      "source": "NVIDIA",
+      "published": "2026-12-08",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "paragraphs": [
+        [
+          ["NVIDIA reported that Perplexity Computer is using NVIDIA accelerated computing and Nemotron open models as it extends AI agents from cloud services toward local machines.", "NVIDIA 表示，Perplexity Computer 正運用 NVIDIA 的加速運算技術與 Nemotron 開放模型，把 AI 代理從雲端服務延伸到使用者的本機裝置。"],
+          ["An AI agent is software that can take multiple steps toward a goal, such as searching for information, organizing material, or using approved computer tools.", "AI 代理是一種能分多個步驟達成目標的軟體，例如搜尋資訊、整理資料，或使用獲准操作的電腦工具。"],
+          ["Moving some work closer to a user’s device may reduce delay and make certain workflows feel more responsive.", "把部分工作移到更靠近使用者裝置的地方處理，或許能減少延遲，讓某些工作流程操作起來更為流暢。"]
+        ],
+        [
+          ["The announcement also describes a cloud-side system using GPUs and inference-optimization software.", "公告也介紹了一套使用 GPU 和推論最佳化軟體的雲端系統。"],
+          ["This illustrates a common pattern in AI products: “local” agents often still rely on cloud infrastructure for larger models, search indexes, or demanding tasks.", "這反映出 AI 產品常見的一種做法，所謂的「本機」代理在使用大型模型、查詢搜尋索引或處理吃重的任務時，往往仍得仰賴雲端基礎設施。"],
+          ["The resulting system is therefore not simply a replacement for cloud computing, but a mix of local and remote resources.", "因此，這樣的系統整合了本機與遠端資源，並非單純用來取代雲端運算。"]
+        ],
+        [
+          ["The news is significant because practical agent use depends on speed, reliability, and access to useful information—not only on model benchmarks.", "這則消息之所以重要，是因為代理實際用起來的效果，除了取決於模型的基準測試成績，還取決於速度、可靠性，以及能否取得有用的資訊。"],
+          ["Yet the claims come from a technology provider and its partner.", "不過，這些說法來自技術供應商及其合作夥伴。"],
+          ["Real-world value will depend on hardware availability, cost, security controls, and whether users can understand what an agent is doing.", "實際價值將取決於硬體是否容易取得、成本、安全管控措施，以及使用者能否了解代理正在做什麼。"],
+          ["Faster agents are useful only when their permissions and outputs remain manageable.", "只有在代理的權限與輸出結果仍然可控的情況下，提高執行速度才有用。"]
+        ]
+      ],
+      "words": [
+        ["responsive", "adj.", "Quick to react to a user’s actions or requests.", "反應迅速的"],
+        ["rely on", "phr. v.", "To need someone or something in order to function.", "依賴、仰賴"],
+        ["demanding", "adj.", "Requiring a lot of effort, time or computing power.", "費力的、耗用大量資源的"],
+        ["availability", "n.", "How easy it is to obtain or use something when needed.", "可取得性、供應情況"],
+        ["manageable", "adj.", "Possible to handle or keep under control.", "能應付的、可控的"]
+      ]
+    },
+    {
+      "title": "Microsoft Calls for Stronger AI Safety Governance",
+      "zhTitle": "Microsoft 呼籲加強 AI 安全治理",
+      "topic": "AI Policy",
+      "source": "Microsoft",
+      "published": "2026-12-08",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "paragraphs": [
+        [
+          ["Microsoft published a policy argument urging faster action on AI safety.", "Microsoft 發表了一篇政策倡議文章，呼籲加快腳步處理 AI 安全問題。"],
+          ["Its proposal includes legal limits on dangerous capabilities, government evaluation of advanced frontier models, broader responsibility across the technology ecosystem, stronger social resilience for responding to incidents, and international cooperation.", "公司提議以法律限制危險能力，由政府評估最先進的前沿模型，讓科技生態系中的更多成員承擔責任，提升社會因應事故的韌性，並加強國際合作。"],
+          ["A frontier model is a highly capable system near the leading edge of AI research and deployment.", "前沿模型是指能力強大，在研究與實際部署方面走在 AI 發展前端的系統。"]
+        ],
+        [
+          ["The article is useful because it treats safety as more than a property of a model.", "這篇文章值得一讀，因為它指出，安全性牽涉的層面超出了模型本身的特性。"],
+          ["Cloud providers, developers, governments, and users all influence how powerful systems are deployed.", "雲端服務供應商、開發者、政府與使用者都會影響這些強大系統的部署方式。"],
+          ["For example, safety evaluations may test whether a model can assist with harmful tasks, while incident-response planning considers what happens after misuse or unexpected behavior is discovered.", "例如，安全評估可能會測試模型能否協助執行有害任務，而事故應變規劃則會考量發現濫用或非預期行為後該如何處理。"]
+        ],
+        [
+          ["These are policy proposals from a company, not settled scientific findings or binding rules.", "這些是企業提出的政策建議，並非已有定論的科學發現，也不是具有約束力的規定。"],
+          ["Many difficult questions remain: which capabilities should trigger regulation, who should perform evaluations, how results should be shared, and how rules can work across national borders.", "許多難題仍有待解決，例如模型具備哪些能力時就應納管、由誰負責評估、如何分享結果，以及如何讓規定跨越國界發揮作用。"],
+          ["Even so, the piece makes Microsoft’s position clear.", "儘管如此，這篇文章仍清楚表明了 Microsoft 的立場。"],
+          ["As advanced AI systems become more widely available, the company argues that voluntary promises alone may not be sufficient.", "該公司認為，隨著更多人能夠使用先進的 AI 系統，光靠自願承諾可能已經不夠。"]
+        ]
+      ],
+      "words": [
+        ["resilience", "n.", "The ability to cope with a disruption and recover from it.", "韌性、遭遇衝擊後的復原能力"],
+        ["leading edge", "n.", "The most advanced stage of development in a field.", "發展前沿、最尖端"],
+        ["misuse", "n.", "The act of using something in a wrong or harmful way.", "誤用、濫用"],
+        ["binding", "adj.", "Required to be followed under a law or agreement.", "具有約束力的"],
+        ["voluntary", "adj.", "Done by choice rather than because a rule requires it.", "自願的"]
+      ]
+    }
+  ]
+}

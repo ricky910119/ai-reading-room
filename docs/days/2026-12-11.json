@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-11",
+  "articles": [
+    {
+      "title": "Anthropic Publishes a Large Global Study of What People Want from AI",
+      "zhTitle": "Anthropic 發表跨國大規模研究，探討人們對 AI 的期待",
+      "topic": "AI and Society",
+      "source": "The Anthropic Institute",
+      "published": "2026-12-10",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+      "paragraphs": [
+        [
+          ["Anthropic published an analysis of nearly 500,000 interviews from people in 180 countries about how AI affects their lives and what they hope it will change.", "Anthropic 公布了一份分析，彙整來自 180 個國家、近 50 萬人的訪談，探討 AI 如何影響他們的生活，以及他們希望 AI 帶來哪些改變。"],
+          ["The project, titled Your Thoughts on AI, also released a large set of participant-approved interview transcripts for public research.", "這項名為「你對 AI 的看法」的計畫，也在徵得參與者同意後，公開了大量訪談逐字稿，供各界研究使用。"],
+          ["This makes it unusual among AI studies, which often rely on smaller surveys, usage logs, or opinions from a limited set of countries.", "這種做法在 AI 研究中相當少見，因為這類研究通常仰賴規模較小的問卷調查、使用紀錄，或只蒐集少數幾個國家民眾的意見。"]
+        ],
+        [
+          ["The report finds meaningful differences between regions.", "報告指出，各地民眾的看法有明顯差異。"],
+          ["People in higher-income countries more often emphasized safer AI, while people in lower-income countries more often asked for cheaper and more accessible systems.", "所得較高國家的民眾較常強調 AI 的安全性，所得較低國家的民眾則比較希望 AI 系統能更便宜、更容易取得。"],
+          ["Respondents frequently hoped AI would make work easier, improve services, and accelerate scientific or medical research.", "受訪者普遍期盼 AI 能減輕工作負擔、改善服務，並加快科學或醫學研究的進展。"],
+          ["Many people who reported an economic impact said AI had improved their situation, especially in manual, service, health, and legal work.", "在表示 AI 對自身經濟狀況有影響的人當中，許多人說自己的處境有所改善，尤其是從事勞力工作、服務業、醫療和法律工作的人。"]
+        ],
+        [
+          ["These findings describe participants’ experiences and preferences; they do not prove that AI has produced broad economic benefits.", "這些研究結果反映了參與者的經驗和偏好，卻無法證明 AI 已為整體社會帶來廣泛的經濟效益。"],
+          ["Anthropic recruited volunteers through Claude, so the sample may not represent every population equally.", "Anthropic 透過 Claude 招募自願參與者，因此這批樣本未必能同等代表各個族群。"],
+          ["Even so, the public dataset could help researchers examine AI’s social effects beyond benchmark scores, particularly if they handle sensitive interview material responsibly.", "即便如此，只要研究人員妥善處理敏感的訪談內容，這份公開資料集就有助於他們從基準測試分數以外的角度，探討 AI 對社會的影響。"]
+        ]
+      ],
+      "words": [
+        ["transcripts", "n.", "Written records of what people said during a conversation.", "訪談逐字稿，談話紀錄"],
+        ["rely on", "phr. v.", "To depend on something for help or information.", "仰賴，依靠"],
+        ["emphasized", "v.", "Gave special attention to something important.", "強調，特別重視"],
+        ["respondents", "n.", "People who answer questions in a study or survey.", "受訪者，填答者"],
+        ["represent", "v.", "To reflect the characteristics or views of a wider group.", "代表，反映群體特徵或看法"]
+      ]
+    },
+    {
+      "title": "NVIDIA Details the Training Data Behind Its Nemotron Models",
+      "zhTitle": "NVIDIA 詳述 Nemotron 系列模型使用的訓練資料",
+      "topic": "Open Data",
+      "source": "NVIDIA / Hugging Face",
+      "published": "2026-12-10",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "paragraphs": [
+        [
+          ["NVIDIA published an overview of the training data released for its Nemotron model family.", "NVIDIA 發文介紹了旗下 Nemotron 系列模型已公開的訓練資料。"],
+          ["The company has made available datasets for supervised fine-tuning across chat, mathematics, science, code, software engineering, agent tool use, safety, and multilingual tasks.", "該公司開放了多種用於監督式微調的資料集，涵蓋對話、數學、科學、程式碼、軟體工程、代理使用工具、安全性和多語言任務。"],
+          ["Supervised fine-tuning means training a model on examples of desired inputs and outputs after its broader pretraining stage.", "監督式微調是指模型完成廣泛的預訓練後，再用示範輸入與理想輸出的範例進行訓練。"]
+        ],
+        [
+          ["The significance is transparency.", "這項做法的意義在於提升透明度。"],
+          ["Open model weights are useful, but they do not fully explain how a model learned its behavior.", "開放模型權重固然有用，但光靠權重仍無法完整解釋模型是如何學會各種行為的。"],
+          ["Sharing post-training datasets and dataset cards can make it easier for researchers to inspect training choices, reproduce parts of a pipeline, identify weaknesses, and create alternative versions for specific purposes.", "分享後訓練資料集及其說明文件，能讓研究人員更容易檢視訓練過程中的各項決策、重現部分流程、找出弱點，並針對特定用途製作其他版本。"],
+          ["NVIDIA notes that its data releases include information about which models used each dataset.", "NVIDIA 指出，公開資料時也會註明每個資料集曾用於訓練哪些模型。"]
+        ],
+        [
+          ["This does not make the entire Nemotron training process fully reproducible.", "即使有了這些資料，研究人員仍無法完整重現 Nemotron 的訓練過程。"],
+          ["The announcement focuses on released pretraining and post-training data, while other elements—such as compute resources, filtering decisions, training schedules, and proprietary components—can still affect results.", "這篇公告著重於已公開的預訓練與後訓練資料，然而運算資源、資料篩選方式、訓練時程和專有元件等其他因素，也都可能影響結果。"],
+          ["Dataset release also raises questions about data quality, licensing, and whether examples contain hidden biases.", "公開資料集也引發了關於資料品質、授權條件，以及範例是否暗藏偏誤的疑問。"],
+          ["Still, broader access to training material is a meaningful step toward more auditable AI development.", "儘管如此，讓更多人取得訓練資料，仍是讓 AI 開發過程更容易接受查核的重要一步。"]
+        ]
+      ],
+      "words": [
+        ["fine-tuning", "n.", "Further training that adapts an existing model to particular tasks.", "微調，讓既有模型適應特定任務的訓練"],
+        ["transparency", "n.", "The extent to which people can see how a process works.", "透明度"],
+        ["inspect", "v.", "To examine something closely and carefully.", "仔細檢查，檢視"],
+        ["proprietary", "adj.", "Owned and controlled by a particular company or person.", "專有的，所有權屬於特定公司或個人的"],
+        ["auditable", "adj.", "Possible to check by examining records or evidence.", "可稽核的，能依據紀錄查證的"]
+      ]
+    },
+    {
+      "title": "Ai2 and Google Cloud Prepare the Next Open Olmo Model",
+      "zhTitle": "Ai2 與 Google Cloud 攜手開發下一代開放模型 Olmo",
+      "topic": "Model Training",
+      "source": "Ai2 / Hugging Face",
+      "published": "2026-12-10",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "paragraphs": [
+        [
+          ["Ai2 announced that it is training the next version of its open Olmo model family with Google Cloud TPU infrastructure.", "Ai2 宣布，正利用 Google Cloud 的 TPU 運算基礎設施，訓練下一代 Olmo 開放模型。"],
+          ["The organizations are studying how model architecture, training methods, and large-scale hardware can produce more capable and efficient open models.", "雙方正在研究如何搭配模型架構、訓練方法與大規模硬體設備，讓開放模型具備更強的能力和更高的效率。"],
+          ["Ai2 plans an early 2027 release, after completing post-training.", "Ai2 計畫在完成後訓練後，於 2027 年初發布新模型。"]
+        ],
+        [
+          ["Olmo has been notable because previous releases included model weights, training data, and code.", "Olmo 之所以受到矚目，是因為過去發布各版本時，團隊都一併公開了模型權重、訓練資料與程式碼。"],
+          ["That level of openness gives outside researchers more opportunity to reproduce experiments, inspect failures, and test claims about how training decisions shape model behavior.", "這種程度的開放讓外部研究人員有更多機會重現實驗、檢視失敗原因，並驗證有關訓練決策如何影響模型行為的說法。"],
+          ["Ai2 says Google Cloud previously reproduced the pretraining and mid-training of Olmo 3 7B using a different training framework while matching evaluation results from Ai2’s original PyTorch implementation.", "Ai2 表示，Google Cloud 先前曾用另一套訓練框架，重現 Olmo 3 7B 的預訓練和中期訓練，取得與 Ai2 原先使用 PyTorch 時相符的評測結果。"]
+        ],
+        [
+          ["Ai2 says the new model needed about 70% less computation during training than Olmo 3 32B, yet scored on par with it or higher in preliminary tests.", "Ai2 表示，初步測試顯示，新模型的訓練運算量比 Olmo 3 32B 少約 70%，表現卻能與之持平，甚至更好。"],
+          ["The team has yet to publish final results on capabilities and safety or a full account of training costs and the hardware needed to run the model.", "團隊尚未公布模型能力與安全性的最終評測結果，也未完整說明訓練成本及執行模型所需的硬體。"],
+          ["Reproducibility is also broader than matching benchmark scores: it depends on documentation, accessible infrastructure, and whether researchers can realistically rerun important experiments.", "衡量研究能否重現，除了看基準測試分數是否相符，還要看文件是否完整、能否取得所需的運算資源，以及研究人員實際上能否重新進行關鍵實驗。"],
+          ["Still, the collaboration is a useful example of open-model development receiving large-scale computing support.", "儘管如此，這項合作仍是個值得參考的案例，顯示開放模型的開發如何獲得大規模運算資源的支援。"]
+        ]
+      ],
+      "words": [
+        ["infrastructure", "n.", "The basic equipment and systems that support an activity.", "基礎設施"],
+        ["architecture", "n.", "The way parts of a model are arranged and connected.", "架構，模型各部分的組合與連接方式"],
+        ["reproduce", "v.", "To repeat an experiment and obtain similar results.", "重現實驗結果"],
+        ["preliminary", "adj.", "Based on early work and subject to further testing.", "初步的，仍待進一步驗證的"],
+        ["on par with", "phr.", "At approximately the same level as something else.", "與……相當，和……不相上下"]
+      ]
+    },
+    {
+      "title": "Black Forest Labs Expands from Image Models into Robotics",
+      "zhTitle": "Black Forest Labs 從影像模型跨足機器人領域",
+      "topic": "Robotics",
+      "source": "Black Forest Labs",
+      "published": "2026-12-10",
+      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "paragraphs": [
+        [
+          ["Black Forest Labs announced its acquisition of mimic robotics, a Zurich-based company founded by ETH Zurich researchers.", "Black Forest Labs 宣布收購 mimic robotics，這家公司設於蘇黎世，由瑞士蘇黎世聯邦理工學院的研究人員創立。"],
+          ["Mimic develops video-action models, robotic hands, and wearable devices for collecting robot-training data.", "Mimic 開發結合影片與動作的模型、機械手，以及用於蒐集機器人訓練資料的穿戴式裝置。"],
+          ["The acquired team will form Black Forest Labs Robotics, a new division focused on deploying end-to-end robotics systems for manufacturers.", "併購後，這支團隊將組成名為 Black Forest Labs Robotics 的新部門，專門為製造商部署完整的端到端機器人系統。"]
+        ],
+        [
+          ["The deal connects two areas that are often developed separately: generative visual models and physical control.", "這筆交易串聯起兩個過去經常各自發展的領域，分別是生成式視覺模型和實體系統控制。"],
+          ["Black Forest Labs argues that models which learn how scenes change over time may also provide useful foundations for predicting actions in the physical world.", "Black Forest Labs 認為，能學習場景如何隨時間變化的模型，也可能為預測現實世界中的動作提供有用的基礎。"],
+          ["The companies had already collaborated on FLUX-mimic, a system they say has been tested on robots deployed at Audi.", "兩家公司先前已合作開發 FLUX-mimic，據雙方表示，這套系統已在 Audi 部署的機器人上進行測試。"]
+        ],
+        [
+          ["This is a company acquisition announcement, so its claims about product readiness and benchmark leadership should be read as vendor statements.", "由於這是一份企業收購公告，其中關於產品是否已能實際使用、基準測試成績是否領先的說法，都應視為廠商自己的陳述。"],
+          ["Robotics remains difficult because success in a controlled demonstration does not guarantee robust behavior around unfamiliar objects, changing lighting, mechanical wear, or human workers.", "機器人技術依然充滿挑戰，因為在受控環境下成功示範，並不能保證機器人碰到陌生物體、光線變化、機械磨損或身邊有工作人員時，仍能穩定運作。"],
+          ["Training data, safety engineering, and deployment support may matter as much as the underlying model.", "訓練資料、安全工程和部署支援，可能與底層模型同樣重要。"],
+          ["Still, the acquisition signals that generative-AI companies increasingly see robotics as a practical extension of multimodal world models.", "儘管如此，這次收購也透露出一個趨勢，愈來愈多生成式 AI 公司將機器人視為多模態世界模型能夠實際應用的延伸領域。"]
+        ]
+      ],
+      "words": [
+        ["acquisition", "n.", "A deal in which one business buys another.", "企業收購"],
+        ["wearable", "adj.", "Designed to be worn on the body.", "穿戴式的"],
+        ["deploying", "v.", "Putting a system into use where it is needed.", "部署，讓系統在實際環境中運作"],
+        ["robust", "adj.", "Able to keep working well when conditions change.", "穩健的，能適應環境變化的"],
+        ["mechanical wear", "n.", "Gradual damage to moving parts from repeated use.", "機械磨損"]
+      ]
+    },
+    {
+      "title": "Google Research Co-Designs a Policy Assistant in South Africa",
+      "zhTitle": "Google 研究團隊與南非夥伴共同設計政策研究助理",
+      "topic": "Public Policy",
+      "source": "Google Research",
+      "published": "2026-12-09",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "paragraphs": [
+        [
+          ["Policy Compass is an early-stage AI research assistant for policymakers that Google Research is developing with the South African Presidency and the Policy Innovation Lab at Stellenbosch University.", "Google 研究團隊正與南非總統府、史泰倫布希大學的政策創新實驗室合作，開發供政策制定者使用的 AI 研究助理 Policy Compass，目前仍處於初期階段。"],
+          ["The two-year collaboration is designed as a “living lab,” where researchers and public officials work on real policy cases instead of building a tool entirely in isolation.", "這項為期兩年的合作採用「生活實驗室」模式，讓研究人員和政府官員一起處理實際的政策案例，避免開發團隊閉門造車。"]
+        ],
+        [
+          ["The proposed system aims to help officials test draft policies against public data and explore possible economic effects before proposals reach decision-makers.", "這套規劃中的系統旨在協助官員利用公開資料檢驗政策草案，並在提案送交決策者前，探討可能造成的經濟影響。"],
+          ["Google also plans to examine whether geospatial AI models can reveal information that conventional government datasets may miss, including signs of activity in the informal economy.", "Google 也計畫研究地理空間 AI 模型能否找出傳統政府資料集可能漏掉的資訊，例如非正式經濟活動的跡象。"],
+          ["The project says it will use public data, provide traceable sources for findings, and keep decisions with people.", "計畫團隊表示，系統將使用公開資料、提供可追溯的研究結果出處，並將決策權留給人。"]
+        ],
+        [
+          ["This approach matters because public-sector AI systems affect people who may have little ability to challenge an incorrect recommendation.", "這種做法之所以重要，是因為公共部門使用的 AI 系統所影響的民眾，可能很難對錯誤建議提出異議。"],
+          ["Traceability and human accountability are useful design goals, but they are not guarantees against biased data, faulty assumptions, or misleading causal conclusions.", "讓結果可追溯、由人承擔責任，都是值得追求的設計目標，但仍無法保證資料沒有偏誤、假設沒有錯誤，或因果推論不會誤導人。"],
+          ["Economic policy also cannot be safely reduced to a prediction problem.", "如果把經濟政策簡化成單純的預測問題，也會帶來風險。"],
+          ["Policy Compass is still an early research project, yet its co-design process offers a more grounded model for evaluating whether an AI assistant is useful in public decision-making.", "Policy Compass 仍是早期研究計畫，但透過共同設計的過程，研究人員能更貼近實況，評估 AI 助理對公共決策是否真的有幫助。"]
+        ]
+      ],
+      "words": [
+        ["policymakers", "n.", "People responsible for developing or deciding public policy.", "政策制定者"],
+        ["in isolation", "phr.", "Without contact or cooperation with others.", "獨自進行，與外界隔絕"],
+        ["draft policies", "n.", "Early versions of proposed policies that can still be revised.", "政策草案"],
+        ["traceable", "adj.", "Possible to follow back to an original source.", "可追溯的"],
+        ["accountability", "n.", "The duty to explain decisions and take responsibility for them.", "問責，對決策負責的義務"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-13",
+  "articles": [
+    {
+      "title": "Gemini Transcribe 1 Targets Noisy Calls and Long Recordings",
+      "zhTitle": "Gemini Transcribe 1 主打嘈雜通話與長時間錄音轉寫",
+      "topic": "Speech Recognition",
+      "source": "Google",
+      "published": "2026-12-10",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "paragraphs": [
+        [
+          ["Google introduced Gemini Transcribe Live 1 and Gemini Transcribe 1, two speech-to-text models designed for different workflows.", "Google 推出了 Gemini Transcribe Live 1 和 Gemini Transcribe 1 兩款語音轉文字模型，分別配合不同的工作流程。"],
+          ["Live 1 is built for real-time voice agents and telephone calls, while Transcribe 1 handles recorded audio of up to eight hours.", "Live 1 專為即時語音代理和電話通話設計，Transcribe 1 則能處理長達八小時的錄音。"],
+          ["Both support custom vocabulary, allowing developers to supply up to 1,000 specialized terms such as drug names, product codes, or legal citations.", "兩款模型都支援自訂詞彙，開發者可以提供多達 1,000 個專業用語，例如藥品名稱、產品代碼或法條引文。"]
+        ],
+        [
+          ["The release matters because speech recognition often fails on the details that matter most in a practical workflow: a name, account number, medication, or brief reply in a noisy call.", "這次發布之所以重要，是因為語音辨識在實務上往往會漏掉最關鍵的細節，像是嘈雜通話中的姓名、帳號、藥名或一句簡短的回答。"],
+          ["Google says the live model supports 88 languages, while the batch model supports 93.", "Google 表示，即時模型支援 88 種語言，批次處理模型則支援 93 種。"],
+          ["Transcribe 1 can also create word-level timestamps and separate up to eight speakers in recordings shorter than 15 minutes.", "Transcribe 1 也能標出每個詞出現的時間，並在不到 15 分鐘的錄音中區分出多達八位說話者。"]
+        ],
+        [
+          ["Google reports improved benchmark performance over its previous models, but these results do not guarantee equal accuracy for every accent, language, microphone, or domain.", "Google 表示，這兩款模型在基準測試中的表現優於先前的模型，但這不保證面對不同口音、語言、麥克風或專業領域時，都能達到同樣的準確度。"],
+          ["Custom vocabulary can improve recognition but cannot fix ambiguous speech or incorrect context.", "自訂詞彙有助於提高辨識準確度，但無法消除語意上的歧義，也無法修正錯誤的背景資訊。"],
+          ["Teams using transcriptions for legal, medical, or financial records should still maintain review procedures, especially when speaker attribution or exact wording matters.", "將語音轉寫用於法律、醫療或財務紀錄的團隊仍應保留審核程序，尤其是必須確認發言者身分或精確用字時。"]
+        ]
+      ],
+      "words": [
+        ["workflows", "n.", "sets of steps people follow to carry out particular jobs", "工作流程"],
+        ["vocabulary", "n.", "the collection of words that a person or system knows or uses", "詞彙，詞彙庫"],
+        ["timestamps", "n.", "markers that show the exact time when something happens", "時間戳記，標明事件發生時間的記號"],
+        ["ambiguous", "adj.", "open to more than one interpretation", "有歧義的，可有多種解讀的"],
+        ["attribution", "n.", "identifying who said, made, or did something", "歸屬，認定話語或行為出自何人"]
+      ]
+    },
+    {
+      "title": "Anthropic Raises Its Assessment of Automated AI-R&D Risk",
+      "zhTitle": "Anthropic 調高對 AI 研發自動化的風險評估",
+      "topic": "AI Safety",
+      "source": "Anthropic",
+      "published": "2026-12-10",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "paragraphs": [
+        [
+          ["Anthropic updated its August 2026 Risk Report, raising its assessment of catastrophic risk from automated AI research and development from “low” to “uncertain.”", "Anthropic 更新了 2026 年 8 月的風險報告，將 AI 研發自動化可能引發災難的風險評估從「低」調整為「不確定」。"],
+          ["Automated AI R&D refers to using AI systems to improve the models, algorithms, or infrastructure that create future AI systems.", "AI 研發自動化是指讓 AI 系統改善用來打造下一代 AI 系統的模型、演算法或基礎設施。"],
+          ["Anthropic says it has not fully automated this process, but has observed cases where models developed improvements that could be used directly in production.", "Anthropic 表示，目前尚未將整個流程自動化，但已觀察到一些案例，模型自行開發出的改進成果可以直接用於正式環境。"]
+        ],
+        [
+          ["The company attributes part of the reassessment to security concerns.", "該公司表示，重新評估風險的部分原因在於對資安的疑慮。"],
+          ["As frontier models become more capable, theft of model weights or other technical assets could have greater consequences.", "隨著前沿模型的能力增強，一旦模型權重或其他技術資產遭竊，後果可能更嚴重。"],
+          ["Anthropic also says it is delaying pretraining for its next frontier model while working on stronger security and alignment measures, although smaller research runs and post-training continue.", "Anthropic 也表示，為了加強資安與模型對齊措施，公司正延後下一款前沿模型的預訓練，但小規模研究實驗與後訓練仍持續進行。"]
+        ],
+        [
+          ["This is a self-assessment from one company, not an independent measurement of industry-wide risk.", "這是單一公司的自我評估，無法當作對整個產業風險的獨立衡量。"],
+          ["Terms such as “low” and “uncertain” necessarily involve judgment, particularly when discussing possible future capabilities.", "「低」和「不確定」等用語難免涉及主觀判斷，尤其是在討論模型未來可能具備的能力時。"],
+          ["Still, the update is notable because it publicly acknowledges less confidence in earlier safety conclusions and links that uncertainty to specific operational steps: stronger evaluations, restricted computing clusters, and additional work on agent security.", "儘管如此，這次更新仍值得注意，因為該公司公開承認對先前安全結論的信心減弱，並說明如何因應這份不確定性，包括加強評測、限制運算叢集的存取權限，以及進一步強化代理的安全性。"]
+        ]
+      ],
+      "words": [
+        ["catastrophic", "adj.", "causing damage or suffering on a very large scale", "災難性的，會造成嚴重損害的"],
+        ["automated", "adj.", "carried out by a system with little or no human input", "自動化的"],
+        ["reassessment", "n.", "a fresh judgment made after considering something again", "重新評估"],
+        ["assets", "n.", "valuable things or resources that a person or organization owns", "資產，有價值的資源"],
+        ["acknowledges", "v.", "openly accepts that something is true", "公開承認，坦承"]
+      ]
+    },
+    {
+      "title": "MathLens Separates Perception from Reasoning",
+      "zhTitle": "MathLens 分開評量視覺感知與推理能力",
+      "topic": "Research Archive",
+      "source": "Jiwan Chung et al. · arXiv",
+      "published": "2025-10-02",
+      "url": "https://arxiv.org/abs/2510.01719",
+      "archiveNote": "First submitted on October 2, 2025 and revised on October 23, 2026. Included here as background reading.",
+      "paragraphs": [
+        [
+          ["In a paper first submitted in 2025, Jiwan Chung and colleagues introduced MathLens, a benchmark for examining how multimodal language models solve geometry problems involving diagrams and text.", "Jiwan Chung 與共同作者在 2025 年首次提交的論文中，提出了 MathLens 這套基準測試，用來探討多模態語言模型如何解答結合圖形與文字的幾何題。"],
+          ["Rather than reporting one overall accuracy score, MathLens separates performance into several parts: visual perception, reasoning, and skills that specifically depend on combining information across visual and textual formats.", "MathLens 不只提供整體答對率，還把模型的表現拆分成幾個面向，包括視覺感知、推理，以及必須結合圖像與文字資訊才能發揮的能力。"]
+        ],
+        [
+          ["This distinction matters because a model can answer a diagram question correctly for different reasons.", "這樣區分很重要，因為模型答對一道看圖題的原因可能有好幾種。"],
+          ["It may accurately recognize a shape but use weak reasoning, or it may reason well from text while missing a visual detail.", "模型可能準確辨識出形狀，推理能力卻不強，也可能很會根據文字推理，卻漏看了一個圖形細節。"],
+          ["MathLens presents the same textbook-style problems in related forms, including text-only questions, questions that combine diagrams and text, and short checks of what a model sees.", "MathLens 把同一道教科書式的題目設計成幾種相關的形式，包括純文字題、圖文並用的題目，以及檢查模型看懂哪些內容的簡短問題。"],
+          ["This structure helps researchers identify which subskill a training method actually improves.", "這樣的設計有助於研究人員看出，一種訓練方法究竟提升了哪一項細部能力。"]
+        ],
+        [
+          ["The researchers report that reinforcement learning mainly improved visual grounding and robustness when diagrams changed, while text-based supervised fine-tuning mainly improved reflective reasoning.", "研究人員指出，強化學習主要提升了模型將資訊對應到圖中具體特徵的能力，也讓模型在圖形改變時表現更穩定，而以文字進行的監督式微調，主要改善了模型反思自身推理過程的能力。"],
+          ["Some remaining errors did not fit neatly into either category, suggesting that multimodal reasoning has its own unresolved challenges.", "仍有一些錯誤很難明確歸入這兩類中的任何一類，顯示多模態推理還有其特有的難題尚待解決。"],
+          ["The benchmark focuses on geometry, so its conclusions may not transfer directly to fields such as medicine or robotics.", "這項基準測試以幾何題為主，因此研究結論未必能直接套用到醫學或機器人等領域。"],
+          ["Its main contribution is methodological: a single benchmark score can hide important differences in how a model reaches an answer.", "這項研究的主要貢獻在於評測方法，指出單看基準測試的總分，可能會忽略模型在得出答案的過程中有哪些重要差異。"]
+        ]
+      ],
+      "words": [
+        ["perception", "n.", "the ability to notice and make sense of what the senses detect", "感知，解讀感官資訊的能力"],
+        ["distinction", "n.", "a difference that helps tell two ideas or things apart", "區別，差異"],
+        ["robustness", "n.", "the ability to keep working well when conditions change", "穩健性，條件改變時仍能維持表現的能力"],
+        ["reflective", "adj.", "involving careful thought about one's own ideas or actions", "反思的，會審視自身想法或行動的"],
+        ["methodological", "adj.", "related to the methods used to carry out research", "與研究方法有關的"]
+      ]
+    },
+    {
+      "title": "The UK AI Security Institute Publishes Draft Guidance for Frontier AI Controls",
+      "zhTitle": "英國 AI 安全研究所發布前沿 AI 管控指引草案",
+      "topic": "AI Governance",
+      "source": "UK Government / AI Security Institute",
+      "published": "2026-12-10",
+      "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+      "paragraphs": [
+        [
+          ["The UK’s AI Security Institute released three draft documents that outline voluntary technical practices for developers of frontier AI.", "英國 AI 安全研究所發布了三份草案，概述前沿 AI 開發者可自願採用的技術實務。"],
+          ["The drafts focus on knowing when an AI system goes wrong, retaining the ability to intervene, documenting risks, and being transparent about the speed and direction of model development.", "這些草案著重於如何察覺 AI 系統出錯、保留介入的能力、記錄風險，以及讓模型開發的速度與方向更加透明。"]
+        ],
+        [
+          ["The work is relevant as AI systems are increasingly able to use tools, run for longer periods, and take multi-step actions.", "隨著 AI 系統愈來愈能使用工具、長時間運作並採取多步驟行動，這項工作也愈顯重要。"],
+          ["In these settings, safety cannot depend only on whether a model gives a good answer in a benchmark.", "在這些情境下，不能只靠模型在基準測試中能否給出好答案來判斷它是否安全。"],
+          ["Developers also need monitoring, incident reporting, access controls, evaluation procedures, and clear ways for people to halt a system when necessary.", "開發者還需要監控機制、事件通報制度、存取控制與評測程序，也要讓人員清楚知道必要時如何停止系統運作。"]
+        ],
+        [
+          ["The documents are explicitly drafts and do not create legal obligations.", "這些文件明確標示為草案，沒有新增法律義務。"],
+          ["Their practical impact will depend on whether developers, governments, researchers, and standards bodies adopt compatible approaches.", "它們的實際影響取決於開發者、政府、研究人員與標準制定機構能否採用彼此相容的做法。"],
+          ["Voluntary guidance can provide useful shared language, but it does not by itself ensure that every organization has the resources or incentives to implement robust controls.", "自願性指引能為各方提供有用的共通語言，但光靠指引並不能確保每個組織都有足夠的資源或誘因，去落實健全的管控措施。"],
+          ["Still, publishing early technical proposals is useful: it creates material for scrutiny before practices become deeply embedded in major AI deployments.", "儘管如此，及早公布技術提案仍有價值，能讓各界在這些做法深植於大規模 AI 部署之前，先仔細檢視提案內容。"]
+        ]
+      ],
+      "words": [
+        ["voluntary", "adj.", "done by choice without a requirement to do so", "自願的，非強制的"],
+        ["intervene", "v.", "step into a situation to change what is happening", "介入，干預"],
+        ["halt", "v.", "bring an activity or process to a stop", "使停止，中止"],
+        ["incentives", "n.", "benefits or other reasons that encourage someone to act", "誘因，促使人採取行動的因素"],
+        ["scrutiny", "n.", "close and careful examination", "仔細審查，嚴密檢視"]
+      ]
+    },
+    {
+      "title": "The CellOS Brain Challenge Tests How Digital Circuits Adapt After Mistakes",
+      "zhTitle": "CellOS 大腦挑戰賽測試數位電路如何在犯錯後調整",
+      "topic": "Machine Learning",
+      "source": "FINAL-Bench / Hugging Face",
+      "published": "2026-12-12",
+      "url": "https://huggingface.co/blog/FINAL-Bench/the-brain-teaching-challenge-how-would-you-teach-1",
+      "paragraphs": [
+        [
+          ["FINAL-Bench announced the CellOS Brain Challenge, an open competition about how a small digital circuit should learn from feedback.", "FINAL-Bench 公布了 CellOS 大腦挑戰賽，這項公開競賽探討小型數位電路該如何從回饋中學習。"],
+          ["Participants design a teaching strategy for a system that must choose between two actions after seeing different signals.", "參賽者要為一套系統設計教學策略，讓它在接收到不同訊號後，從兩個動作中選出一個。"],
+          ["They decide what the system practices, when it retries after a mistake, and how strongly success or failure changes later behavior.", "他們要決定系統練習什麼、犯錯後何時重試，以及成功或失敗對後續行為的影響有多大。"]
+        ],
+        [
+          ["The challenge is deliberately simple, but it addresses a difficult question in learning systems: when an error occurs, should a model repeat the lesson, change its rule, or preserve what it already knows?", "這項挑戰刻意採用簡單的設計，卻觸及學習系統的一個難題：出錯時，模型該重做同一份練習、改變規則，還是保留已經學會的知識？"],
+          ["In one public comparison, allowing a retry helped one track but hurt another.", "在一次公開比較中，允許重試讓系統在一個賽道上表現得更好，卻在另一個賽道上表現得更差。"],
+          ["This reflects a real trade-off between adapting to genuine change and overreacting to misleading feedback.", "這反映出一項實際的取捨：既要能適應真正的變化，又要避免對誤導性的回饋反應過度。"]
+        ],
+        [
+          ["The competition includes nine tracks that vary noise, time for retraining, and the number of rules that change.", "比賽設有九個賽道，各賽道的雜訊程度、重新訓練的時間和發生變動的規則數量各不相同。"],
+          ["It offers reproducible code and a live leaderboard, which can make comparisons easier to inspect.", "主辦方提供能重現實驗結果的程式碼和即時排行榜，方便大家檢視比較結果。"],
+          ["However, a digital circuit with a fixed teaching budget is far simpler than a modern neural network or real-world agent.", "然而，教學次數固定的數位電路，遠比現代神經網路或在真實環境中運作的代理簡單。"],
+          ["Results should therefore be treated as evidence about a controlled learning problem, not a general recipe for training advanced AI.", "因此，這些結果可以幫助我們理解受控條件下的學習問題，但不足以當作訓練進階 AI 的通用方法。"]
+        ]
+      ],
+      "words": [
+        ["circuit", "n.", "a set of connected electronic parts that carries or processes signals", "電路"],
+        ["deliberately", "adv.", "in a way that is planned or intentional", "刻意地，有意地"],
+        ["trade-off", "n.", "a choice that involves giving up one benefit to gain another", "取捨，權衡"],
+        ["misleading", "adj.", "likely to make someone believe something that is incorrect", "容易誤導人的"],
+        ["reproducible", "adj.", "able to produce the same result when repeated under the same conditions", "可重現的"]
+      ]
+    }
+  ]
+}

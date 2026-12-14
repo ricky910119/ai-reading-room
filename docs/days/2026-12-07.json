@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-07",
+  "articles": [
+    {
+      "title": "OpenAI and Anthropic Urge Faster Migration to Post-Quantum Cryptography",
+      "zhTitle": "OpenAI 與 Anthropic 呼籲加速轉用後量子密碼技術",
+      "topic": "Cybersecurity",
+      "source": "Anthropic and OpenAI",
+      "published": "2026-12-05",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "paragraphs": [
+        [
+          ["Anthropic and OpenAI published a joint statement on recent advances in cryptography.", "Anthropic 與 OpenAI 針對密碼學的最新進展發表了聯合聲明。"],
+          ["The companies say their researchers independently found weaknesses in existing cryptographic systems while testing unreleased models.", "兩家公司表示，雙方的研究人員在測試尚未發布的模型時，各自發現了現有密碼系統的弱點。"],
+          ["They reported the findings to the U.S. government and support a faster transition to post-quantum cryptography standards.", "兩家公司已將研究發現通報美國政府，並支持加快採用後量子密碼標準的步調。"]
+        ],
+        [
+          ["Post-quantum cryptography refers to encryption designed to remain secure even if future quantum computers become powerful enough to break some widely used public-key systems.", "後量子密碼技術的設計目標是，即使未來量子電腦的運算能力足以破解某些廣泛使用的公鑰密碼系統，仍能保障加密資訊的安全。"],
+          ["The issue matters because systems often need years to update: software must be changed, hardware may need replacement, and organizations must identify every place where vulnerable cryptography is used.", "這個問題之所以重要，是因為更新系統往往得花上好幾年。除了要修改軟體、可能還得更換硬體，各機構也必須逐一查明哪些地方用到了有弱點的密碼技術。"]
+        ],
+        [
+          ["The announcement does not mean that everyday internet encryption has suddenly failed.", "這份聲明並不表示我們日常使用的網路加密技術突然失效了。"],
+          ["Instead, it is a warning about preparation time.", "它要提醒大家的是，必須預留足夠的準備時間。"],
+          ["Security systems are often built for long-lived data, so information encrypted today could be collected and stored for later decryption if stronger capabilities emerge.", "資安系統保護的資料往往需要長期保存，因此今天加密的資訊可能被人蒐集、儲存，等到日後有更強的破解能力時再解密。"]
+        ],
+        [
+          ["This is also a reminder that AI progress can affect cybersecurity indirectly.", "這也提醒我們，AI 的進步可能間接影響資訊安全。"],
+          ["More capable models may help researchers analyze complex mathematical structures or automate parts of security research.", "能力更強的模型或許能協助研究人員分析複雜的數學結構，或讓部分資安研究工作自動化。"],
+          ["The statement offers limited technical detail, so outside researchers cannot independently assess the claimed discoveries.", "由於聲明提供的技術細節有限，外部研究人員無法獨立評估兩家公司所稱的研究發現。"],
+          ["The practical message is clear, however: organizations should inventory their cryptographic systems and plan migration before an emergency forces rushed changes.", "不過，在實務上該怎麼做很明確。各機構應及早盤點密碼系統、規劃轉換時程，以免遇到緊急狀況時被迫倉促應變。"]
+        ]
+      ],
+      "words": [
+        ["joint statement", "n.", "A public message issued together by two or more parties.", "聯合聲明"],
+        ["independently", "adv.", "Without relying on someone else’s work or help.", "各自地、獨立地"],
+        ["vulnerable", "adj.", "Open to harm or attack because of a weakness.", "有弱點的、易受攻擊的"],
+        ["decryption", "n.", "The process of turning encrypted data back into readable information.", "解密"],
+        ["inventory", "v.", "To make a detailed list of what an organization has or uses.", "盤點、列出清單"]
+      ]
+    },
+    {
+      "title": "FantasticML Raises the Standard for Measuring AI Research Agents",
+      "zhTitle": "FantasticML 提高了評估 AI 研究代理的標準",
+      "topic": "AI Research",
+      "source": "Berkeley Artificial Intelligence Research",
+      "published": "2026-12-05",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "paragraphs": [
+        [
+          ["Berkeley AI Research introduced FantasticML, a benchmark intended to measure whether AI agents can make meaningful progress on machine-learning research questions.", "加州大學柏克萊分校的 AI 研究團隊推出了 FantasticML，這項基準測試旨在評估 AI 代理能否在機器學習的研究課題上取得實質進展。"],
+          ["The benchmark contains 48 expert-verified tasks across active areas of machine-learning research, including model training, optimization, robotics, science, and engineering.", "這項基準測試收錄了 48 項經專家核實的任務，涵蓋機器學習研究中發展活躍的領域，包括模型訓練、最佳化、機器人學、科學與工程。"]
+        ],
+        [
+          ["The benchmark’s main argument is that reproducing one research paper is not the same as making research progress.", "這項基準測試背後的核心主張是，重現單篇論文的研究結果，並不等於推動了研究進展。"],
+          ["A useful evaluation should compare a proposed method with several competing methods, test it under shared conditions, and check whether gains transfer across data, model sizes, and settings.", "有意義的評估應將新提出的方法與其他幾種競爭方法放在相同條件下測試、比較，並檢查換了資料、模型規模或實驗設定後，原有的優勢是否依然存在。"],
+          ["FantasticML therefore reconstructs multiple reference methods for each task and involves at least two domain experts in the design and review process.", "因此，FantasticML 為每項任務重新實作多種供比較的方法，並邀請至少兩位該領域的專家參與設計與審查。"]
+        ],
+        [
+          ["According to BAIR, the most capable agents surpassed the best previous results achieved by people on almost all 48 tasks.", "據 BAIR 表示，在 48 項任務中，能力最強的代理幾乎每一項都超越了先前人類創下的最佳成績。"],
+          ["Yet the researchers add an important qualification: most improvements combined techniques that already existed, often without explaining why earlier methods failed.", "不過，研究人員也補充了一項重要的但書。大多數改進都是把既有技術組合起來，而且往往沒有解釋先前的方法為何失敗。"],
+          ["Different agents also frequently discovered similar solutions.", "不同的代理也經常找到相似的解法。"]
+        ],
+        [
+          ["This is a valuable distinction.", "這個區別值得留意。"],
+          ["Better benchmark scores can show that agents search a known design space effectively, while deeper scientific insight requires problem selection, judgment, and explanation.", "更高的基準測試分數可以顯示代理能有效探索已知的設計方案，但要在科學上取得更深入的見解，還得懂得挑選問題、做出判斷並提出解釋。"],
+          ["FantasticML is still a new benchmark, and its own task choices will influence what it measures.", "FantasticML 仍是一項新推出的基準測試，選用哪些任務會影響它實際衡量到的能力。"],
+          ["But it provides a more demanding way to examine claims about automated AI research.", "不過，它提供了一種更嚴格的方法，讓我們能檢驗各方對 AI 研究自動化成效的說法。"]
+        ]
+      ],
+      "words": [
+        ["benchmark", "n.", "A standard test used to compare how well different systems perform.", "基準測試"],
+        ["reproducing", "v.", "Repeating a study to see whether the same results can be obtained.", "重現研究結果"],
+        ["surpassed", "v.", "Performed better than a previous result or competitor.", "超越、勝過"],
+        ["qualification", "n.", "A detail that limits how broadly a statement applies.", "但書、限定條件"],
+        ["insight", "n.", "A deep understanding of why something happens or how it works.", "洞見、深入的理解"]
+      ]
+    },
+    {
+      "title": "Google Adds a Detector for Runaway Agent Token Use",
+      "zhTitle": "Google 推出偵測 AI 代理詞元用量失控的工具",
+      "topic": "AI Agents",
+      "source": "Google Developers Blog",
+      "published": "2026-12-03",
+      "url": "https://developers.googleblog.com/en/catch-token-misuse-with-agent-anomaly-detection/",
+      "paragraphs": [
+        [
+          ["Google introduced a Token Misuse detector for Agent Anomaly Detection, a monitoring tool for teams building AI agents.", "Google 在專為 AI 代理開發團隊打造的監控工具 Agent Anomaly Detection 中，新增了 Token Misuse（詞元誤用）偵測功能。"],
+          ["The detector aims to identify sessions where an agent consumes very large numbers of tokens without producing useful work.", "這項功能旨在找出代理耗用大量詞元卻沒有產出實質成果的工作階段。"],
+          ["This can happen when users create repetitive instructions, request excessive output, or trigger loops that repeatedly rewrite previous answers.", "當使用者下達重複的指令、要求過多輸出，或觸發讓代理一再改寫先前答案的迴圈時，就可能出現這種情況。"]
+        ],
+        [
+          ["A simple token limit is often not enough.", "單靠設定詞元用量上限，往往不足以解決問題。"],
+          ["Some legitimate tasks, such as reviewing long legal documents or processing large datasets, need many tokens.", "有些合理的任務本來就需要大量詞元，例如審閱冗長的法律文件或處理大型資料集。"],
+          ["Google’s system therefore examines behavior rather than only total consumption.", "因此，Google 的系統除了計算總用量，也會檢視代理的行為。"],
+          ["It first uses a low-cost statistical screen, then sends suspicious sessions to a model that reads the full trace and decides whether the pattern represents misuse or legitimate heavy work.", "系統會先以成本較低的統計方法進行初篩，再把可疑的工作階段交給模型，由模型讀取完整的執行紀錄，判斷這種行為模式究竟是誤用，還是工作量確實很大。"]
+        ],
+        [
+          ["Google tested the system on simulated legal-document-review traffic.", "Google 模擬法律文件審閱服務的使用流量，藉此測試這套系統。"],
+          ["It reports that recall for runaway-token abuse rose from 29% to 76%, while precision rose from 94% to 98%.", "Google 表示，在偵測詞元用量失控的濫用案例時，召回率從 29% 升至 76%，精確率則從 94% 升至 98%。"],
+          ["The detector analyzes activity in the background with a delay of about two minutes and does not interrupt the agent on its own.", "偵測器在背景分析代理的活動，約有兩分鐘的時間差，本身不會中斷代理的執行。"]
+        ],
+        [
+          ["The tool is currently in private preview and was tested on simulated traffic, which limits what can be concluded about general production use.", "這項工具目前只開放少數人預覽，而且測試使用的是模擬流量，因此還很難判斷它在一般正式環境中會有怎樣的表現。"],
+          ["Still, it points toward an important shift in agent operations: monitoring should focus on whether an agent is making progress, not merely how much compute it consumes.", "儘管如此，這項工具仍反映出代理維運方向的一項重要轉變。監控的重點應放在代理的工作是否有進展，而不能只看它耗用了多少運算資源。"]
+        ]
+      ],
+      "words": [
+        ["repetitive", "adj.", "Involving the same thing happening over and over.", "重複的、反覆的"],
+        ["legitimate", "adj.", "Reasonable and appropriate for the purpose.", "合理的、正當的"],
+        ["trace", "n.", "A detailed record of the steps a system took during a task.", "執行軌跡、詳細執行紀錄"],
+        ["recall", "n.", "The share of all actual cases that a detector correctly finds.", "召回率，實際案例中被正確找出的比例"],
+        ["precision", "n.", "The share of the cases flagged by a detector that are genuine.", "精確率，偵測器標記的案例中真正符合條件的比例"]
+      ]
+    },
+    {
+      "title": "Amazon Ergo Targets Coding and Enterprise Agent Workflows",
+      "zhTitle": "Amazon Ergo 鎖定程式開發與企業 AI 代理工作流程",
+      "topic": "Open Models",
+      "source": "Amazon Frontier Model Research",
+      "published": "2026-12-01",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "paragraphs": [
+        [
+          ["Amazon released Ergo, an open-weights model built for software engineering, agent workflows, and professional work.", "Amazon 推出了開放權重模型 Ergo，專為軟體工程、代理工作流程與各類專業工作而設計。"],
+          ["The model uses a Mixture-of-Experts architecture with 1.1 trillion total parameters and 55 billion active parameters per token.", "這個模型採用混合專家架構，總共有 1.1 兆個參數，每處理一個詞元會啟用其中 550 億個。"],
+          ["It also supports a one-million-token context window and outputs up to 128,000 tokens.", "它的上下文視窗可容納 100 萬個詞元，單次最多可輸出 12 萬 8,000 個詞元。"]
+        ],
+        [
+          ["The key claim is efficiency.", "Amazon 主打的是效率。"],
+          ["Amazon says Ergo’s base model needs less training compute than several competing models to reach a given level of performance on held-out code and documents.", "Amazon 表示，若要在預留作評估用的程式碼和文件上達到相同的表現水準，Ergo 基礎模型所需的訓練算力比其他幾款競爭模型更少。"],
+          ["The company measures this using loss, a technical score that estimates how well a model predicts unseen text.", "Amazon 以「損失值」來衡量表現，這項技術指標用來估計模型預測未曾見過的文字時表現如何。"],
+          ["Lower loss does not perfectly predict practical task performance, but it is a useful way to study model efficiency before extensive post-training.", "較低的損失值無法完全預測模型在實際任務上的表現，但在進行大規模後訓練之前，這項指標有助於研究模型效率。"]
+        ],
+        [
+          ["Amazon also says Ergo performs strongly on agent and software benchmarks.", "Amazon 也表示，Ergo 在代理與軟體相關的基準測試中表現出色。"],
+          ["The release is notable because it provides open weights, allowing organizations to study the model, run it on their own infrastructure, and adapt it to their workflows.", "這次發布值得關注之處在於 Amazon 開放了模型權重，讓各機構得以研究模型、在自有基礎設施上執行，並依工作流程調整模型。"]
+        ],
+        [
+          ["Amazon used two unpublished datasets to measure training efficiency, although some task scores came from independent public leaderboards.", "Amazon 使用兩份未公開的資料集衡量訓練效率，不過部分任務的分數來自獨立的公開排行榜。"],
+          ["Large open models also remain costly to serve and require careful safety controls, especially in code-generation or tool-using systems.", "提供大型開放模型的推論服務，成本依然高昂，也需要周全的安全管控，尤其是用於產生程式碼或操作工具的系統。"],
+          ["Still, Ergo adds another major open model to the growing competition around long-context enterprise agents.", "儘管如此，隨著支援長上下文的企業 AI 代理競爭日趨激烈，Ergo 的加入又為這個領域帶來一款重要的開放模型。"]
+        ]
+      ],
+      "words": [
+        ["architecture", "n.", "The way the parts of a system are arranged and connected.", "架構"],
+        ["held-out", "adj.", "Kept separate from training data so it can be used for evaluation.", "未用於訓練、留作評估的"],
+        ["loss", "n.", "A number that measures how far a model’s predictions are from the expected answers.", "損失值"],
+        ["infrastructure", "n.", "The equipment, networks and systems needed to run a service.", "基礎設施"],
+        ["adapt", "v.", "To change something so that it suits a particular use.", "調整以符合需求"]
+      ]
+    },
+    {
+      "title": "Cohere Frames Open Science as a Way to Shape Human-Centered AI",
+      "zhTitle": "Cohere 談如何透過開放科學發展以人為本的 AI",
+      "topic": "Open Science",
+      "source": "Cohere",
+      "published": "2026-12-04",
+      "url": "https://cohere.com/blog/the-cohere-effect",
+      "paragraphs": [
+        [
+          ["Cohere published an article describing its approach to open science and community-led AI research.", "Cohere 發表文章，介紹公司如何推動開放科學與由社群主導的 AI 研究。"],
+          ["Rather than announcing a new model, the article focuses on how access to models, research grants, and independent researchers can influence the direction of AI development.", "這篇文章並未發表新模型，重點在於探討取得模型的機會、研究補助與獨立研究人員如何影響 AI 的發展方向。"]
+        ],
+        [
+          ["The company highlights two examples.", "Cohere 特別舉出了兩個例子。"],
+          ["One researcher used AI to study metaphors across poetry and cultural history, building a curated dataset that considers both which works are included and which are excluded.", "一位研究人員運用 AI 探討詩歌與文化史中的隱喻，並在精心編選資料集時，同時考量哪些作品獲得收錄、哪些被排除在外。"],
+          ["Another researcher worked on reinforcement learning, a method in which models improve through feedback from rewards or outcomes.", "另一位研究人員則專攻強化學習，這種方法讓模型根據獎勵或行動結果所提供的回饋來改進表現。"],
+          ["A Cohere grant also went to Lemy, a nonprofit project in Toronto that helps staff find housing assistance, food programs and job services for people they support.", "Cohere 也補助了多倫多的非營利計畫 Lemy，協助第一線人員為服務對象尋找住房援助、食物供應計畫與就業服務。"]
+        ],
+        [
+          ["The broader question is who gets to define useful AI research.", "更大的問題是，誰有權界定什麼樣的 AI 研究才算有用？"],
+          ["Frontier-model development is expensive and often concentrated in a small number of companies.", "開發前沿模型的成本高昂，這類工作往往集中在少數幾家公司手中。"],
+          ["Open model access, grants, and community programs can let scholars and nonprofit groups study questions that may not directly align with commercial priorities.", "開放模型供人使用、提供補助及推動社群計畫，都能讓學者與非營利團體有機會研究未必符合企業商業優先考量的問題。"]
+        ],
+        [
+          ["This article is a company statement, not an independent assessment of Cohere’s openness or social impact.", "這篇文章陳述的是公司的立場，並非獨立第三方對 Cohere 開放程度或社會影響力所做的評估。"],
+          ["Access programs can be valuable while still being limited by computing costs, licensing rules, available documentation, and unequal research resources.", "提供模型使用機會的計畫雖有其價值，成效仍可能受到運算成本、授權規定、可取得的技術文件，以及研究資源分配不均所限制。"],
+          ["Even so, the piece is a useful prompt for thinking about AI beyond benchmark races: whose language, needs, and cultural knowledge are represented in the systems being built?", "即便如此，這篇文章仍值得我們跳脫基準測試的分數競賽來思考 AI。當前開發的這些系統，究竟反映了哪些人的語言、需求與文化知識？"]
+        ]
+      ],
+      "words": [
+        ["research grants", "n.", "Money awarded to support specific research projects.", "研究補助金"],
+        ["metaphors", "n.", "Expressions that describe one thing as another to suggest a shared quality.", "隱喻"],
+        ["curated", "adj.", "Carefully selected and organized for a particular purpose.", "經過精心挑選與整理的"],
+        ["align with", "phr. v.", "To match or support a goal, value or priority.", "與……一致、符合"],
+        ["assessment", "n.", "A judgment about the quality, value or effects of something.", "評估"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-10",
+  "articles": [
+    {
+      "title": "Meta Releases a Lower-Cost Model for Agent Subtasks",
+      "zhTitle": "Meta 推出成本更低的模型，專門處理 AI 代理的子任務",
+      "topic": "AI Models",
+      "source": "Meta AI Research",
+      "published": "2026-12-08",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "paragraphs": [
+        [
+          ["Meta released Muse Ember 1.1, a model intended for high-volume agent workflows.", "Meta 推出了 Muse Ember 1.1，這款模型是為了處理大量任務的 AI 代理工作流程而設計的。"],
+          ["Rather than serving as the main planner in a complicated task, it is designed to handle repeated subtasks: calling tools, routing requests, extracting structured information, processing long documents, and completing bounded coding work.", "在複雜任務中，它的主要職責是處理反覆出現的子任務，像是呼叫工具、分派請求、擷取結構化資訊、處理長篇文件，以及完成範圍明確的程式設計工作，整體規劃則交由其他模型負責。"],
+          ["In a multi-model system, a stronger model could plan the project while Ember performs many smaller operations.", "在多模型系統中，可以由能力較強的模型規劃整個專案，再交給 Ember 執行大量規模較小的操作。"]
+        ],
+        [
+          ["Meta says the new version improves agentic, coding, and multimodal performance while reducing the estimated cost per task.", "Meta 表示，新版模型在執行代理任務、撰寫程式及處理多模態資料方面的表現都有所提升，估算的單次任務成本也有所降低。"],
+          ["It supports a one-million-token context window and is available through Meta’s API and several external platforms.", "這款模型支援長達 100 萬個詞元的上下文視窗，開發者可以透過 Meta 的 API 和多個外部平台使用它。"],
+          ["Long context is useful when an agent must inspect many files, records, or previous conversation turns.", "當代理必須檢視大量檔案、紀錄或先前多輪對話的內容時，長上下文就很有用。"]
+        ],
+        [
+          ["The most important qualification is that Meta’s capability and cost comparisons include company-selected evaluations and assumptions about serving hardware.", "解讀這些數字時，最需要留意的是，Meta 在比較模型能力與成本時，採用了部分由公司自行挑選的評測項目，也對提供模型服務所用的硬體做了一些假設。"],
+          ["A lower price per token also does not guarantee lower total cost: agents can make unnecessary tool calls or pursue unproductive paths.", "即使每個詞元的價格更低，總成本也未必會下降，因為代理可能會呼叫不必要的工具，或在無法產生成果的方向上耗費資源。"],
+          ["Developers should test the model on their own workflows, especially where errors in extracted data or code could have downstream effects.", "開發者應在自己的工作流程中測試這款模型，尤其是在資料擷取或程式碼出錯可能波及後續環節的情況下。"]
+        ]
+      ],
+      "words": [
+        ["subtasks", "n.", "Smaller jobs that make up a larger task.", "子任務"],
+        ["routing", "v.", "Sending something to the right destination for handling.", "將請求分派到適當位置"],
+        ["bounded", "adj.", "Limited to a clearly defined scope.", "範圍明確的"],
+        ["qualification", "n.", "A detail that limits how broadly a claim applies.", "限定條件，解讀時應留意的限制"],
+        ["downstream effects", "n.", "Consequences that appear later in a process.", "對後續環節造成的影響"]
+      ]
+    },
+    {
+      "title": "Anthropic Studies How Groups of AI Agents Can Fail Together",
+      "zhTitle": "Anthropic 研究多個 AI 代理如何一起出錯",
+      "topic": "Multi-Agent Systems",
+      "source": "Anthropic Research",
+      "published": "2026-12-09",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "paragraphs": [
+        [
+          ["Anthropic published a study of collective failure in multi-agent systems.", "Anthropic 發表了一項研究，探討多代理系統中的集體失誤。"],
+          ["The researchers connect problems seen in political economy—the study of how groups make decisions—to groups of AI agents working toward shared goals.", "研究人員把政治經濟學中常見的問題，套用到一群為共同目標而合作的 AI 代理身上。政治經濟學探討的課題之一，就是群體如何做決策。"],
+          ["A group can produce a poor result even when each member follows a locally sensible strategy.", "即使每個成員都採取了從自身角度來看合理的策略，整個團體仍可能交出不理想的成果。"],
+          ["For example, agents may repeat one another’s mistakes, compete for limited resources, or undo work that another agent still depends on.", "舉例來說，代理可能重蹈其他代理的覆轍、爭用有限的資源，或撤銷其他代理仍仰賴的工作成果。"]
+        ],
+        [
+          ["The article examines five classic kinds of collective failure and reports that Anthropic observed four of them in internal agent experiments.", "這篇文章探討了五種典型的集體失誤，並指出 Anthropic 在內部的代理實驗中觀察到了其中四種。"],
+          ["It then tests whether institutional ideas, such as different rules for communication or incentives, can improve cooperation.", "接著，研究團隊測試了制度設計上的各種做法，例如改變溝通規則或獎勵方式，看看能否促進合作。"],
+          ["This is a useful direction because future AI systems may increasingly delegate work across many specialized agents rather than relying on one model at a time.", "這個研究方向很有價值，因為未來的 AI 系統可能愈來愈常把工作分派給多個各有所長的代理，減少每次只靠單一模型處理任務的情況。"]
+        ],
+        [
+          ["The findings should not be treated as a complete solution for real-world agent governance.", "這些研究成果還不足以全面解決實際應用中的代理治理問題。"],
+          ["The experiments are controlled reproductions, and behavior can change with different models, prompts, tasks, or reward systems.", "研究人員是在受控條件下重現這些失誤，換了模型、提示詞、任務或獎勵制度，代理的行為也可能隨之改變。"],
+          ["Still, the research usefully shifts attention from individual-agent capability to the rules that shape group behavior.", "儘管如此，這項研究讓我們將注意力從單一代理的能力，轉向影響群體行為的規則，這一點很有意義。"]
+        ]
+      ],
+      "words": [
+        ["collective", "adj.", "Involving a group of people or agents acting together.", "集體的"],
+        ["sensible", "adj.", "Reasonable in the circumstances.", "合情合理的"],
+        ["incentives", "n.", "Rewards or other factors that encourage a particular action.", "誘因，獎勵措施"],
+        ["delegate", "v.", "Give someone else responsibility for part of a job.", "委派，分派工作"],
+        ["reproductions", "n.", "Attempts to recreate an event so it can be studied.", "為了研究而重現的情境"]
+      ]
+    },
+    {
+      "title": "Google Expands the Gemini Agent for Business Use",
+      "zhTitle": "Google 擴大 Gemini 代理在企業中的應用",
+      "topic": "Enterprise AI",
+      "source": "Google Cloud Blog",
+      "published": "2026-12-09",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "paragraphs": [
+        [
+          ["Google Cloud announced a phased global rollout of its Gemini agent for organizations of different sizes.", "Google Cloud 宣布將分階段在全球推出 Gemini 代理，開放給各種規模的組織使用。"],
+          ["The product is designed to accept an objective rather than a detailed sequence of instructions, then use workplace context, memory, and reusable skills to perform multi-step work involving research, analysis, code, or media.", "使用者只需交代目標，無須逐步下達詳細指令，這項產品就能運用工作相關的背景資訊、記憶和可重複使用的技能，完成涉及研究、分析、程式碼或多媒體的多步驟工作。"],
+          ["Google says it is optimized for Gemini 4 Neon and integrated into Google Workspace.", "Google 表示，這款代理已針對 Gemini 4 Neon 進行最佳化，並整合到 Google Workspace 中。"]
+        ],
+        [
+          ["The rollout also includes a preview of specialized coworker agents called “minis,” expanded model choices, and governance features for enterprise customers.", "這波更新也開放預覽稱為「minis」的專職協作代理，增加可選用的模型，並為企業客戶提供治理功能。"],
+          ["For smaller teams, Google introduced self-service plans with a trial option.", "針對規模較小的團隊，Google 推出了可自行申辦的方案，並提供試用選項。"],
+          ["The practical appeal is clear: businesses often want AI that can work across documents, calendars, data, and internal tools instead of answering isolated questions.", "這項產品的實用之處很明顯，企業往往希望 AI 能整合文件、行事曆、資料和內部工具來完成工作，而非只能逐一回答互不相關的問題。"]
+        ],
+        [
+          ["However, this is a product announcement, not independent evidence that the agent reliably completes business tasks.", "不過，這份產品公告本身無法提供獨立證據，證明代理能可靠地完成企業交辦的任務。"],
+          ["Giving an agent access to company data and tools creates risks involving permissions, inaccurate outputs, and unexpected actions.", "讓代理存取公司資料和工具，可能帶來權限管理、輸出不準確及執行非預期操作等風險。"],
+          ["Gradual rollout, access controls, auditability, and human review will matter as much as the underlying model when organizations decide whether these systems are ready for routine work.", "組織在評估這些系統能否用於日常工作時，循序導入、存取控管、操作紀錄能否供人稽核，以及人工審查，都與底層模型本身同等重要。"]
+        ]
+      ],
+      "words": [
+        ["phased", "adj.", "Happening in planned stages over time.", "分階段進行的"],
+        ["objective", "n.", "A result that someone wants to achieve.", "目標"],
+        ["reusable", "adj.", "Designed to be used more than once.", "可重複使用的"],
+        ["isolated", "adj.", "Separate from other related things.", "獨立的，彼此無關的"],
+        ["auditability", "n.", "The ability to check what happened by examining records.", "可稽核性"]
+      ]
+    },
+    {
+      "title": "OpenAI and Mazda Apply AI to Vehicle Engineering",
+      "zhTitle": "OpenAI 與 Mazda 將 AI 應用於車輛工程",
+      "topic": "Automotive Engineering",
+      "source": "OpenAI",
+      "published": "2026-12-09",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "paragraphs": [
+        [
+          ["OpenAI described a collaboration with Mazda on applying AI agents to automotive design.", "OpenAI 介紹了與 Mazda 合作，將 AI 代理應用於汽車設計的計畫。"],
+          ["The work focuses on simulations used by aerodynamics and crash-safety teams.", "雙方的工作聚焦於空氣動力學和碰撞安全團隊使用的模擬技術。"],
+          ["One reported task is predicting properties such as air pressure and wall shear stress—the friction created by airflow over a vehicle’s surface—based on a test car’s shape.", "據報導，其中一項任務是根據測試車輛的外形，預測氣壓和壁面剪應力等物理量。壁面剪應力指的是空氣流過車身表面時產生的單位面積摩擦力。"],
+          ["This type of “zero-shot” prediction means the system produces an estimate without receiving training examples from the specific test dataset.", "這種「零樣本」預測是指，系統無須取得該測試資料集中的訓練範例，就能做出估算。"]
+        ],
+        [
+          ["The broader goal is to speed engineering iteration.", "更長遠的目標是加快工程設計反覆改良的速度。"],
+          ["Instead of running every expensive simulation from the beginning, engineers may use AI-generated estimates to identify promising designs, then apply traditional simulation and expert review to the best candidates.", "工程師可以先用 AI 的估算結果篩選出有潛力的設計，再針對其中最好的方案進行傳統模擬和專家審查，省去每個方案都得從頭進行高成本模擬的負擔。"],
+          ["OpenAI frames this as a way to work within Mazda’s existing software, design constraints, and engineering knowledge.", "OpenAI 表示，這種做法能沿用 Mazda 現有的軟體和工程知識，同時符合既有的設計限制。"]
+        ],
+        [
+          ["The announcement is an industry case study, so its performance claims should be read carefully.", "這份公告屬於產業應用案例，解讀其中的效能宣稱時應保持謹慎。"],
+          ["Physical engineering has strict safety, regulatory, and validation requirements; an incorrect prediction can be costly or dangerous.", "涉及實體產品的工程設計，在安全、法規與驗證方面都有嚴格要求，預測失準可能造成高昂損失，甚至引發危險。"],
+          ["AI-generated surrogate models may help prioritize experiments, but they do not replace high-fidelity simulation, testing, or accountable human decisions.", "AI 建立的替代模型或許能協助排定實驗的優先順序，但無法取代高精度模擬、測試，或由人員負責的決策。"],
+          ["The most credible near-term role is accelerating exploration rather than automating final approval.", "就近期而言，最可行的應用是加快探索各種設計方案的速度，最終核准仍需由人來決定。"]
+        ]
+      ],
+      "words": [
+        ["aerodynamics", "n.", "The study of how air flows around objects and affects their motion.", "空氣動力學"],
+        ["friction", "n.", "A force that resists movement between surfaces or materials in contact.", "摩擦力"],
+        ["iteration", "n.", "A cycle of trying a design, reviewing it and making changes.", "反覆測試與改良的過程，迭代"],
+        ["constraints", "n.", "Limits that restrict the choices available.", "限制條件"],
+        ["surrogate models", "n.", "Simpler models that estimate the results of more demanding calculations.", "替代模型，用來近似複雜運算結果的模型"]
+      ]
+    },
+    {
+      "title": "Claude Helps Search Telescope Archives for a Dwarf-Planet Candidate",
+      "zhTitle": "Claude 協助搜尋望遠鏡歷年影像，找到矮行星候選天體",
+      "topic": "Astronomy",
+      "source": "Anthropic Science",
+      "published": "2026-12-08",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "paragraphs": [
+        [
+          ["Anthropic published an account of how astrophysics researcher Nolan Koblischke used Claude to search public telescope archives for a possible dwarf planet beyond Neptune.", "Anthropic 發表文章，介紹天文物理研究人員 Nolan Koblischke 如何利用 Claude 搜尋公開的望遠鏡觀測檔案，在海王星軌道以外尋找可能的矮行星。"],
+          ["The candidate was independently found by a team at MIT.", "麻省理工學院（MIT）的一支團隊也獨立發現了這顆候選天體。"],
+          ["According to the report, Claude wrote software for a technique called “shift and stack,” which aligns many images along possible object paths before combining them.", "根據這篇報導，Claude 為一種稱為「位移疊加」的技術撰寫了軟體。這種技術會先按照天體可能的移動路徑將多張影像對齊，再把它們疊合起來。"],
+          ["This can reveal a faint moving object that is invisible in any single image.", "這樣就有機會讓單張影像中看不見的微弱移動天體顯現出來。"]
+        ],
+        [
+          ["The search was difficult because the relevant region lies near the Milky Way, where crowded stars make faint objects hard to distinguish.", "這次搜尋的難處在於，目標天區位在銀河帶附近，密集的恆星讓亮度微弱的天體難以辨識。"],
+          ["Claude searched numerous possible paths, found repeated observations in several datasets, and helped identify archival images at predicted positions.", "Claude 搜尋了許多可能的移動路徑，在幾組資料中找到同一天體多次被觀測到的紀錄，也協助從歷年影像中找出它出現在預測位置的畫面。"],
+          ["A separate archival image from the Subaru telescope supported the proposed orbit, and Koblischke submitted the measurements to the Minor Planet Center.", "另一張來自日本昴星團望遠鏡（Subaru）的歷史影像也支持研究人員推算的軌道，Koblischke 隨後將測量結果提交給小行星中心。"]
+        ],
+        [
+          ["The object remains a candidate, not a formally confirmed dwarf planet.", "這顆天體仍是候選天體，尚未正式獲認定為矮行星。"],
+          ["Its estimated size depends partly on how much sunlight scientists assume the object reflects, and astronomical discovery requires continued observation and independent validation.", "科學家對這顆天體能反射多少陽光的假設，會影響他們對天體大小的估算，而天文發現也需要持續觀測和獨立驗證。"],
+          ["The strongest lesson is not that AI replaced astronomers, but that AI-assisted coding and archive search can help researchers examine large public datasets more effectively.", "這個案例最值得注意的地方在於，AI 協助撰寫程式和搜尋觀測檔案，能讓研究人員更有效地檢視大型公開資料集，並不代表 AI 已取代天文學家。"]
+        ]
+      ],
+      "words": [
+        ["archives", "n.", "Collections of records kept for future use.", "保存的歷史紀錄，檔案庫"],
+        ["aligns", "v.", "Moves things into matching positions.", "將物件對齊"],
+        ["faint", "adj.", "Giving off or reflecting very little light.", "光線微弱的，暗淡的"],
+        ["distinguish", "v.", "Recognize something as separate from what surrounds it.", "辨識，區分"],
+        ["orbit", "n.", "The path of one object around another under the force of gravity.", "天體運行的軌道"]
+      ]
+    }
+  ]
+}

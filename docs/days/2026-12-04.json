@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-04",
+  "articles": [
+    {
+      "title": "AXPO: Training Multimodal Agents to Use Tools More Effectively",
+      "zhTitle": "AXPO 如何訓練多模態代理更有效地使用工具",
+      "topic": "Agent Training",
+      "source": "NVIDIA Research",
+      "published": "2026-12-03",
+      "url": "https://research.nvidia.com/publication/2026-12_agent-explorative-policy-optimization-multimodal-agentic-reasoning",
+      "paragraphs": [
+        [
+          ["NVIDIA researchers presented AXPO, short for Agent eXplorative Policy Optimization, a training method for multimodal agents.", "NVIDIA 研究人員發表多模態代理訓練方法 AXPO，全名為 Agent eXplorative Policy Optimization。"],
+          ["These agents can process both visual and text information, then decide whether to reason internally or use an outside tool.", "這些代理能處理影像和文字資訊，再決定要自行推理，還是借助外部工具。"],
+          ["The paper focuses on a familiar weakness: a model may be capable of using a tool but still fail to try it at the right time.", "這篇論文探討了一個常見的弱點：模型即使會使用某項工具，也可能錯過嘗試使用它的適當時機。"]
+        ],
+        [
+          ["The authors call this the “Thinking-Acting Gap.”", "作者把這種現象稱為「思考與行動之間的落差」。"],
+          ["In their experiments, standard reinforcement-learning methods caused tool use to appear in only about 30% of training attempts.", "在他們的實驗中，採用一般的強化學習方法時，模型在訓練過程中只有約 30% 的嘗試會用到工具。"],
+          ["When models did try tools, many groups of attempts were entirely wrong, leaving little useful feedback for learning better tool calls.", "即使模型試著使用工具，也有許多組嘗試整組都答錯，幾乎沒有可用的回饋能幫助模型學會如何更有效地呼叫工具。"]
+        ],
+        [
+          ["AXPO changes this process by keeping a promising reasoning prefix and resampling the tool-use step and the continuation.", "AXPO 改變了這個流程，保留看來有希望的前段推理，再從使用工具的步驟開始，重新取樣生成這一步和後續內容。"],
+          ["Across nine benchmarks, NVIDIA reports that its eight-billion-parameter model gained an average of 1.8 percentage points over the comparison method on both one-attempt and four-attempt measures.", "NVIDIA 表示，80 億參數的模型在九項基準測試中，不論採用一次還是四次作答機會的評量方式，平均表現都比對照訓練方法高出 1.8 個百分點。"],
+          ["When a correct answer in any of four attempts counted as success, this model also beat a 32-billion-parameter base model.", "當四次作答中只要一次答對就算成功時，這個模型也超越了 320 億參數的基礎模型。"]
+        ],
+        [
+          ["These are research results rather than a general product release.", "這次發表的是研究成果，尚未推出供大眾使用的產品。"],
+          ["The findings are promising, but they need replication across more tools, environments, and real-world tasks.", "這些發現令人期待，但仍需透過更多工具、環境和實際任務，檢驗能否重現相同結果。"],
+          ["Better benchmark scores do not automatically guarantee safe or reliable autonomous behavior.", "基準測試分數提高，並不保證代理在自主行動時就會安全可靠。"]
+        ]
+      ],
+      "words": [
+        ["multimodal", "adj.", "able to work with several types of information, such as text and images", "多模態的，能處理多種類型資訊的"],
+        ["capable of", "phr.", "having the ability to do something", "有能力做某事"],
+        ["feedback", "n.", "information about a result that helps guide the next attempt", "回饋，供下次調整的資訊"],
+        ["replication", "n.", "repeating a study to see whether its findings hold", "重複研究以檢驗結果能否重現"],
+        ["autonomous", "adj.", "able to act without constant direction from a person", "能自主行動的"]
+      ]
+    },
+    {
+      "title": "Crashtral: A Physics Model for Vehicle-Crash Simulation",
+      "zhTitle": "Crashtral 用物理模型模擬車輛碰撞",
+      "topic": "Engineering",
+      "source": "Mistral AI",
+      "published": "2026-12-03",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "paragraphs": [
+        [
+          ["Mistral AI announced Mistral Crash Dynamics, also called Crashtral, a physics foundation model designed to predict how a vehicle structure deforms during a frontal crash.", "Mistral AI 發表了又稱 Crashtral 的 Mistral Crash Dynamics，這款物理基礎模型用來預測車輛正面碰撞時，車體結構會如何變形。"],
+          ["Instead of running a full high-fidelity simulation for every early design choice, the model aims to produce a fast estimate of the crash trajectory in seconds.", "這款模型的目標是在幾秒內快速估算碰撞過程，讓工程師在設計初期不必為每個選項都執行一次完整的高擬真模擬。"]
+        ],
+        [
+          ["The central research question is whether a single pretrained model can learn crash physics across different vehicles and simulation settings.", "這項研究的核心問題是，單一預訓練模型能否學會不同車輛和模擬設定下的碰撞物理規律。"],
+          ["Mistral says Crashtral can apply what it learned from one vehicle to another and estimate changes in shape to within millimeters.", "Mistral 表示，Crashtral 可將從某款車輛學到的知識用於其他車款，並將形變預測的誤差控制在毫米等級。"],
+          ["The company also says its research identifies scaling behavior similar to the scaling laws seen in large language models.", "該公司也表示，研究發現模型表現隨規模變化的趨勢，類似於大型語言模型的規模法則。"]
+        ],
+        [
+          ["This could matter for engineering teams because crash development is expensive and slow.", "由於車輛碰撞安全的研發既昂貴又耗時，這項進展對工程團隊可能很重要。"],
+          ["A fast model could allow engineers to examine more design alternatives before choosing which ones deserve detailed simulation and physical testing.", "運算快速的模型能讓工程師先比較更多設計方案，再挑出值得進一步詳細模擬和實體測試的方案。"],
+          ["It may also help smaller teams explore vehicle safety earlier in the design process.", "這也可能讓規模較小的團隊在設計初期就能探討車輛安全性。"]
+        ],
+        [
+          ["However, the model is only in early preview, and the open-weight release is planned for January 2027.", "不過，這款模型目前還處於早期預覽階段，預計在 2027 年 1 月公開模型權重。"],
+          ["Mistral’s performance claims come from its own evaluations.", "Mistral 所公布的效能數據來自自家評測。"],
+          ["Crash prediction is safety-critical, so any practical use will still require high-fidelity simulation, engineering review, and physical validation.", "碰撞預測攸關安全，因此實際應用時仍須進行高擬真模擬、工程審查，並以實體測試驗證。"]
+        ]
+      ],
+      "words": [
+        ["deforms", "v.", "changes shape under pressure or force", "受力變形"],
+        ["high-fidelity", "adj.", "very close to the real thing in detail or behavior", "高擬真的，與實際情況高度相符的"],
+        ["trajectory", "n.", "the path or course something follows over time", "軌跡，隨時間變化的過程"],
+        ["alternatives", "n.", "other possible choices", "其他可選方案"],
+        ["validation", "n.", "the process of checking that something works as intended", "驗證，確認是否符合預期"]
+      ]
+    },
+    {
+      "title": "VisionPsy2 Brings Small Vision Models Closer to Phones",
+      "zhTitle": "VisionPsy2 讓小型視覺模型離手機應用更近一步",
+      "topic": "On-Device AI",
+      "source": "QVAC / Tether AI Research",
+      "published": "2026-12-03",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "paragraphs": [
+        [
+          ["QVAC, part of Tether AI Research, released VisionPsy2, a family of compact vision-language models designed to run directly on devices.", "隸屬於 Tether AI Research 的 QVAC 推出了 VisionPsy2，這是一系列專為直接在裝置上執行而設計的輕量型視覺語言模型。"],
+          ["Vision-language models, or VLMs, can interpret both images and text.", "視覺語言模型簡稱 VLM，能同時理解影像和文字。"],
+          ["They are useful for tasks such as reading documents, understanding charts, answering questions about photos, and navigating visual interfaces.", "它們可用來閱讀文件、理解圖表、回答與照片有關的問題，以及操作圖形介面。"]
+        ],
+        [
+          ["The release includes two models: an 850-million-parameter version and a smaller 490-million-parameter version.", "這次發布了兩款模型，一款有 8.5 億個參數，另一款較小，有 4.9 億個參數。"],
+          ["QVAC reports that the 850M model achieved a 69.30 average score across 26 multimodal benchmarks, while the smaller model preserved much of that performance.", "QVAC 表示，8.5 億參數模型在 26 項多模態基準測試中的平均分數為 69.30 分，較小的模型也保有大部分的效能。"],
+          ["QVAC says a quantized 850M model used about 1.2 GB of memory on a Galaxy S26+ and took under four seconds to generate 128 tokens from a 512-by-512 image.", "QVAC 表示，量化後的 8.5 億參數模型在 Galaxy S26+ 上使用約 1.2 GB 記憶體，輸入一張 512 × 512 像素的圖片後，不到四秒就生成了 128 個詞元。"]
+        ],
+        [
+          ["The broader idea is appealing: process sensitive images, screenshots, and documents locally rather than sending them to a cloud service.", "這背後的想法很吸引人：直接在裝置上處理涉及敏感資訊的影像、螢幕截圖與文件，無須上傳至雲端服務。"],
+          ["This could improve privacy, reduce network dependence, and make visual AI more practical for phones, wearables, and robots.", "這有助於增進隱私保護、降低對網路的依賴，並讓視覺 AI 在手機、穿戴式裝置與機器人上更具實用價值。"],
+          ["Both models are released with Apache 2.0 open weights.", "兩款模型的權重都依 Apache 2.0 授權條款公開。"]
+        ],
+        [
+          ["Still, the benchmark comparisons come from the project team and depend on its selected evaluation setup.", "不過，這些基準測試的比較結果來自專案團隊，也會受到團隊所選評測設定的影響。"],
+          ["Real performance will vary with hardware, language, lighting, image quality, and task complexity.", "實際表現會隨硬體、語言、光線、影像品質和任務複雜度而改變。"],
+          ["Small models can also make confident visual mistakes, especially outside their tested domains.", "小型模型也可能看錯了影像內容，卻仍答得信心十足，尤其是遇到未曾測試過的領域時。"]
+        ]
+      ],
+      "words": [
+        ["compact", "adj.", "small and designed to use little space", "小巧精簡的"],
+        ["interpret", "v.", "understand the meaning of something", "理解，解讀"],
+        ["preserved", "v.", "kept something from being lost or reduced", "保留，維持"],
+        ["sensitive", "adj.", "needing careful protection from unwanted access", "涉及機密或隱私的"],
+        ["wearables", "n.", "electronic devices worn on the body", "穿戴式裝置"]
+      ]
+    },
+    {
+      "title": "Gemini 4 Live Targets Faster Voice Agents and Translation",
+      "zhTitle": "Gemini 4 Live 力求加快語音代理回應與翻譯速度",
+      "topic": "Voice AI",
+      "source": "Google DeepMind",
+      "published": "2026-12-02",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "paragraphs": [
+        [
+          ["Google introduced a pair of real-time speech models, one for conversation and one for translation.", "Google 推出兩款即時語音模型，分別用於對話和翻譯。"],
+          ["Gemini 4 Live is built for conversational voice agents that may need to reason, call tools, and respond without making the user wait.", "Gemini 4 Live 專為對話式語音代理打造，這類代理有時得進行推理、呼叫工具，還要迅速回應，不讓使用者久等。"],
+          ["Gemini 4 Live Translate focuses on live speech-to-speech translation across more than 70 languages.", "Gemini 4 Live Translate 則專注於超過 70 種語言之間的即時語音互譯。"]
+        ],
+        [
+          ["Google says Gemini 4 Live reduces time to first audio to 0.39 seconds, more than three times faster than its earlier Gemini 3.8 Live model.", "Google 表示，Gemini 4 Live 將使用者等到第一段語音的時間縮短至 0.39 秒，回應速度是前一代 Gemini 3.8 Live 的三倍以上。"],
+          ["It also offers adjustable “thinking” levels, allowing a system to respond quickly to simple requests while spending more time on harder, multi-step tasks.", "它也提供可調整的「思考」程度，讓系統能迅速回應簡單要求，遇到較困難、需要多個步驟的任務時，則多花一些時間處理。"],
+          ["The translation model reportedly reduces the initial delay before speech translation from more than three seconds to under two seconds.", "據稱，翻譯模型把開始播出語音譯文前的等待時間，從三秒多縮短到不到兩秒。"]
+        ],
+        [
+          ["Gemini 4 Live also offers proactive video, which lets an agent speak up when it notices a relevant change in a camera feed or screen view the user has enabled.", "Gemini 4 Live 也提供主動式視訊功能。使用者開啟攝影機或螢幕分享後，代理一旦察覺相關變化，就能主動出聲提醒。"],
+          ["This could be useful for accessibility, hands-free support, or live troubleshooting.", "這項功能可望用於無障礙服務、免手動操作的支援服務，或即時故障排除。"],
+          ["Google says generated audio carries an imperceptible SynthID watermark to support detection.", "Google 表示，生成的音訊帶有人耳無法察覺的 SynthID 浮水印，有助於辨識 AI 生成的音訊。"]
+        ],
+        [
+          ["These are company-reported results, and live audio remains difficult in noisy environments, with accents, interruptions, uncommon names, and specialized vocabulary.", "這些是公司自行公布的結果，而在吵雜環境中，或遇到不同口音、說話遭打斷、罕見姓名及專業詞彙時，即時音訊處理仍是一大挑戰。"],
+          ["Faster responses may improve conversational flow, but accuracy and user control are still essential when an agent acts on spoken instructions.", "更快的回應或許能讓對話更流暢，但代理依照口頭指示採取行動時，準確性和使用者的控制權仍然不可或缺。"]
+        ]
+      ],
+      "words": [
+        ["adjustable", "adj.", "able to be changed to suit different needs", "可調整的"],
+        ["initial", "adj.", "happening at the beginning", "最初的，起始的"],
+        ["proactive", "adj.", "taking action before being asked or forced to do so", "主動的，預先採取行動的"],
+        ["troubleshooting", "n.", "finding and fixing the cause of a problem", "故障排除"],
+        ["imperceptible", "adj.", "too slight for the senses to notice", "難以察覺的"]
+      ]
+    },
+    {
+      "title": "MolmoWeb 2 Releases an Open Recipe for Visual Web Agents",
+      "zhTitle": "MolmoWeb 2 公開視覺型網頁代理的訓練方法",
+      "topic": "Web Agents",
+      "source": "Allen Institute for AI (Ai2)",
+      "published": "2026-12-02",
+      "url": "https://allenai.org/blog/molmoweb2",
+      "paragraphs": [
+        [
+          ["Ai2 released MolmoWeb 2, a family of open visual web agents that can browse websites through the same pages and controls that people use.", "Ai2 發布了 MolmoWeb 2，這一系列開放的視覺型網頁代理能和人一樣，透過網頁及其操作元件瀏覽網站。"],
+          ["The release includes models in 4B, 9B, and 27B sizes, plus model weights, training data, code, an evaluation harness, and a data-generation pipeline.", "這次發布的模型分別有 40 億、90 億和 270 億個參數，一併公開的還有模型權重、訓練資料、程式碼、評測工具和資料生成流程。"]
+        ],
+        [
+          ["The key technical method is reinforcement learning, or RL.", "關鍵技術是強化學習，簡稱 RL。"],
+          ["Instead of only copying examples, the agent attempts web tasks and receives feedback about whether it completed them.", "代理除了模仿範例，也會實際嘗試操作網頁，並取得關於任務是否完成的回饋。"],
+          ["Ai2 trained its agents on live websites using an asynchronous setup, allowing some browser sessions to continue while completed attempts already contribute to learning.", "Ai2 採用非同步架構，在實際運作的網站上訓練代理，讓部分瀏覽器工作階段繼續執行的同時，已完成的嘗試就能用於訓練。"],
+          ["Ai2 says this cut the time needed for each training step to about a third of what it took when every session had to finish first.", "Ai2 表示，與必須等所有工作階段結束才能繼續的做法相比，這種方式將每個訓練步驟的時間縮短至約三分之一。"]
+        ],
+        [
+          ["Ai2 reports that its 27B model improved from 64.8% to 75.3% task success on Online-Mind2Web after RL.", "Ai2 表示，經過強化學習後，旗下 270 億參數模型在 Online-Mind2Web 上的任務成功率從 64.8% 提高到 75.3%。"],
+          ["It also reports a rise in perfect completion on the longer Odysseys benchmark, from 37.8% to 46.0%.", "Ai2 也指出，在任務流程較長的 Odysseys 基準測試中，全程無誤的完成率從 37.8% 上升至 46.0%。"],
+          ["A small set of refusal examples increased the model’s harmful-request refusal rate in its evaluation.", "加入少量示範如何拒絕請求的範例後，模型在評測中拒絕有害請求的比例有所提高。"]
+        ],
+        [
+          ["Open releases like this are valuable because researchers can inspect and adapt the full training recipe.", "像這樣公開研究成果的價值，在於研究人員可以檢視完整的訓練方法，並按需要加以調整。"],
+          ["Yet web-agent evaluation remains unstable: websites change, workflows break, and model-based judges can disagree.", "不過，網頁代理的評測結果仍不穩定，因為網站會改版、操作流程可能中斷，負責評分的模型也可能意見不一。"],
+          ["Benchmark success should therefore be treated as evidence of progress, not proof that an agent can safely handle arbitrary online tasks.", "因此，基準測試的成功可視為技術有所進步的證據，但不足以證明代理能安全處理任意一項線上任務。"]
+        ]
+      ],
+      "words": [
+        ["reinforcement learning", "n.", "a way of learning from the rewards or penalties that follow actions", "強化學習，透過行動後的獎懲來學習"],
+        ["asynchronous", "adj.", "allowing tasks to proceed without waiting for each other", "非同步的"],
+        ["refusal", "n.", "the act of saying no to a request", "拒絕"],
+        ["adapt", "v.", "change something to fit a new purpose or situation", "調整，使之適用於新情境"],
+        ["arbitrary", "adj.", "chosen without any particular restriction", "任意的，不限特定類型的"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-08",
+  "articles": [
+    {
+      "title": "Harness Adapters Help Open Models Work Better Inside Agent Tools",
+      "zhTitle": "適配器讓開放模型在特定代理工具中表現更好",
+      "topic": "AI Agents",
+      "source": "Hugging Face",
+      "published": "2026-12-07",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "paragraphs": [
+        [
+          ["Hugging Face released training recipes for “harness adapters,” small sets of additional weights that help an open language model work more effectively inside a particular agent environment.", "Hugging Face 公開了「代理框架適配器」的訓練方法。這種適配器由少量額外權重組成，能讓開放式語言模型在特定的代理環境中更有效地工作。"],
+          ["An agent harness is the surrounding system that gives a model tools, a workspace, feedback, and rules for completing tasks.", "代理框架是圍繞模型的一整套系統，提供完成任務所需的工具、工作空間、回饋與規則。"]
+        ],
+        [
+          ["A capable model may still perform poorly if it does not understand how to use a harness efficiently.", "即使模型能力很強，如果不懂得有效運用代理框架，表現仍可能不理想。"],
+          ["It can waste time exploring tools, repeatedly call the wrong command, or lose track of task state.", "模型可能花太多時間摸索工具、反覆執行錯誤指令，或忘了任務進行到哪一步。"],
+          ["Rather than retraining the entire model, a harness adapter uses a lightweight method such as LoRA to tune the model for one specific environment.", "框架適配器採用 LoRA 等輕量化方法，針對特定環境微調模型，無須重新訓練整個模型。"]
+        ],
+        [
+          ["Hugging Face tested Inkling 2 Mini on 89 Terminal-Bench 2.1 tasks in the Pi harness, allowing up to an hour for each of three tries.", "Hugging Face 讓 Inkling 2 Mini 在 Pi 框架中挑戰 Terminal-Bench 2.1 的 89 項任務，每項可嘗試三次，每次限時一小時。"],
+          ["With the adapter, the model solved 70.8% of tasks at least once, up from 56.2% without it.", "加上適配器後，模型至少成功一次的任務比例從原本的 56.2% 提高到 70.8%。"],
+          ["When the team extended the limit to four hours, the two versions achieved similar success rates.", "當團隊把每次的時限延長至四小時，兩個版本的成功率便相差無幾。"],
+          ["The recipes and evaluation process are available for developers to adapt to other models and toolchains.", "開發者可以取得這些訓練方法和評估流程，並加以調整，套用到其他模型和工具鏈上。"]
+        ],
+        [
+          ["The result is useful because it suggests that agent performance depends heavily on the model-tool interface, not only on the base model’s general intelligence.", "這項結果值得參考，因為它顯示代理的表現除了取決於基礎模型的通用智慧，也深受模型與工具之間的介面影響。"],
+          ["However, adapter gains may not transfer cleanly between harnesses or task types.", "不過，換了代理框架或任務類型，適配器帶來的改善未必能完整保留。"],
+          ["Each adapter needs evaluation in the environment where it will actually be used.", "每個適配器都必須在實際使用的環境中接受評估。"]
+        ]
+      ],
+      "words": [
+        ["harness", "n.", "A system that gives a model tools and manages how it uses them.", "代理框架，提供並管理模型所用工具的系統"],
+        ["lose track of", "phr.", "To stop knowing where something is or how far it has progressed.", "跟不上，掌握不了進度"],
+        ["lightweight", "adj.", "Needing relatively little computing power or memory.", "輕量的，占用運算資源較少的"],
+        ["at least", "adv. phr.", "No fewer or less than a stated number or amount.", "至少"],
+        ["toolchains", "n. pl.", "Sets of software tools used together to complete a process.", "工具鏈，配合使用的一組軟體工具"]
+      ]
+    },
+    {
+      "title": "NVIDIA Explores a Prompt-Based Way to Train Smaller Reasoning Models",
+      "zhTitle": "NVIDIA 探索用提示詞訓練小型推理模型的方法",
+      "topic": "Model Training",
+      "source": "NVIDIA Research",
+      "published": "2026-12-07",
+      "url": "https://research.nvidia.com/publication/2026-12_zone-proximal-policy-optimization-teacher-prompts-not-gradients",
+      "paragraphs": [
+        [
+          ["NVIDIA researchers introduced Zone of Proximal Policy Optimization, or ZPPO, a method for teaching smaller models using stronger models as teachers.", "NVIDIA 研究人員提出「近側策略最佳化」（ZPPO），用能力較強的模型當老師，教導較小的模型。"],
+          ["The approach is inspired by the idea of a “zone of proximal development”: learning works best when a task is difficult enough to require progress but not so difficult that every attempt fails.", "這個方法的靈感來自「近側發展區」的概念。當任務有一定難度，能促使學習者進步，卻又不至於難到每次都失敗時，學習效果最好。"]
+        ],
+        [
+          ["In ZPPO, a teacher’s answer can appear in a prompt, but the student updates its weights using its own attempts.", "在 ZPPO 中，提示詞裡可以出現教師模型的答案，但學生模型會根據自己的嘗試結果來更新權重。"],
+          ["One type of prompt pairs a correct answer from the teacher with a failed attempt by the student.", "其中一種提示詞會把教師模型的正確答案和學生模型的一次錯誤作答放在一起。"],
+          ["Another groups several wrong answers from the student so it can spot shared mistakes.", "另一種則把學生模型的幾個錯誤答案放在一起，讓它找出共同的錯誤。"],
+          ["A replay buffer stores hard questions for further practice until the student gets at least half its attempts right or the buffer needs space for newer questions.", "重播緩衝區會保留難題，供學生模型反覆練習，直到它至少有一半的作答正確，或緩衝區需要騰出空間容納新題目。"]
+        ],
+        [
+          ["The team used a 27B teacher to train models ranging from 0.8B to 9B parameters, then evaluated the students on 31 language, vision, and video benchmarks.", "研究團隊用一個有 270 億個參數的教師模型，訓練參數量介於 8 億至 90 億之間的學生模型，接著以 31 項涵蓋語言、視覺和影片的基準測試評估這些學生模型。"],
+          ["They report that ZPPO outperformed several comparison methods, with the largest gains occurring for the smallest models.", "研究人員表示，ZPPO 的表現優於多種用來比較的方法，其中規模最小的模型進步最多。"]
+        ],
+        [
+          ["This research is interesting because small, efficient models are often better suited to local devices and lower-cost deployment.", "這項研究值得關注，因為小巧又高效的模型往往更適合直接在本機裝置上執行，也更容易降低部署成本。"],
+          ["But benchmark improvements do not automatically show that a model has developed robust reasoning.", "然而，基準測試成績進步，並不足以證明模型已經具備穩健的推理能力。"],
+          ["Prompt-based teaching can also inherit errors or biases from the teacher.", "透過提示詞教學，也可能讓學生模型承襲教師模型的錯誤或偏見。"],
+          ["The method needs further testing on real production tasks and independent model families.", "這個方法還需要在正式環境的實際任務和其他獨立開發的模型系列上進一步測試。"]
+        ]
+      ],
+      "words": [
+        ["inspired by", "phr.", "Influenced by an idea that led to something new.", "受……啟發"],
+        ["spot", "v.", "To notice something that may be hard to see.", "察覺，發現"],
+        ["replay buffer", "n.", "Storage that holds earlier examples for a model to practice again.", "重播緩衝區，保留舊範例供模型再次練習的空間"],
+        ["robust", "adj.", "Able to work well even when conditions change.", "穩健的，能適應不同條件的"],
+        ["inherit", "v.", "To receive a feature or problem from an earlier source.", "承襲，繼承"]
+      ]
+    },
+    {
+      "title": "Prelude 9B Brings a Fully Open European Base Model",
+      "zhTitle": "歐洲推出全面開放的基礎模型 Prelude 9B",
+      "topic": "Open Models",
+      "source": "OpenEuroLLM",
+      "published": "2026-12-02",
+      "url": "https://www.openeurollm.eu/blog/prelude-announcement",
+      "paragraphs": [
+        [
+          ["OpenEuroLLM released Prelude 9B, the first official model from its European consortium.", "歐洲的 OpenEuroLLM 聯盟推出旗下首款正式發布的模型 Prelude 9B。"],
+          ["Prelude is a dense, text-only base model with nine billion parameters.", "Prelude 是一款只處理文字的稠密基礎模型，擁有 90 億個參數。"],
+          ["A base model is intended for researchers and developers to adapt through further training; it is not necessarily a finished conversational assistant.", "基礎模型的用途是讓研究人員和開發者透過進一步訓練來調整模型，未必已經能直接充當對話助理。"]
+        ],
+        [
+          ["The project emphasizes openness and multilingual coverage.", "這項計畫重視開放性，也著重涵蓋多種語言。"],
+          ["OpenEuroLLM’s announcement lists 35 languages in the training data, with a strong emphasis on Europe.", "OpenEuroLLM 的公告列出訓練資料涵蓋的 35 種語言，其中以歐洲語言為主。"],
+          ["The consortium released code, intermediate checkpoints, logs, evaluation materials, and an initial set of training data under the Apache 2.0 license.", "聯盟依 Apache 2.0 授權條款釋出程式碼、訓練過程中的檢查點、紀錄、評估材料和首批訓練資料。"],
+          ["At the time of the announcement, it was still preparing the data from the final training phase for release.", "公告發布時，團隊仍在整理最後一個訓練階段的資料，準備日後公開。"]
+        ],
+        [
+          ["This level of disclosure is valuable for research.", "如此詳盡地公開資訊，對研究工作很有價值。"],
+          ["It allows others to study how the model changed during training, test claims about data and scaling, and build specialized versions for local languages or public-sector use.", "其他人可以藉此研究模型在訓練過程中如何變化、檢驗關於資料與模型規模的說法，並為在地語言或公部門開發專用版本。"],
+          ["It also provides an alternative to models whose training process is mostly private.", "對於訓練過程大多不公開的模型，研究人員也因此多了一個替代選擇。"]
+        ],
+        [
+          ["The model’s size makes it more accessible than frontier systems, but a 9B base model will not automatically match the strongest proprietary assistants on complex reasoning or coding tasks.", "和前沿系統相比，Prelude 的規模讓更多人有能力使用它，但在複雜推理或程式設計任務上，90 億參數的基礎模型未必能與最強的專有助理匹敵。"],
+          ["Multilingual coverage also varies in quality across languages and domains.", "模型對多種語言的支援品質，也會因語言和應用領域而異。"],
+          ["Still, Prelude is an important attempt to make the development of a regional language model more inspectable and reproducible.", "儘管如此，Prelude 仍是一項重要嘗試，讓外界更容易檢視並重現區域性語言模型的開發過程。"]
+        ]
+      ],
+      "words": [
+        ["consortium", "n.", "A group of organizations working together on a shared project.", "聯盟，為共同計畫合作的一群機構"],
+        ["multilingual", "adj.", "Involving or supporting several languages.", "多語言的，支援多種語言的"],
+        ["disclosure", "n.", "The act of making information available to others.", "資訊揭露，公開"],
+        ["proprietary", "adj.", "Owned and controlled by a particular company or individual.", "專有的，由特定公司或個人掌控的"],
+        ["reproducible", "adj.", "Possible for others to repeat with similar results.", "可重現的"]
+      ]
+    },
+    {
+      "title": "Mini-Frontier-Lab Tests Whether Agents Can Run an AI Lab",
+      "zhTitle": "Mini-Frontier-Lab 測試 AI 代理能否經營一間 AI 實驗室",
+      "topic": "Research Agents",
+      "source": "Meta FAIR and academic collaborators",
+      "published": "2026-12-06",
+      "url": "https://mini-frontier-lab.ai/paper/mini-frontier-lab.pdf",
+      "paragraphs": [
+        [
+          ["Meta FAIR, together with researchers from UC Berkeley, Stanford, Princeton, and the University of Washington, released Mini-Frontier-Lab.", "Meta FAIR 與加州大學柏克萊分校、史丹佛大學、普林斯頓大學和華盛頓大學的研究人員共同推出 Mini-Frontier-Lab。"],
+          ["It is a benchmark that asks whether AI agents can perform parts of the work required to develop and operate large language models.", "這項基準測試用來評估 AI 代理是否能完成開發和維運大型語言模型所需的部分工作。"]
+        ],
+        [
+          ["The benchmark includes 29 research-and-development tasks, covering stages from model training and post-training to evaluation, deployment, and serving.", "測試涵蓋 29 項研發任務，從模型訓練、後訓練到評估、部署和提供推論服務等階段都包含在內。"],
+          ["Agents work with realistic software stacks, model checkpoints, and GPUs, while hidden graders evaluate their results.", "代理會使用貼近實務的軟體組合、模型檢查點和 GPU 來工作，再由代理看不到的評分程式評估成果。"],
+          ["To count as a success, the result must reach a performance target set by human experts.", "成果必須達到人類專家設定的效能目標，才算成功。"]
+        ],
+        [
+          ["The project is especially useful because claims about “automating AI research” are often difficult to evaluate.", "這個計畫特別有用，因為「將 AI 研究自動化」的說法往往很難評估。"],
+          ["Writing code or answering research questions is not the same as making an ML system reliably better under controlled conditions.", "能撰寫程式或回答研究問題，與能在受控條件下穩定改善機器學習系統的表現，是兩回事。"],
+          ["Mini-Frontier-Lab provides a more concrete environment for testing that difference.", "Mini-Frontier-Lab 提供更具體的測試環境，讓人能檢驗這兩種能力之間的差別。"]
+        ],
+        [
+          ["Early results suggest that current agents are still far from independently operating a frontier AI laboratory.", "初步結果顯示，目前的代理距離獨立運作一間前沿 AI 實驗室，還有很長一段路要走。"],
+          ["Even the strongest of the eight agents in the report reached the target in only 3.4% of its runs.", "即使是報告中八個代理裡表現最好的那一個，也只有 3.4% 的執行紀錄達到目標。"],
+          ["The benchmark itself is also limited by its single-node setup and selected task design.", "這項基準測試本身也受到單一運算節點的配置和所選任務設計的限制。"],
+          ["Even so, it offers a rigorous way to measure progress toward AI-assisted research automation.", "即便如此，它仍提供了一套嚴謹的方法，衡量在 AI 協助下推動研究自動化的進展。"]
+        ]
+      ],
+      "words": [
+        ["benchmark", "n.", "A standard test used to measure and compare performance.", "基準測試，用來衡量與比較表現的標準測試"],
+        ["graders", "n. pl.", "People or programs that assess the quality of submitted work.", "評分人員或評分程式"],
+        ["reliably", "adv.", "In a way that can be counted on time after time.", "可靠地，穩定地"],
+        ["independently", "adv.", "Without depending on others for help or direction.", "獨立地，自主地"],
+        ["rigorous", "adj.", "Very careful, thorough, and based on strict standards.", "嚴謹的，周密的"]
+      ]
+    },
+    {
+      "title": "Olmicro Opens Up Small-Scale Language-Model Research",
+      "zhTitle": "Olmicro 降低小規模語言模型研究的門檻",
+      "topic": "Language Models",
+      "source": "Allen Institute for AI",
+      "published": "2026-11-30",
+      "url": "https://allenai.org/blog/olmicro",
+      "paragraphs": [
+        [
+          ["Ai2 released five open language models under the name Olmicro, with 275 million parameters in the smallest and 2.7 billion in the largest.", "Ai2 推出名為 Olmicro 的五款開放式語言模型，最小的有 2.75 億個參數，最大的有 27 億個參數。"],
+          ["The project is designed for researchers and developers who want to study how modern language models are trained without requiring the enormous compute budgets needed for frontier systems.", "這項計畫是為了讓研究人員和開發者即使沒有開發前沿系統所需的龐大運算預算，也能研究現代語言模型的訓練方式。"]
+        ],
+        [
+          ["The release includes model checkpoints, intermediate training checkpoints, code, data, and evaluations.", "這次公開的內容包括模型檢查點、訓練中途儲存的檢查點、程式碼、資料和評估結果。"],
+          ["Intermediate checkpoints are particularly useful because they let researchers observe how abilities emerge during training and test how specific changes affect performance.", "中途儲存的檢查點尤其有用，因為研究人員可以藉此觀察模型在訓練過程中如何逐漸具備各種能力，並測試特定調整會如何影響效能。"],
+          ["Ai2 frames Olmicro as an effort to make language-model research more transparent and reproducible.", "Ai2 表示，推出 Olmicro 是為了讓語言模型研究更透明，也更容易重現。"]
+        ],
+        [
+          ["The team tested one form of post-training on all five models by rewarding correct answers to math problems.", "團隊在五個模型上都測試了一種後訓練方式，答對數學題就給予獎勵。"],
+          ["Ai2 reports that Olmicro 2.7B improved its MATH-500 score from 37.4% to 77.3% and its first-try accuracy (pass@1) on AIME 2026 from 1.5% to 14.5%.", "Ai2 表示，Olmicro 2.7B 在 MATH-500 的得分從 37.4% 提升到 77.3%，在 AIME 2026 的首次作答正確率（pass@1）則從 1.5% 提升到 14.5%。"],
+          ["These results illustrate how much targeted training can change a relatively small base model.", "這些結果顯示，針對特定能力進行訓練，可以讓規模相對較小的基礎模型產生很大的變化。"]
+        ],
+        [
+          ["The reported gains are evaluation results from the project team and should be interpreted within their benchmark settings.", "這些進步幅度來自專案團隊的評估，解讀時應把當時的基準測試條件一併納入考量。"],
+          ["Small models also have clear limits in knowledge breadth, long-context reasoning, and reliability.", "小型模型在知識廣度、長上下文推理和可靠性方面，也有明顯的限制。"],
+          ["Still, Olmicro gives students and independent researchers a practical laboratory for testing ideas about model training, alignment, and efficiency.", "儘管如此，Olmicro 仍為學生和獨立研究人員提供實用的實驗環境，讓他們能驗證關於模型訓練、對齊和效率的各種構想。"]
+        ]
+      ],
+      "words": [
+        ["intermediate", "adj.", "Occurring between the beginning and the end of a process.", "中間階段的，過程中的"],
+        ["emerge", "v.", "To appear or become noticeable over time.", "浮現，逐漸顯現"],
+        ["transparent", "adj.", "Open enough for others to see and understand how something works.", "透明的，過程公開可供檢視的"],
+        ["targeted", "adj.", "Designed to meet a particular need or goal.", "有針對性的，為特定目標設計的"],
+        ["breadth", "n.", "The range of subjects or ideas that something covers.", "廣度，涵蓋範圍"]
+      ]
+    }
+  ]
+}

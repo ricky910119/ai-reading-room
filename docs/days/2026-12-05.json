@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-05",
+  "articles": [
+    {
+      "title": "Qwen 4 Brings Multimodal Open Weights to Long-Context Work",
+      "zhTitle": "Qwen 4 開放多模態模型權重，支援長篇內容處理",
+      "topic": "Multimodal AI",
+      "source": "Alibaba Qwen Team / Hugging Face",
+      "published": "2026-12-04",
+      "url": "https://huggingface.co/blog/qwen4",
+      "paragraphs": [
+        [
+          ["The Qwen team released Qwen4-35B-A3B, an open-weight multimodal model that can accept text, images, and video.", "Qwen 團隊推出了 Qwen4-35B-A3B，這款開放權重的多模態模型能接收文字、影像與影片。"],
+          ["Its most notable specification is a one-million-token context window, meaning that it can theoretically work with very long documents, large collections of files, or lengthy video-related inputs in one session.", "最受矚目的規格是可容納 100 萬個詞元的上下文視窗，這表示模型理論上能在一次對話中處理極長的文件、大批檔案，或是篇幅很長的影片相關輸入內容。"]
+        ],
+        [
+          ["The model uses a Mixture-of-Experts, or MoE, design.", "這款模型採用混合專家架構，英文簡稱 MoE。"],
+          ["It contains roughly 35 billion main parameters, but activates about 3.8 billion parameters for each token.", "它有約 350 億個主要參數，但每處理一個詞元，只會啟用約 38 億個參數。"],
+          ["Including a separate set of embeddings for short token sequences brings the total to about 56 billion parameters.", "若再計入另一組用來表示短詞元序列的嵌入參數，總數約為 560 億個。"],
+          ["This approach aims to provide more capacity without making every individual response as expensive as a dense model of similar total size.", "這種做法旨在擴充模型容量，同時讓每次回應的運算成本低於總規模相近的密集型模型。"],
+          ["Qwen 4 also combines a fixed-size memory mechanism with sparse attention, a method that selectively looks back at relevant parts of a long context.", "Qwen 4 還把固定容量的記憶機制與稀疏注意力結合，後者能從長篇上下文中選擇性地回頭查看相關部分。"]
+        ],
+        [
+          ["The release is licensed under Apache 2.0 and has day-one support in common tools including Transformers, llama.cpp, vLLM, SGLang, and MLX.", "這次發布的模型採用 Apache 2.0 授權，推出當天就獲得 Transformers、llama.cpp、vLLM、SGLang 和 MLX 等常用工具支援。"],
+          ["This makes it easier for developers to test it locally or deploy it on their own infrastructure.", "這讓開發者更容易在本機測試模型，或將它部署到自己的基礎設施上。"]
+        ],
+        [
+          ["A large context window does not guarantee perfect recall or reasoning across every token.", "上下文視窗再大，也無法保證模型能記住每個詞元，或運用所有詞元準確推理。"],
+          ["Real deployment still depends on available memory, latency, prompt design, and evaluation on the intended task.", "實際部署仍需考量可用記憶體、延遲時間、提示設計，以及模型在預定任務上的評測結果。"],
+          ["Open weights improve access and auditability, but they also leave users responsible for security and appropriate use.", "開放權重讓更多人能取得和檢視模型，但使用者仍須自行確保安全並妥善使用。"]
+        ]
+      ],
+      "words": [
+        ["specification", "n.", "a detail that describes how a product is designed or what it can do", "規格，產品的技術特性"],
+        ["lengthy", "adj.", "taking a long time or covering a lot of material", "耗時的，篇幅長的"],
+        ["sparse", "adj.", "using only a small fraction of the available elements", "稀疏的，僅使用少部分元素的"],
+        ["deploy", "v.", "put a system into use in a working environment", "部署，將系統投入使用"],
+        ["auditability", "n.", "the extent to which someone can examine and check a system", "可稽核性，系統可供檢查驗證的程度"]
+      ]
+    },
+    {
+      "title": "Ash Compresses Robot Models for On-Device Control",
+      "zhTitle": "Ash 壓縮機器人模型，讓裝置能在本機執行控制任務",
+      "topic": "Robotics",
+      "source": "Multiverse Computing",
+      "published": "2026-12-04",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "paragraphs": [
+        [
+          ["Multiverse Computing introduced Ash, a smaller vision-language-action model for robots.", "Multiverse Computing 推出了 Ash，一款體積更小的機器人用視覺語言動作模型。"],
+          ["A vision-language-action model, often called a VLA, takes visual input and natural-language instructions, then produces actions for a robot.", "視覺語言動作模型通常簡稱 VLA，它會接收視覺資訊與自然語言指令，再產生讓機器人執行的動作。"],
+          ["Ash is based on Physical Intelligence’s open π0.5 model, but uses compression and additional training to make the system small enough for edge hardware.", "Ash 以 Physical Intelligence 的開放模型 π0.5 為基礎，透過壓縮和額外訓練，讓系統小到足以在邊緣運算硬體上執行。"]
+        ],
+        [
+          ["The release includes Ash-Droid, a generalist model trained on real-robot data, and Ash-Libero, a version focused on simulated tabletop tasks.", "這次發布的版本包括以真實機器人資料訓練的通用模型 Ash-Droid，以及專注於模擬桌面操作任務的 Ash-Libero。"],
+          ["Both are about 60% smaller than the original π0.5 checkpoint.", "與原版 π0.5 的模型檢查點相比，這兩款模型的規模都縮小了約 60%。"],
+          ["The authors report that the models use less memory, make decisions faster, and outperform the original on selected benchmarks.", "作者表示，這兩款模型耗用的記憶體更少、決策更快，在部分基準測試中的表現也優於原版。"]
+        ],
+        [
+          ["The practical result is significant for robotics.", "這項成果對機器人的實際應用具有重要意義。"],
+          ["Robots often need to make decisions several times per second, using a small onboard computer near their cameras and motors.", "機器人通常要靠安裝在攝影機和馬達附近的機載小型電腦，每秒做出好幾次決策。"],
+          ["In the team’s standard full-precision tests on an 8 GB NVIDIA Jetson Orin Nano Super, the original model ran out of memory, while each Ash model needed roughly 2.9 GB with TensorRT.", "研究團隊在配備 8 GB 記憶體的 NVIDIA Jetson Orin Nano Super 上，以標準設定進行全精度測試時，原版模型耗盡了記憶體，而兩款 Ash 模型透過 TensorRT 執行時，各自只需約 2.9 GB。"]
+        ],
+        [
+          ["The reported performance gains partly come from additional training data and fine-tuning, not compression alone.", "報告中的效能提升，有一部分來自額外的訓練資料與微調，不能全歸功於壓縮。"],
+          ["The benchmarks are useful evidence, but simulated task success is still different from dependable operation in unstructured physical environments.", "這些基準測試提供了有用的證據，但在模擬環境中完成任務，與在缺乏固定規律的真實環境中可靠運作，仍有一段差距。"]
+        ]
+      ],
+      "words": [
+        ["compression", "n.", "the process of reducing the size of data or a model", "壓縮，縮減資料或模型大小"],
+        ["generalist", "n.", "a person or system able to handle a range of tasks", "通才，能處理多種任務的系統"],
+        ["outperform", "v.", "achieve better results than someone or something else", "表現優於，勝過"],
+        ["onboard", "adj.", "installed in the machine or vehicle that uses it", "內建於機器或交通工具上的"],
+        ["dependable", "adj.", "able to be trusted to work consistently", "可靠的，能穩定運作的"]
+      ]
+    },
+    {
+      "title": "Molmo 3 Gives Open Vision Models a Better Sense of Space",
+      "zhTitle": "Molmo 3 讓開放視覺模型更懂空間關係",
+      "topic": "Computer Vision",
+      "source": "Allen Institute for AI (Ai2)",
+      "published": "2026-12-03",
+      "url": "https://allenai.org/blog/molmo3",
+      "paragraphs": [
+        [
+          ["Ai2 released Molmo 3, an open vision-language model family focused on understanding three-dimensional space.", "Ai2 推出了 Molmo 3，這一系列開放的視覺語言模型著重於理解三維空間。"],
+          ["Many image models can name objects or describe scenes, but robotics and augmented-reality applications also need to know where objects are, how far away they are, and how surfaces are oriented.", "許多影像模型能說出物體名稱或描述場景，但機器人和擴增實境應用還需要知道物體在哪裡、離多遠，以及表面朝向何方。"]
+        ],
+        [
+          ["Molmo 3 can estimate an object’s depth, identify the direction a surface faces, find the same point across multiple camera views, and recognize when that point is hidden.", "Molmo 3 能估算物體的深度、判斷表面朝向、在不同攝影機視角下找出同一個點，還能辨識這個點何時被遮住。"],
+          ["It can also use natural-language descriptions to identify objects through points, segmentation masks, or three-dimensional bounding boxes.", "它也能根據自然語言描述，透過標記點、分割遮罩或三維邊界框來指認物體。"],
+          ["Ai2 gives the example of a kettle: the model can identify where to grasp it and suggest a direction of movement.", "Ai2 以水壺為例，說明模型能指出該抓住水壺的哪個部位，並建議移動方向。"]
+        ],
+        [
+          ["Ai2 released 4B and 8B variants together with training data and code.", "Ai2 發布了 40 億和 80 億參數兩種版本，也一併公開訓練資料與程式碼。"],
+          ["The organization reports that Molmo 3 outperformed several closed models on point-to-depth and point-to-normal predictions, and that it performed strongly on spatial and embodied reasoning tasks.", "該機構表示，Molmo 3 在預測指定點的深度與表面法線方向時，表現優於多款封閉模型，在空間推理與具身推理任務上也表現出色。"]
+        ],
+        [
+          ["These comparisons come from Ai2’s own evaluation setup and should be interpreted carefully.", "這些比較結果來自 Ai2 自行設定的評測環境，解讀時宜謹慎。"],
+          ["Spatial predictions from images can fail when depth cues are weak, views are unusual, or objects are partly hidden.", "當影像缺乏明確的深度線索、拍攝角度不常見或物體局部遭到遮擋時，模型的空間預測就可能出錯。"],
+          ["Still, making weights, data, and training code public is useful because other researchers can reproduce results and test the models on new settings.", "即便如此，公開權重、資料和訓練程式碼仍很有價值，因為其他研究人員可以重現研究結果，並在新的情境下測試模型。"]
+        ]
+      ],
+      "words": [
+        ["oriented", "adj.", "positioned to face a particular direction", "朝向特定方向的"],
+        ["grasp", "v.", "take hold of something firmly", "抓牢，握住"],
+        ["variants", "n.", "different versions of the same thing", "不同版本，變體"],
+        ["spatial", "adj.", "relating to where things are and how they fit together in space", "與空間位置或相對關係有關的"],
+        ["cues", "n.", "clues that help someone understand or judge something", "線索，判斷的依據"]
+      ]
+    },
+    {
+      "title": "Microsoft Releases MAI Transcribe 2.5 for Fast Multilingual Speech Recognition",
+      "zhTitle": "微軟推出 MAI Transcribe 2.5，加快多語語音辨識速度",
+      "topic": "Speech Recognition",
+      "source": "Microsoft AI",
+      "published": "2026-12-03",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "paragraphs": [
+        [
+          ["Microsoft released MAI Transcribe 2.5, a speech-to-text model for transcription and speaker diarization.", "微軟推出了 MAI Transcribe 2.5，這款語音轉文字模型能將語音轉成逐字稿，並區分不同的說話者。"],
+          ["Diarization means identifying who said what in a conversation, which is especially important for meetings, interviews, call centers, podcasts, and medical notes.", "區分說話者就是辨別對話中誰說了哪些話，對會議、訪談、客服中心、Podcast 和醫療紀錄尤其重要。"]
+        ],
+        [
+          ["The model supports 65 languages and allows users to provide up to 10,000 bias keywords.", "這款模型支援 65 種語言，使用者還能提供多達 1 萬個關鍵詞，讓模型在辨識時優先考量這些詞。"],
+          ["Such keywords can include product names, medication names, financial tickers, addresses, or legal terms that standard speech systems may misspell.", "這些關鍵詞可以是一般語音系統容易拼錯的產品名稱、藥品名稱、證券代號、地址或法律術語。"],
+          ["Microsoft says the model can transcribe one hour of audio in under six seconds and costs $0.10 per hour of audio.", "微軟表示，這款模型能在不到六秒內將一小時的音訊轉成文字，每小時音訊收費 0.10 美元。"]
+        ],
+        [
+          ["Microsoft reports a 4.5% average word-error rate on the FLEURS benchmark across 64 languages.", "微軟公布的結果顯示，這款模型在涵蓋 64 種語言的 FLEURS 基準測試中，平均詞錯誤率為 4.5%。"],
+          ["It also claims a 23% relative reduction in word-error rate compared with its earlier MAI Transcribe 2 model across the 60 languages both support, plus a 66% reduction in speaker-attribution errors in complex meetings.", "微軟也表示，在兩代模型都支援的 60 種語言中，新版的詞錯誤率比前一代 MAI Transcribe 2 相對降低 23%，在複雜的會議情境中，將發言歸錯人的錯誤率也降低了 66%。"]
+        ],
+        [
+          ["The release is available through Microsoft Foundry, OpenRouter, Microsoft Labs, and Vercel.", "使用者可透過 Microsoft Foundry、OpenRouter、Microsoft Labs 和 Vercel 使用這款模型。"],
+          ["These results are encouraging, but transcription quality still varies with accent, background noise, overlap between speakers, and domain-specific language.", "這些結果令人鼓舞，但轉錄品質仍會受到口音、背景噪音、多人同時說話，以及特定領域用語的影響。"],
+          ["Automated transcripts remain useful drafts rather than a substitute for human review when accuracy carries legal, medical, or financial consequences.", "當轉錄的準確性會帶來法律、醫療或財務上的後果時，自動產生的逐字稿可以作為實用的初稿，但仍需由人員審核。"]
+        ]
+      ],
+      "words": [
+        ["diarization", "n.", "the process of separating a recording into parts according to who is speaking", "說話者分離，按說話者劃分錄音片段"],
+        ["misspell", "v.", "write a word using the wrong letters or letter order", "拼錯字"],
+        ["transcribe", "v.", "turn spoken words into written text", "將語音轉寫成文字"],
+        ["overlap", "n.", "a period when two or more things happen at the same time", "重疊，同時發生的時段"],
+        ["substitute", "n.", "a person or thing used in place of another", "替代者，替代品"]
+      ]
+    },
+    {
+      "title": "FLUX 3.1 Focuses on Faster Image Generation and Targeted Editing",
+      "zhTitle": "FLUX 3.1 著重加快影像生成，並支援指定區域編輯",
+      "topic": "Image Generation",
+      "source": "Black Forest Labs",
+      "published": "2026-12-03",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "paragraphs": [
+        [
+          ["Black Forest Labs launched FLUX 3.1 Image, a new model for text-to-image generation and image editing.", "Black Forest Labs 推出了 FLUX 3.1 Image，這款新模型可以根據文字生成影像，也能編輯影像。"],
+          ["The company positions speed as its main improvement: it says the system can generate a one-megapixel image in roughly three seconds and a 16-megapixel image in under fifteen seconds.", "該公司將速度視為主要改進，表示系統生成一張 100 萬畫素的影像約需三秒，生成一張 1,600 萬畫素的影像則不到 15 秒。"]
+        ],
+        [
+          ["The release includes mask-based editing.", "這個版本支援以遮罩編輯影像。"],
+          ["A user can brush over a region of an existing image, describe the intended change, and ask the model to preserve the surrounding area.", "使用者可以在現有影像上塗選一個區域，描述想做的修改，並要求模型保留周圍的畫面。"],
+          ["This is useful for practical creative work, such as changing an object’s color, replacing an item while keeping a scene intact, or refining an approved marketing image without recreating it from the beginning.", "這項功能在實際創作中很實用，例如改變物體的顏色、替換某件物品並保留原有場景，或微調已核准的行銷圖片，省去從頭製作的工夫。"]
+        ],
+        [
+          ["Black Forest Labs also highlights reference fidelity and customization.", "Black Forest Labs 也強調模型能忠實呈現參考影像的特徵，並支援客製化。"],
+          ["Companies can license and fine-tune FLUX weights using their own products, visual style, intellectual property, or datasets.", "企業可取得 FLUX 模型權重的使用授權，並以自家產品、視覺風格、智慧財產或資料集來微調模型。"],
+          ["That could be valuable for large image-production workflows where consistency matters as much as visual quality.", "對大量製作圖片的工作流程來說，這點可能很有價值，因為維持一致性與確保視覺品質同樣重要。"]
+        ],
+        [
+          ["The company cites third-party Elo rankings and claims that FLUX 3.1 improves its position over FLUX 3.", "該公司引用第三方的 Elo 評分排名，表示 FLUX 3.1 的名次比 FLUX 3 有所提升。"],
+          ["Such rankings are useful but imperfect: they can reflect selected prompts, evaluator preferences, and changing model versions.", "這類排名有參考價值，但也有局限，因為結果可能受到所選提示、評分者偏好及模型版本變動的影響。"],
+          ["Fast image generation also does not solve issues of factual accuracy, visual artifacts, licensing, or appropriate use of reference material.", "影像生成速度再快，也無法解決內容是否符合事實、影像是否出現瑕疵、授權是否妥當，以及參考素材使用是否合宜等問題。"]
+        ]
+      ],
+      "words": [
+        ["preserve", "v.", "keep something in its original condition", "保留，維持原狀"],
+        ["intact", "adj.", "whole and unchanged", "完整無損的，未受改動的"],
+        ["fidelity", "n.", "how closely something matches the original", "保真度，與原作相符的程度"],
+        ["consistency", "n.", "the quality of staying similar across different results or occasions", "一致性"],
+        ["artifacts", "n.", "unwanted details introduced when an image is created or processed", "影像生成或處理中產生的非預期瑕疵"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-03",
+  "articles": [
+    {
+      "title": "Proactive AI Assistants Move Beyond Chat",
+      "zhTitle": "主動式 AI 助理的功能不再侷限於聊天",
+      "topic": "AI Assistants",
+      "source": "OpenAI",
+      "published": "2026-12-02",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "paragraphs": [
+        [
+          ["OpenAI has expanded “dots,” its proactive assistant feature, to ChatGPT Plus users worldwide and to several business plans.", "OpenAI 已將其主動式助理功能「dots」擴大開放給全球 ChatGPT Plus 使用者，以及數種商業方案的用戶。"],
+          ["Unlike a normal chatbot that waits for a prompt, a dot is designed to keep working on ongoing responsibilities.", "一般聊天機器人會等待使用者輸入提示，而 dot 的設計目的是持續處理使用者交付的長期任務。"],
+          ["Examples include monitoring bills for unexpected price increases, watching for apartment listings, organizing follow-ups, noticing scheduling conflicts, and preparing a daily work brief.", "例如，監控帳單是否出現意外漲價、留意租屋資訊、整理後續追蹤事項、發現行程衝突，以及準備每日工作簡報。"]
+        ],
+        [
+          ["The important idea is not simply better conversation.", "這項功能的重要概念，不只是讓對話變得更好。"],
+          ["It is the shift from a language model that answers questions to an agent that observes changes, remembers preferences, and performs multi-step tasks across connected services.", "它代表 AI 正從回答問題的語言模型，轉變為能觀察變化、記住偏好，並跨越已連接服務執行多步驟任務的代理。"],
+          ["OpenAI says dots can use user-approved context from email, calendars, cloud files, and selected plugins.", "OpenAI 表示，dots 可以使用經使用者授權的電子郵件、行事曆、雲端檔案及特定外掛所提供的背景資訊。"],
+          ["It can also work through a cloud computer and, in certain cases, help with purchases after explicit approval.", "它也能透過雲端電腦執行工作，並在某些情況下，於取得明確同意後協助購物。"]
+        ],
+        [
+          ["This is a product announcement, so its claims about reliability and usefulness should be treated as company claims rather than independent findings.", "由於這是一份產品公告，其中關於可靠性與實用性的說法，應視為公司的宣稱，而非獨立研究的結果。"],
+          ["The practical challenge is trust: a helpful agent needs broad access to sensitive information, while users still need clear control over what it can read, do, and spend.", "實際上的挑戰在於信任：一個實用的代理需要廣泛存取敏感資訊，但使用者仍必須能清楚控制它可以讀取什麼、執行什麼，以及花費多少錢。"],
+          ["OpenAI says important actions require approval, but real-world safety will depend on how those controls behave in unusual situations.", "OpenAI 表示，重要操作都需要經過批准，但實際使用時是否安全，仍取決於這些控制機制在特殊情況下能否正常發揮作用。"]
+        ]
+      ],
+      "words": [
+        ["proactive", "adj.", "Acting early instead of waiting for a problem or a request.", "主動的，預先採取行動的"],
+        ["ongoing", "adj.", "Continuing over a period of time.", "持續進行的"],
+        ["scheduling conflicts", "n.", "Situations in which two commitments compete for the same time.", "行程衝突"],
+        ["explicit", "adj.", "Stated clearly and directly.", "明確表達的"],
+        ["reliability", "n.", "The ability to work consistently as expected.", "可靠性"]
+      ]
+    },
+    {
+      "title": "NVIDIA’s Israel Buildout Shows the Physical Scale of AI Competition",
+      "zhTitle": "NVIDIA 在以色列的建設計畫，展現 AI 競爭所需的實體規模",
+      "topic": "Infrastructure",
+      "source": "NVIDIA",
+      "published": "2026-11-30",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx",
+      "paragraphs": [
+        [
+          ["NVIDIA announced plans to expand Israel’s AI infrastructure in partnership with Nebius, SDS AI, Crusoe and Highrise AI.", "NVIDIA 宣布計畫與 Nebius、SDS AI、Crusoe 和 Highrise AI 合作，擴建以色列的 AI 基礎設施。"],
+          ["The partners intend to deploy over 200,000 GPUs from NVIDIA’s Blackwell and Rubin lines in phases through 2030.", "各方計畫分階段部署 NVIDIA Blackwell 和 Rubin 系列的 GPU，預計到 2030 年總數將超過 20 萬顆。"],
+          ["These installations, described as “AI factories,” are intended to provide local capacity for training models and running inference—the process of using trained models to produce answers or actions.", "這些被稱為「AI 工廠」的設施，旨在提供當地訓練模型及執行推論的運算能力；推論是指使用已訓練完成的模型，產生答案或執行動作的過程。"]
+        ],
+        [
+          ["The scale of this buildout illustrates how much advanced AI depends on physical infrastructure as well as algorithms.", "這次擴建的規模說明，除了演算法之外，先進 AI 也非常仰賴實體基礎設施。"],
+          ["Large-scale computing capacity affects who can train advanced systems, where sensitive data can be processed, and whether local companies can develop products without depending entirely on foreign cloud providers.", "大規模運算能力會影響誰有能力訓練先進系統、敏感資料可以在哪裡處理，以及當地企業能否在不完全依賴外國雲端供應商的情況下開發產品。"],
+          ["NVIDIA says the facilities will support applications in cybersecurity, healthcare, life sciences, robotics, and enterprise software.", "NVIDIA 表示，這些設施將支援資安、醫療照護、生命科學、機器人及企業軟體等領域的應用。"]
+        ],
+        [
+          ["However, this remains a forward-looking corporate plan.", "不過，這仍是一項針對未來的企業計畫。"],
+          ["Hardware counts alone do not guarantee that projects will be completed on schedule or that the resulting computing power will create broad economic benefits.", "單靠硬體數量，無法保證計畫會如期完成，也無法保證建成後的運算能力能帶來廣泛的經濟效益。"],
+          ["The deployment also depends on electricity, cooling, networking, regulation, capital, and demand.", "部署進度也取決於電力、冷卻、網路、法規、資金及需求等條件。"],
+          ["Still, the announcement is a useful signal: national and regional AI strategies are becoming increasingly tied to physical compute infrastructure and data-center capacity.", "儘管如此，這項公告仍提供了一個值得關注的訊號：國家及區域的 AI 策略，正與實體運算基礎設施及資料中心容量越來越密切地連結。"]
+        ]
+      ],
+      "words": [
+        ["buildout", "n.", "A large expansion of facilities or equipment.", "基礎設施的擴建"],
+        ["in phases", "adv.", "In a series of planned stages.", "分階段地"],
+        ["capacity", "n.", "The amount of work a system can handle.", "可用的處理能力"],
+        ["forward-looking", "adj.", "Based on what may happen in the future.", "前瞻的，展望未來的"],
+        ["regulation", "n.", "Official rules that govern an activity.", "法規，監管"]
+      ]
+    },
+    {
+      "title": "Video Models May Learn From Examples Inside Their Prompts",
+      "zhTitle": "影片模型可能從提示中的範例學習",
+      "topic": "Video Models",
+      "source": "Google DeepMind",
+      "published": "2026-11-29",
+      "url": "https://deepmind.google/research/publications/285811/",
+      "paragraphs": [
+        [
+          ["A Google DeepMind research paper argues that generative video models can perform in-context learning.", "Google DeepMind 的一篇研究論文提出，生成式影片模型可以進行「上下文學習」。"],
+          ["This means a model can infer a pattern from examples included in its prompt, without changing its parameters or receiving additional training.", "這表示模型可以從提示中提供的範例推斷規律，而不需要更改參數或接受額外訓練。"],
+          ["This behavior is already well known in large language models: show a model a few examples of a task, and it may continue the pattern.", "這種現象在大型語言模型中已廣為人知：只要向模型展示某項任務的幾個範例，它就可能依照相同規律繼續完成任務。"]
+        ],
+        [
+          ["The researchers tested off-the-shelf video models, including Gemini Omni 1.1 and Seedance 2.5, across computer-vision and reasoning tasks.", "研究人員使用現成的影片模型，包括 Gemini Omni 1.1 與 Seedance 2.5，測試它們在電腦視覺及推理任務上的表現。"],
+          ["They report that error rates generally declined when more relevant examples were placed in the context.", "研究人員指出，在上下文中放入更多相關範例時，模型的錯誤率整體而言會下降。"],
+          ["They also found a “super-additive” effect in a controlled setting: using more examples and generating multiple candidate answers together worked better than either method alone.", "他們也在受控條件下發現「超加成」效果：同時使用更多範例並產生多個候選答案，效果優於單獨使用其中任何一種方法。"]
+        ],
+        [
+          ["If the result generalizes, it suggests that video models may be more flexible than simple text-to-video tools.", "如果這項結果能適用於更廣泛的情況，就表示影片模型可能比單純的文字生成影片工具更靈活。"],
+          ["They might learn a temporary visual rule, style, or task specification directly from a prompt.", "它們或許能直接從提示中，學會當次任務所需的視覺規則、風格或操作要求。"],
+          ["But the paper is an arXiv preprint, not yet peer-reviewed.", "不過，這篇論文目前是發表於 arXiv 的預印本，尚未經過同儕審查。"],
+          ["Its evidence comes from selected tasks and models, so it does not prove that all video generators reason reliably or understand the physical world.", "研究證據來自特定的任務與模型，因此無法證明所有影片生成模型都能可靠地推理，或理解真實的物理世界。"],
+          ["The central takeaway is narrower: prompt examples may be a powerful, low-cost way to steer visual AI systems.", "這項研究較為明確的重點是：在提示中提供範例，可能是一種有效且成本低廉的方法，用來引導視覺 AI 系統的行為。"]
+        ]
+      ],
+      "words": [
+        ["infer", "v.", "To reach a conclusion using the information available.", "推斷"],
+        ["off-the-shelf", "adj.", "Already available for use without special changes.", "現成的，可直接使用的"],
+        ["declined", "v.", "Became smaller or less frequent.", "下降了"],
+        ["generalizes", "v.", "Holds true in other situations as well.", "能推廣至其他情境"],
+        ["peer-reviewed", "adj.", "Examined by other experts in the same field before publication.", "經同儕審查的"]
+      ]
+    },
+    {
+      "title": "Can a General-Purpose Model Help Design Proteins?",
+      "zhTitle": "通用模型能協助設計蛋白質嗎？",
+      "topic": "AI in Science",
+      "source": "OpenAI",
+      "published": "2026-11-24",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+      "paragraphs": [
+        [
+          ["OpenAI reports that GPT-6-family models can propose protein structures and amino-acid sequences using general reasoning and coding tools, rather than relying only on specialized biology models.", "OpenAI 指出，GPT-6 系列模型能使用通用推理能力與程式工具，提出蛋白質結構及胺基酸序列，而不只是依賴專門的生物學模型。"],
+          ["Proteins are chains of amino acids that fold into shapes; those shapes largely determine how proteins interact with cells, medicines, or other molecules.", "蛋白質是由胺基酸組成、會摺疊成特定形狀的鏈狀分子；這些形狀在很大程度上，決定蛋白質如何與細胞、藥物或其他分子互動。"],
+          ["Designing a protein therefore involves connecting a desired function to a workable three-dimensional structure and sequence.", "因此，設計蛋白質需要將預期功能，對應到實際可行的三維結構與胺基酸序列。"]
+        ],
+        [
+          ["According to OpenAI, an internal research model matched or exceeded specialized systems on several protein-design tasks.", "根據 OpenAI 的說法，一個內部研究模型在多項蛋白質設計任務上的表現，已達到或超越專用系統。"],
+          ["In laboratory work with Onava, some designs based on GPT-6.2 showed evidence of binding to five targets.", "在與 Onava 合作的實驗室研究中，依據 GPT-6.2 設計製作的部分蛋白質，對五個標的呈現出結合的證據。"],
+          ["The team also reports that redesigned antibodies retained binding.", "研究團隊也指出，經過重新設計的抗體仍保有結合能力。"],
+          ["Specialized models were still used to provide sequences and to select candidates for testing, an important detail that prevents the work from being interpreted as fully independent protein engineering.", "研究過程仍使用專用模型來提供序列，並挑選接受測試的候選設計；這是一項重要細節，說明不能將這項成果解讀為通用模型完全獨力完成了蛋白質工程。"]
+        ],
+        [
+          ["This is an intriguing example of a general-purpose model coordinating knowledge from chemistry, physics, biology, and software.", "這是一個引人關注的例子，展現通用模型如何整合化學、物理、生物學及軟體方面的知識。"],
+          ["Yet it is early research, presented as a preprint and company report.", "然而，這仍屬於早期研究，目前以預印本及公司報告的形式公開。"],
+          ["Binding is only one step toward a useful therapeutic or industrial protein; safety, stability, manufacturability, effectiveness, and clinical validation remain substantial hurdles.", "要開發出實用的治療用或工業用蛋白質，具備結合能力只是其中一步；安全性、穩定性、可製造性、有效性及臨床驗證，仍是重大挑戰。"],
+          ["The stronger conclusion is that language models may become useful collaborators in scientific workflows—not that they have replaced specialist biological methods.", "比較有根據的結論是，語言模型可能成為科學研究流程中實用的協作工具，而不是它們已經取代了專業的生物學方法。"]
+        ]
+      ],
+      "words": [
+        ["specialized", "adj.", "Designed for a particular area of work.", "專門的"],
+        ["retained", "v.", "Continued to have a particular quality.", "保有，維持了"],
+        ["candidates", "n.", "Options being considered for further study.", "待進一步評估的候選項目"],
+        ["intriguing", "adj.", "Interesting enough to make someone want to learn more.", "引人好奇的"],
+        ["hurdles", "n.", "Difficulties that stand in the way of progress.", "障礙，難關"]
+      ]
+    },
+    {
+      "title": "AI Capacity Is More Than Owning a Frontier Model",
+      "zhTitle": "建立 AI 能力，不只是擁有尖端模型",
+      "topic": "AI Policy",
+      "source": "UN Independent International Scientific Panel on AI",
+      "published": "2026-11-22",
+      "url": "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building",
+      "paragraphs": [
+        [
+          ["A new UN-linked scientific brief argues that countries do not need to build frontier models from scratch in order to develop meaningful AI capability.", "一份與聯合國相關的新科學簡報指出，各國不必從零開始建立尖端模型，也能發展出有實質意義的 AI 能力。"],
+          ["It describes several paths: using commercial systems, adapting open models, building task-specific tools, or developing domestic models.", "簡報介紹了幾種途徑：使用商業系統、調整開放模型、建立特定任務工具，或開發本國模型。"],
+          ["The right choice, it says, depends on national needs, resources, data, skills, and institutional capacity.", "簡報表示，適當的選擇取決於國家需求、資源、資料、技術人才，以及相關機構的執行能力。"]
+        ],
+        [
+          ["The report’s most practical point is that local evaluation may offer unusually high value.", "這份報告最具實務意義的觀點是，在地評估可能帶來格外高的效益。"],
+          ["A model can claim to support a language while performing poorly or unsafely in that language’s local context.", "模型即使宣稱支援某種語言，在該語言的在地情境中，仍可能表現不佳，或出現安全問題。"],
+          ["Testing systems with local data and real users can reveal whether they are useful, affordable, fair, and reliable.", "使用在地資料並邀請真實使用者測試系統，可以了解系統是否實用、價格可負擔、公平且可靠。"],
+          ["Such evidence can help governments decide whether to adapt a model, negotiate with a provider, or reject a system for a given use.", "這類證據可以協助政府決定，應該調整模型、與供應商協商，還是拒絕將某個系統用於特定用途。"]
+        ],
+        [
+          ["The panel highlights examples in healthcare, agriculture, education, and public services, while acknowledging that long-term evidence remains limited.", "該小組列舉了醫療照護、農業、教育及公共服務領域的案例，同時承認目前的長期證據仍然有限。"],
+          ["This is not a technical breakthrough announcement; it is a policy-oriented argument about where AI investment should go.", "這不是一份技術突破公告，而是一份從政策角度出發、探討 AI 投資應該投入何處的論述。"],
+          ["Its useful challenge to current thinking is simple: access to powerful models is not the same as the ability to benefit from them.", "它對現有思維提出了一個簡單而有價值的挑戰：能夠使用強大的模型，不代表就有能力從中受益。"],
+          ["Data, skilled people, governance, and evaluation may matter just as much as raw model capability.", "資料、專業人才、治理及評估，可能與模型本身的能力同樣重要。"]
+        ]
+      ],
+      "words": [
+        ["from scratch", "phr.", "Starting at the beginning without using an existing solution.", "從零開始"],
+        ["domestic", "adj.", "Within a country’s own borders.", "國內的，本土的"],
+        ["institutional", "adj.", "Related to established organizations and their operations.", "與機構或制度相關的"],
+        ["negotiate", "v.", "To discuss terms in an effort to reach an agreement.", "協商，談判"],
+        ["acknowledging", "v.", "Recognizing and openly admitting a fact.", "承認，正視"]
+      ]
+    }
+  ]
+}
