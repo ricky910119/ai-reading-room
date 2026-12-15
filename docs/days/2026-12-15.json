@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-15",
+  "articles": [
+    {
+      "title": "Skydive Brings a Faster Computer-Use Agent to ChatGPT for Mac",
+      "zhTitle": "Skydive 將更快速的電腦操作代理帶到 ChatGPT for Mac",
+      "topic": "Computer-Use Agents",
+      "source": "OpenAI",
+      "published": "2026-12-14",
+      "url": "https://openai.com/index/meet-skydive/",
+      "paragraphs": [
+        [
+          ["OpenAI introduced Skydive, an interface in the ChatGPT desktop app for macOS that lets an agent see a screen and operate applications from typed or spoken instructions.", "OpenAI 推出 Skydive，這是 ChatGPT macOS 桌面版中的一個介面，讓代理可以查看螢幕，並依照打字或語音指示操作應用程式。"],
+          ["The company says users can watch the agent click, type, navigate, and display on-screen annotations while changing direction during a task.", "該公司表示，使用者可以觀看代理點擊、輸入、瀏覽，並顯示螢幕上的註解，也能在任務進行中改變方向。"]
+        ],
+        [
+          ["OpenAI reports that Skydive can work at speeds over ten times its earlier computer-use capability, although this is a company comparison rather than an independent benchmark.", "OpenAI 表示 Skydive 的操作速度可超過先前電腦操作功能的十倍，但這是公司自行比較，並非獨立基準測試。"],
+          ["It attributes the product to improvements in speed, accuracy, and alignment in the GPT-6 model family.", "OpenAI 將這項產品歸因於 GPT-6 模型家族在速度、準確度與對齊方面的改進。"],
+          ["At launch, access is limited to eligible Pro users outside the European Economic Area, the United Kingdom, and Switzerland, plus Business Premium users globally.", "推出初期，服務僅開放給歐洲經濟區、英國和瑞士以外符合資格的 Pro 使用者，以及全球的 Business Premium 使用者。"]
+        ],
+        [
+          ["The release matters because visible, interactive control can make an agent easier to supervise than a background automation.", "這項發布很重要，因為可見且可互動的控制方式，可能讓代理比在背景執行的自動化工作更容易受到監督。"],
+          ["Yet a fast agent still depends on slow websites and applications, and OpenAI notes that loading and rendering can limit its speed.", "不過，再快的代理仍受限於較慢的網站與應用程式，OpenAI 也指出，載入與畫面繪製可能限制它的速度。"],
+          ["Screen access also makes permission design, confirmation for consequential actions, and active user oversight essential.", "螢幕存取也使權限設計、重要操作前的確認，以及使用者主動監督變得不可或缺。"]
+        ]
+      ],
+      "words": [
+        ["interface", "n.", "A way for a person to interact with a computer system.", "介面"],
+        ["annotations", "n.", "Notes or visual marks added to explain something.", "註解，標記"],
+        ["attributes", "v.", "Explains that something is caused by a particular source.", "歸因於"],
+        ["supervise", "v.", "To watch and direct work so it is done properly.", "監督"],
+        ["consequential", "adj.", "Likely to have important results or effects.", "影響重大的"]
+      ]
+    },
+    {
+      "title": "Google Combines Watermarks and Content Credentials in SynthID Detector",
+      "zhTitle": "Google 在 SynthID Detector 結合浮水印與內容憑證",
+      "topic": "Content Provenance",
+      "source": "Google",
+      "published": "2026-12-10",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "paragraphs": [
+        [
+          ["Google updated SynthID Detector so that it can check uploaded images, video, and audio for both SynthID watermarks and C2PA Content Credentials.", "Google 更新了 SynthID Detector，讓它能檢查使用者上傳的圖片、影片與音訊是否含有 SynthID 浮水印及 C2PA 內容憑證。"],
+          ["A watermark is a signal embedded in media, while C2PA credentials are signed metadata that can describe a file’s origin and editing history.", "浮水印是嵌入媒體中的訊號，而 C2PA 憑證則是可描述檔案來源與編輯歷程的已簽署中繼資料。"]
+        ],
+        [
+          ["The detector now brings these two evidence types into one result, including marks from Google and participating partners such as OpenAI, NVIDIA, Kakao, Apple, and HeyGen.", "偵測器現在會在同一個結果中呈現這兩類證據，包含 Google 以及 OpenAI、NVIDIA、Kakao、Apple 和 HeyGen 等參與夥伴留下的標記。"],
+          ["Google Cloud also made its Verify AI API generally available for images, combining C2PA credentials with broader AI-image detection.", "Google Cloud 也正式推出用於圖片的 Verify AI API，將 C2PA 憑證與更廣泛的 AI 圖片偵測結合在一起。"],
+          ["The announcement describes a provenance tool, not a universal method for deciding whether any file is real or false.", "這項公告描述的是來源追溯工具，並不是能判定任何檔案真偽的通用方法。"]
+        ],
+        [
+          ["This integration could make verification less fragmented for journalists, platforms, and users assessing a piece of media.", "這項整合可能讓記者、平台與使用者在評估媒體內容時，減少分散查驗的麻煩。"],
+          ["However, content credentials only help when they were attached and preserved, and watermarks may be absent from material made with unsupported tools.", "不過，內容憑證只有在原先被附加且未遺失時才有幫助，而未支援工具所製作的內容可能根本沒有浮水印。"],
+          ["A positive or negative detector result should therefore be one input in verification, alongside source checking and contextual evidence.", "因此，偵測結果為陽性或陰性都應只是查證的一項資訊，還需要搭配來源核對與情境證據。"]
+        ]
+      ],
+      "words": [
+        ["watermarks", "n.", "Signals placed in media to identify its source or creation method.", "浮水印"],
+        ["metadata", "n.", "Information that describes other data or a file.", "中繼資料"],
+        ["provenance", "n.", "Information about where something came from and how it changed.", "來源與流傳紀錄"],
+        ["fragmented", "adj.", "Broken into separate parts that are not well connected.", "零散的，分散的"],
+        ["contextual", "adj.", "Related to the surrounding situation needed for understanding.", "與情境相關的"]
+      ]
+    },
+    {
+      "title": "A Decade of AI Eye Screening Shows Why Deployment Takes More Than Accuracy",
+      "zhTitle": "十年 AI 眼睛篩檢說明落地不只需要準確度",
+      "topic": "AI in Healthcare",
+      "source": "Google Research",
+      "published": "2026-12-11",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "paragraphs": [
+        [
+          ["Google Research reported that partners using its diabetic-retinopathy screening model have completed more than one million AI-assisted eye screenings across India, Thailand, and Australia.", "Google Research 表示，使用其糖尿病視網膜病變篩檢模型的合作夥伴，已在印度、泰國與澳洲完成超過一百萬次 AI 輔助眼睛篩檢。"],
+          ["Diabetic retinopathy is damage to the retina that can lead to preventable blindness if it is not detected and treated in time.", "糖尿病視網膜病變是視網膜受損的疾病，若未及時發現與治療，可能造成原可預防的失明。"]
+        ],
+        [
+          ["The milestone follows a 2016 study in which a neural network was trained on more than 128,000 retinal images and tested on separate datasets.", "這項里程碑延續自 2016 年的一項研究，當時研究人員以超過 128,000 張視網膜影像訓練神經網路，並在不同資料集上進行測試。"],
+          ["Google says local partners adapted the licensed model to clinical workflows and obtained the relevant regulatory approvals in their regions.", "Google 表示，當地合作夥伴把取得授權的模型調整到臨床工作流程，並在各自地區獲得相關監管核准。"],
+          ["In some deployments, nurses take retinal photographs and the software flags possible disease during the patient visit.", "在部分部署情境中，護理人員拍攝視網膜照片，軟體會在病患就診期間標示可能的疾病。"]
+        ],
+        [
+          ["The important lesson is that a strong evaluation result is only the start of a medical deployment.", "重要的教訓是，良好的評估結果只是醫療部署的起點。"],
+          ["Camera quality, referral pathways, staff training, local validation, and access to follow-up treatment all affect whether screening benefits patients.", "相機品質、轉診途徑、人員訓練、在地驗證與後續治療的可近性，都會影響篩檢是否真正讓病患受益。"],
+          ["Google’s account is a report of partner-led implementation, so it does not establish that identical results will transfer to every clinic or population.", "Google 的說法是合作夥伴主導的實施報告，因此無法證明相同成果能直接移轉到每一家診所或每一種族群。"]
+        ]
+      ],
+      "words": [
+        ["retina", "n.", "The light-sensitive layer at the back of the eye.", "視網膜"],
+        ["milestone", "n.", "An important stage or achievement in a longer process.", "里程碑"],
+        ["regulatory", "adj.", "Related to official rules and approvals.", "監管的"],
+        ["referral", "n.", "The act of directing a patient to another medical professional.", "轉診"],
+        ["identical", "adj.", "Exactly the same in every detail.", "完全相同的"]
+      ]
+    },
+    {
+      "title": "Programmatic Inference Uses Code to Check and Repair Model Answers",
+      "zhTitle": "程式化推論用程式檢查並修復模型答案",
+      "topic": "Open AI Tooling",
+      "source": "IBM Research / Hugging Face",
+      "published": "2026-12-14",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "paragraphs": [
+        [
+          ["IBM Research presented Programmatic Inference, or ProgInf, a method that turns a request into a small program containing model calls, checks, and repair steps.", "IBM Research 發表了程式化推論，也就是 ProgInf，這是一種把請求轉換成小型程式的方法，程式包含模型呼叫、檢查與修復步驟。"],
+          ["Its central idea is to check requirements while an answer is being produced rather than waiting until the end to discover that a constraint was missed.", "它的核心想法是在產生答案的過程中就檢查需求，而不是等到最後才發現某項限制被遺漏。"]
+        ],
+        [
+          ["A trained program generator writes Python code that can call a Granite model, test properties such as word counts or table structure, and retry a failed call with feedback.", "經過訓練的程式產生器會寫出 Python 程式碼，可呼叫 Granite 模型、測試字數或表格結構等性質，並依回饋重試失敗的呼叫。"],
+          ["IBM reports average instruction-following gains of 4.7 points for a 3B model and 5.3 points for an 8B model across seven benchmarks against direct answers from the same models.", "IBM 表示，在七項基準測試中，與同一模型直接回答相比，ProgInf 讓 3B 模型的指令遵循平均提升 4.7 分，8B 模型提升 5.3 分。"],
+          ["The project uses released Granite models and the open-source Mellea Python library, while IBM plans to share further components.", "該專案使用已發布的 Granite 模型與開源 Mellea Python 函式庫，IBM 也計畫分享更多元件。"]
+        ],
+        [
+          ["This approach is appealing for tasks with measurable requirements, including formats, counts, and length limits.", "這種方法很適合具有可衡量需求的任務，包括格式、數量與長度限制。"],
+          ["It cannot confirm that the generated program noticed every important requirement or interpreted a vague instruction correctly.", "它無法確認生成的程式是否注意到每一項重要需求，或是否正確理解了模糊的指示。"],
+          ["The reported gains are controlled evaluations, so production systems still need testing for cost, latency, security, and failures in their own workflows.", "這些提升來自受控評估，因此正式系統仍須針對自身工作流程測試成本、延遲、安全性與失敗情況。"]
+        ]
+      ],
+      "words": [
+        ["a constraint", "n.", "A rule or limit that restricts what is allowed.", "限制條件"],
+        ["properties", "n.", "Features or qualities that can be examined.", "特性，屬性"],
+        ["retry", "v.", "To try an action again after it fails.", "重試"],
+        ["measurable", "adj.", "Able to be measured or checked objectively.", "可衡量的"],
+        ["vague", "adj.", "Not expressed clearly or precisely.", "模糊的"]
+      ]
+    },
+    {
+      "title": "Anthropic Models How AI Research Automation Could Change the Pace of Progress",
+      "zhTitle": "Anthropic 模擬 AI 研究自動化如何改變進步速度",
+      "topic": "AI Economics and Safety",
+      "source": "The Anthropic Institute",
+      "published": "2026-12-10",
+      "url": "https://www.anthropic.com/research/working-papers/2026-04",
+      "paragraphs": [
+        [
+          ["A working paper from the Anthropic Institute uses an economic model to examine how AI systems that automate parts of AI research could affect future capability growth.", "Anthropic Institute 的一篇工作論文使用經濟模型，探討能自動化部分 AI 研究的系統，可能如何影響未來能力成長。"],
+          ["The authors call this possibility recursive self-improvement, meaning that AI contributes to developing more capable AI.", "作者把這種可能性稱為遞迴自我改進，意指 AI 對開發能力更強的 AI 作出貢獻。"]
+        ],
+        [
+          ["Their model balances more research inputs and automation feedback against diminishing returns, harder-to-find ideas, and weak links in the research process.", "他們的模型把更多研究投入與自動化回饋，和報酬遞減、愈來愈難找到的新想法，以及研究流程中的薄弱環節放在一起衡量。"],
+          ["Using Anthropic’s version of the Epoch Capabilities Index, the paper finds that the index exceeds 300 by the end of 2028 in 69 percent of the cases it examines without efforts to pace progress.", "該論文使用 Anthropic 版本的 Epoch Capabilities Index，發現若未採取措施調節進步速度，在所檢視的情境中有 69% 到 2028 年底時指數會超過 300。"],
+          ["That number is a result of a model and its assumptions, not a measured forecast of a specific future system.", "這個數字是模型與其假設所產生的結果，並不是對某個未來特定系統的實測預測。"]
+        ],
+        [
+          ["The paper is useful because it makes competing forces explicit instead of assuming that automation necessarily creates an immediate acceleration.", "這篇論文的價值在於它明確呈現彼此競爭的力量，而不是假定自動化必然立刻帶來加速。"],
+          ["It also highlights why research judgment and other bottlenecks may remain important even when models can perform more technical work.", "它也凸顯了即使模型能完成更多技術工作，研究判斷與其他瓶頸仍可能很重要。"],
+          ["The authors state that the views are their own and do not necessarily represent Anthropic or the Anthropic Institute, so readers should treat the conclusions as an informed scenario analysis.", "作者聲明觀點屬於他們個人，未必代表 Anthropic 或 Anthropic Institute，因此讀者應把結論視為有根據的情境分析。"]
+        ]
+      ],
+      "words": [
+        ["recursive", "adj.", "Involving a process that refers back to or affects itself.", "遞迴的，自我回饋的"],
+        ["diminishing", "adj.", "Becoming smaller or less valuable over time.", "逐漸減少的"],
+        ["assumptions", "n.", "Things accepted as true for the purpose of reasoning.", "假設"],
+        ["bottlenecks", "n.", "Points that limit the speed or capacity of a process.", "瓶頸"],
+        ["scenario", "n.", "A possible situation used to explore what may happen.", "情境" ]
+      ]
+    }
+  ]
+}
