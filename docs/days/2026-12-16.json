@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-16",
+  "articles": [
+    {
+      "title": "OpenAI Reports a Widening Gap in Enterprise AI Use",
+      "zhTitle": "OpenAI 報告企業 AI 使用程度的差距正在擴大",
+      "topic": "Enterprise AI Adoption",
+      "source": "OpenAI",
+      "published": "2026-12-15",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "paragraphs": [
+        [["OpenAI published an analysis of enterprise use of its products, arguing that AI adoption is increasing while the difference between typical and leading firms is growing.","OpenAI 發布了對企業使用其產品情況的分析，認為 AI 採用正在增加，而一般企業與領先企業之間的差距也在擴大。"],["The company defines frontier firms as the top ten percent of eligible organizations ranked by output tokens per active user.","該公司將前沿企業定義為符合資格的組織中，按每位活躍使用者產出詞元數排名前百分之十的企業。"]],
+        [["According to OpenAI’s data, the gap between frontier and typical firms rose from 4.9 times in May to 8.1 times in November.","根據 OpenAI 的資料，前沿企業與一般企業之間的差距從五月的 4.9 倍上升到十一月的 8.1 倍。"],["It also says agentic products accounted for 76 percent of measured enterprise output tokens by the end of November, up from 38 percent six months earlier.","OpenAI 也表示，截至十一月底，代理型產品占其所衡量企業產出詞元的 76%，高於六個月前的 38%。"],["These figures describe activity in OpenAI’s own product data and use product type as a proxy for how people use AI.","這些數字描述的是 OpenAI 自家產品資料中的活動，並以產品類型作為人們如何使用 AI 的代理指標。"]],
+        [["The analysis is useful because it shifts attention from model access to organizational practices, tool connections, and employee training.","這項分析很有用，因為它將焦點從能否取得模型，轉向組織實務、工具串接與員工訓練。"],["However, output tokens are not a direct measure of productivity, quality, or economic value.","不過，產出詞元並不是生產力、品質或經濟價值的直接衡量方式。"],["The examples and forecasts are also company-selected, so they should be read as evidence about OpenAI customers rather than a complete picture of all workplaces.","文中的案例與預測也由公司選擇，因此應視為關於 OpenAI 客戶的證據，而不是所有工作場所的完整圖像。"]],
+        [["For managers, the practical lesson is to measure whether agents improve a defined workflow while retaining human accountability for outcomes.","對管理者而言，實務上的教訓是衡量代理是否改善了明確的工作流程，同時保留人類對結果的責任。"]]
+      ],
+      "words": [["eligible","adj.","Allowed to take part because stated conditions are met.","符合資格的"],["proxy","n.","A substitute measure used to represent something harder to observe.","代理指標"],["organizational","adj.","Related to how an organization is arranged or managed.","組織的"],["accountability","n.","Responsibility for explaining and accepting the results of actions.","問責，責任歸屬"],["defined workflow","n. phrase","A clearly specified sequence of work steps.","明確定義的工作流程"]]
+    },
+    {
+      "title": "Anthropic’s Economic Index Finds Productivity Signals but No Clear Wage Effect",
+      "zhTitle": "Anthropic 經濟指數發現生產力訊號，但尚無明顯薪資影響",
+      "topic": "AI and Work",
+      "source": "Anthropic Economics",
+      "published": "2026-12-15",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "paragraphs": [
+        [["Anthropic released a December Economic Index report that examines indicators of AI’s effects on work, productivity, education, and worker expectations.","Anthropic 發布了十二月經濟指數報告，探討 AI 對工作、生產力、教育和勞工預期的指標性影響。"],["The report finds faster labor-productivity growth in highly AI-exposed United States industries, including information technology and finance.","該報告發現，在 AI 暴露程度高的美國產業中，包括資訊科技與金融，勞動生產力成長較快。"]],
+        [["Anthropic says productivity growth in the quarter of industries with the greatest exposure accelerated by six percentage points more than in other industries since 2025.","Anthropic 表示，自 2025 年以來，AI 暴露程度最高四分之一產業的生產力成長，比其他產業多加速了六個百分點。"],["At the same time, the report says differences in unemployment and pay between more- and less-exposed workers have remained broadly steady.","同時，報告指出，暴露程度較高與較低的勞工之間，在失業與薪資上的差異大致維持穩定。"],["It also releases more frequent Economic Index data and observes a rising share of API transcripts that appear to automate clerical work.","它也發布更頻繁更新的 Economic Index 資料，並觀察到看似自動化文書工作的 API 對話紀錄比例上升。"]],
+        [["These results matter because discussions of AI and employment often move faster than available evidence.","這些結果很重要，因為關於 AI 與就業的討論往往比可取得的證據進展得更快。"],["Still, exposure does not prove that AI caused the measured changes, and industry productivity can reflect many other factors.","不過，暴露程度不能證明 AI 造成了所測得的變化，而產業生產力也可能反映許多其他因素。"],["The report itself notes that changes in college enrollment may have explanations besides AI, including demographic trends and changing demand for skills.","報告本身也指出，大學入學人數的變化除了 AI 外可能還有其他解釋，包括人口趨勢與技能需求的改變。"]],
+        [["The strongest conclusion is cautious: AI’s economic effects are becoming measurable in some places, but broad labor-market outcomes remain uncertain.","最有力的結論應保持審慎，AI 的經濟影響在某些地方開始可以測量，但整體勞動市場的結果仍不確定。"]]
+      ],
+      "words": [["indicators","n.","Measures that give information about a condition or trend.","指標"],["exposed","adj.","Likely to be affected by a particular force or condition.","受影響程度高的"],["accelerated","v.","Increased in speed or happened more quickly.","加速"],["clerical","adj.","Related to routine office and administrative work.","文書行政的"],["demographic","adj.","Related to the characteristics of a population.","人口結構的"]]
+    },
+    {
+      "title": "NVIDIA Combines Tables and Text in an Open Prediction Model",
+      "zhTitle": "NVIDIA 在開放預測模型中結合表格與文字",
+      "topic": "Tabular AI",
+      "source": "NVIDIA / Hugging Face",
+      "published": "2026-12-15",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "paragraphs": [
+        [["NVIDIA released Kumo-Labs Tabular Language Prediction, a research model for making classifications from tables together with written descriptions of columns and tasks.","NVIDIA 發布了 Kumo-Labs Tabular Language Prediction，這是一個研究模型，用於從表格以及欄位和任務的文字描述中進行分類。"],["The system combines a tabular foundation-model encoder with a language model, treating a table as an additional input modality.","這個系統結合了表格基礎模型編碼器與語言模型，將表格視為額外的輸入模態。"]],
+        [["NVIDIA says that relevant textual descriptions reduced the number of example rows needed for accurate predictions in its evaluations.","NVIDIA 表示，在其評估中，相關的文字描述減少了做出準確預測所需的範例列數。"],["The model keeps its language-model context length roughly fixed as tables grow because the tabular encoder compresses row information before passing it onward.","隨著表格變大，該模型的語言模型上下文長度大致維持固定，因為表格編碼器會先壓縮列資訊再傳遞。"],["NVIDIA reports that a 71,000-row timing example would require more than 21 million tokens if converted directly into text.","NVIDIA 表示，一個包含 71,000 列的計時範例若直接轉成文字，將需要超過 2,100 萬個詞元。"]],
+        [["The weights, code, and library are available publicly, which makes the methods easier to inspect and reproduce.","模型權重、程式碼與函式庫皆公開提供，讓方法更容易被檢視與重現。"],["Yet the published model is limited to classification with up to ten target classes and requires useful descriptions of tables and columns.","不過，已發布的模型僅限於最多十個目標類別的分類，且需要提供有用的表格與欄位描述。"],["Its reported gains are NVIDIA’s research results, so organizations should test data quality, privacy, bias, and calibration before using it for consequential predictions.","其宣稱的提升是 NVIDIA 的研究結果，因此組織在將它用於重要預測前，應測試資料品質、隱私、偏誤與校準情況。"]],
+        [["This work is most interesting where expert knowledge exists in prose but has not yet been converted into hand-built features.","這項工作最值得注意之處，在於專家知識以文字形式存在，卻尚未被轉換為人工建立的特徵。"]]
+      ],
+      "words": [["classifications","n.","Decisions that assign items to one of several categories.","分類結果"],["modality","n.","A distinct form in which information can be represented or received.","模態，資訊形式"],["compresses","v.","Reduces information into a smaller representation.","壓縮"],["reproduce","v.","To repeat a method or result independently.","重現"],["calibration","n.","The degree to which predicted probabilities match real outcomes.","校準程度"]]
+    },
+    {
+      "title": "Diffusers.js Moves Image, Video, and Music Generation into the Browser",
+      "zhTitle": "Diffusers.js 將圖像、影片與音樂生成帶進瀏覽器",
+      "topic": "Open-Source Creative Tools",
+      "source": "Hugging Face",
+      "published": "2026-12-15",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "paragraphs": [
+        [["Hugging Face released Diffusers.js, a preview JavaScript library for running selected image, video, and music diffusion models locally in a web browser.","Hugging Face 發布了 Diffusers.js，這是一個預覽版 JavaScript 函式庫，可在網頁瀏覽器中本機執行特定的圖像、影片與音樂擴散模型。"],["The project uses WebGPU kernels, so prompts and generated media can remain on the user’s device without a server or API key.","該專案使用 WebGPU 運算核心，因此提示詞與生成媒體可以留在使用者裝置上，不需伺服器或 API 金鑰。"]],
+        [["The initial release supports eight model families, including image generation and editing, short video generation, upscaling, and music creation.","初始版本支援八個模型家族，包括圖像生成與編輯、短影片生成、放大以及音樂創作。"],["It can load published checkpoints in several formats, including safetensors, GGUF, MLX, and bitsandbytes NF4, without a separate conversion step.","它可以載入多種格式的已發布檢查點，包括 safetensors、GGUF、MLX 和 bitsandbytes NF4，不需要另外轉換。"],["Hugging Face says it checks seeded browser runs against Python Diffusers pipelines before listing a model as supported.","Hugging Face 表示，在將模型列為支援前，會把有固定種子的瀏覽器執行結果與 Python Diffusers 管線進行比對。"]],
+        [["Local generation could help privacy-sensitive projects and reduce dependence on hosted inference services.","本機生成可能有助於重視隱私的專案，並降低對託管推論服務的依賴。"],["However, the library is in preview, its API may change, and the first use often requires downloading several gigabytes of model weights.","不過，該函式庫仍在預覽階段，API 可能改變，而且首次使用通常需要下載數 GB 的模型權重。"],["It also requires a browser with WebGPU, while performance depends heavily on a device’s graphics hardware and available memory.","它還需要支援 WebGPU 的瀏覽器，而效能高度取決於裝置的圖形硬體與可用記憶體。"]],
+        [["Developers should also review each model’s license and safety constraints rather than treating the library’s open source status as permission for every use.","開發者也應檢查每個模型的授權與安全限制，而不應把函式庫的開源狀態視為所有使用方式都已被允許。"]]
+      ],
+      "words": [["diffusion","n.","A model family that creates media by gradually refining noise.","擴散模型"],["kernels","n.","Small optimized programs that perform core computing operations.","運算核心"],["checkpoints","n.","Saved model states that can be loaded for use.","模型檢查點"],["seeded","adj.","Started with a fixed value so a result can be reproduced.","使用固定種子的"],["constraints","n.","Rules or limits that restrict what is allowed.","限制條件"]]
+    },
+    {
+      "title": "Ash Demonstrates an Edge Robot Arm Trained Mostly in Simulation",
+      "zhTitle": "Ash 展示以模擬訓練為主的邊緣機器手臂",
+      "topic": "Robotics",
+      "source": "Multiverse Computing / Hugging Face",
+      "published": "2026-12-15",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "paragraphs": [
+        [["Multiverse Computing reported that its Ash-Droid robot model controlled a low-cost SO-101 arm from an 8 GB Jetson Orin Nano Super computer.","Multiverse Computing 表示，其 Ash-Droid 機器人模型由一台 8 GB Jetson Orin Nano Super 電腦控制一支低成本 SO-101 手臂。"],["In two demonstrations, the arm picked up a pen and placed it in a mug, then handed a snack bar to a person.","在兩項展示中，手臂拿起一支筆並放進杯子，接著把一根零食棒交給一個人。"]],
+        [["The team says the task-specific training data came from a MuJoCo simulation, a scripted expert, and photorealistic re-rendering rather than recorded demonstrations on the real arm.","團隊表示，任務專用訓練資料來自 MuJoCo 模擬、腳本化專家與逼真重新渲染，而不是在真實手臂上錄製的示範。"],["During the demonstrations, two camera views and a text instruction were the model’s inputs, and the computer, cameras, and motors ran locally without cloud control.","在展示期間，兩個攝影機視角與一段文字指示是模型的輸入，電腦、攝影機和馬達都在本機運作，沒有雲端控制。"],["Ash-Droid has 1.51 billion parameters, compared with 3.62 billion for the cited original model, and the team reports that it fits on the 8 GB board.","Ash-Droid 有 15.1 億個參數，相較之下被引用的原始模型有 36.2 億個參數，團隊表示 Ash-Droid 能放入這塊 8 GB 的板子。"]],
+        [["The demonstration is notable because collecting physical robot data is expensive, while simulation can generate both successful and recovery episodes.","這項展示值得注意，因為收集實體機器人資料成本很高，而模擬可以生成成功與復原情境。"],["Still, it shows two tasks on one arm and one desk, and the fine-tuned checkpoints have not yet been released.","不過，它只展示了一支手臂與一張桌子上的兩項任務，而且微調後的檢查點尚未發布。"],["The team says it is still measuring success across many trials and improving grasp robustness, so the result should not be read as broad real-world reliability.","團隊表示仍在測量多次試驗的成功率並改善抓取穩健性，因此不應把結果解讀為已具備廣泛的真實世界可靠性。"]],
+        [["It is an encouraging example of how smaller models and simulated data may make locally controlled robotics more accessible.","這是個令人鼓舞的例子，說明較小的模型與模擬資料可能讓本機控制的機器人更容易取得。"]]
+      ],
+      "words": [["demonstrations","n.","Examples that show how something works.","展示"],["photorealistic","adj.","Made to look very close to a real photograph.","擬真的"],["parameters","n.","Learned numerical values that shape a machine-learning model.","參數"],["episodes","n.","Complete sequences of actions in a training or control task.","回合，行為序列"],["robustness","n.","Ability to keep working well under varied or difficult conditions.","穩健性"]]
+    }
+  ]
+}
