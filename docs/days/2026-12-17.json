@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-17",
+  "articles": [
+    {
+      "title": "Google DeepMind Uses Physics-Constrained AI to Ease Grid Congestion",
+      "zhTitle": "Google DeepMind 以受物理約束的 AI 緩解電網壅塞",
+      "topic": "AI for Energy Systems",
+      "source": "Google DeepMind",
+      "published": "2026-12-11",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "paragraphs": [
+        [["Google DeepMind introduced CANOS-PST and CANOS-Switch, two machine-learning methods for finding ways to relieve congestion on electricity transmission grids.","Google DeepMind 推出了 CANOS-PST 與 CANOS-Switch，兩種用來尋找緩解輸電網路壅塞方法的機器學習技術。"],["Congestion occurs when power cannot be routed through limited transmission lines without overloading them.","當電力無法在不讓有限的輸電線路超載的情況下被傳送時，就會發生壅塞。"]],
+        [["The methods propose settings for phase-shifting transformers or substation switches, rather than relying only on costly last-minute changes to power generation.","這些方法會為移相變壓器或變電站開關提出設定，而不是只依賴成本高昂的臨時發電調整。"],["Each combines a graph neural network with a differentiable power-flow solver so that suggested controls must respect the underlying physics.","每個方法都將圖神經網路與可微分的潮流求解器結合，使建議的控制必須符合基本物理。"],["DeepMind reports that, on simulated realistic networks, CANOS-PST reduced line overloads by 31 percent while matching a conventional optimizer two to three orders of magnitude faster.","DeepMind 表示，在模擬的真實網路上，CANOS-PST 將線路超載降低了 31%，且速度比傳統最佳化器快兩到三個數量級。"]],
+        [["This is important because grids increasingly need to connect variable renewable generation while meeting reliability constraints.","這很重要，因為電網越來越需要在符合可靠性限制的同時，連接波動的再生能源發電。"],["Fast scenario screening could help operators identify unused capacity and planners examine more proposals.","快速的情境篩選可能幫助營運人員找出未使用的容量，並讓規劃人員檢視更多提案。"],["However, the reported results come from simulations and separate controls for two types of equipment.","不過，所報告的結果來自模擬，而且是針對兩類設備的個別控制。"]],
+        [["A live control room coordinates many devices, safety rules, and human judgments at once.","實際的控制室必須同時協調許多裝置、安全規則與人類判斷。"],["The team says rigorous offline evaluation and comparison with live operations are necessary before deployment.","團隊表示，在部署前必須進行嚴格的離線評估，並與實際運行進行比較。"],["The work is therefore promising operational research, not evidence that an AI system is ready to control a public grid autonomously.","因此，這項工作是很有前景的作業研究，而不是證明 AI 系統已準備好自主控制公共電網。"]]
+      ],
+      "words": [["congestion","n.","A state in which a system has more flow than it can handle efficiently.","壅塞"],["transmission","n.","The movement of electricity over a network of power lines.","輸電"],["underlying physics","n. phrase","The physical rules that govern how a system behaves.","基本物理規律"],["optimizer","n.","A method that searches for the best choice under stated conditions.","最佳化器"],["deployment","n.","The act of putting a system into real operational use.","部署，實際投入使用"]]
+    },
+    {
+      "title": "Google Research Connects Earth AI to Outbreak Preparedness",
+      "zhTitle": "Google Research 將 Earth AI 連結到疫情準備工作",
+      "topic": "AI for Public Health",
+      "source": "Google Research",
+      "published": "2026-12-16",
+      "url": "https://www.research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "paragraphs": [
+        [["Google Research announced an Outbreak Resilience initiative that gives selected public-health partners early access to experimental Google Earth AI capabilities.","Google Research 宣布了「疫情韌性」計畫，讓獲選的公共衛生夥伴能優先使用實驗性的 Google Earth AI 功能。"],["The aim is to combine local health information with satellite observations, weather forecasts, mobility signals, and other geospatial data.","目標是將在地健康資訊與衛星觀測、天氣預報、移動訊號及其他地理空間資料結合。"]],
+        [["Google describes three components: place embeddings, a Gemini-based geospatial reasoning agent, and an experimental Planetary Prediction Engine.","Google 描述了三個元件：地點嵌入向量、以 Gemini 為基礎的地理空間推理代理，以及實驗性的行星預測引擎。"],["The agent can assemble a multi-step plan and use more than 70 Earth AI tools and public datasets for a natural-language question.","此代理可以為自然語言問題建立多步驟計畫，並使用超過 70 種 Earth AI 工具與公開資料集。"],["The company says that its partners used these tools during an Ebola response and that a retrospective forecasting evaluation flagged 15 of 18 newly affected zones among the top ten predicted risks.","該公司表示，夥伴在伊波拉疫情應變期間使用了這些工具，而一項回溯性預測評估在前十個預測風險中標示出 18 個新受影響區域中的 15 個。"]],
+        [["The project matters because delayed or coarse data can hide local disease risks until resources are already stretched.","此計畫很重要，因為延遲或粗略的資料可能會在資源已經吃緊前，掩蓋局部疾病風險。"],["Better spatial analysis could help teams decide where to place diagnostics, vaccines, or mobile laboratories.","更好的空間分析可能幫助團隊決定在哪裡部署診斷設備、疫苗或行動實驗室。"],["Still, this is an experimental program and several cited findings are retrospective rather than prospective field trials.","不過，這是一項實驗性計畫，而且部分被引用的發現是回溯性研究，而不是前瞻性的實地試驗。"]],
+        [["Forecasts can fail when surveillance is incomplete or when conditions shift unexpectedly.","當監測資料不完整或情況意外改變時，預測可能失敗。"],["Google says each run provides inspectable plans, code, and attribution, but health authorities must still validate outputs and make the operational decisions.","Google 表示每次執行都會提供可檢視的計畫、程式碼和資料來源標示，但衛生主管機關仍必須驗證結果並做出營運決策。"],["AI may shorten analysis time, but it cannot replace local knowledge, epidemiology, or accountable public-health governance.","AI 可能縮短分析時間，但無法取代在地知識、流行病學或具責任的公共衛生治理。"]]
+      ],
+      "words": [["outbreak","n.","A sudden increase in cases of a disease in a place or group.","疫情爆發"],["geospatial","adj.","Related to locations and patterns on the Earth’s surface.","地理空間的"],["embeddings","n.","Numerical representations that capture useful patterns in data.","嵌入向量"],["retrospective","adj.","Looking back at data from events that have already happened.","回溯性的"],["surveillance","n.","The systematic collection of information to monitor a health threat.","監測"]]
+    },
+    {
+      "title": "Microsoft Research Builds an Agent Feedback Loop for Earth Mapping",
+      "zhTitle": "Microsoft Research 為地球製圖建立代理回饋迴圈",
+      "topic": "AI Agents and Earth Observation",
+      "source": "Microsoft Research",
+      "published": "2026-12-15",
+      "url": "https://www.microsoft.com/en-us/research/articles/an-ai-agent-feedback-loop-for-mapping-the-earth/",
+      "paragraphs": [
+        [["Microsoft Research described DIRA, an agent feedback loop for producing maps from satellite imagery with less manually annotated data.","Microsoft Research 介紹了 DIRA，一個用於從衛星影像製作地圖、並減少人工標註資料需求的代理回饋迴圈。"],["Instead of labeling every image in advance, parallel vision-language agents examine candidate locations, estimate their confidence, and direct later rounds toward uncertain areas.","平行的視覺語言代理不會事先標註每張影像，而是檢視候選地點、估計信心程度，並把後續回合導向不確定的區域。"]],
+        [["In a national-scale test, 48 agents ran for 60 rounds over about one day to map Kenya’s maize for the 2026 long-rains season.","在一項全國規模測試中，48 個代理在約一天內執行 60 回合，繪製肯亞 2026 年長雨季的玉米分布圖。"],["The resulting county areas correlated 0.89 with reports used for comparison, while the total mapped area reached 95 percent of the reported total.","所得的郡級面積與用來比較的報告相關係數為 0.89，而總製圖面積達到報告總量的 95%。"],["The researchers also found that richer viewing and annotation tools improved mean map scores in their experiments.","研究人員也發現，在其實驗中，較豐富的檢視與標註工具提升了平均地圖分數。"]],
+        [["The approach could make seasonal crop maps and post-disaster assessment less dependent on large, expensive labeling campaigns.","這種方法可能讓季節性作物地圖與災後評估較少依賴大規模且昂貴的標註作業。"],["It also creates a practical use for agent confidence: human reviewers can prioritize low-confidence labels.","它也為代理的信心程度創造了實際用途：人工審查者可以優先處理低信心的標籤。"],["Yet high-confidence labels were not always correct, and shared written memory lowered the average score in the reported trials.","然而，高信心標籤並非總是正確，而且在所報告的試驗中，共享書面記憶反而降低了平均分數。"]],
+        [["The work covered a limited set of regions, seasons, and tasks, so independent testing across new geographies is still needed.","這項工作只涵蓋有限的地區、季節與任務，因此仍需要在新的地理區域進行獨立測試。"],["Maps used for policy or emergency response also require expert review, local context, and clear accountability for errors.","用於政策或緊急應變的地圖也需要專家審查、在地背景資訊，以及對錯誤有清楚的責任歸屬。"],["DIRA is a useful example of agents assisting a data-production process rather than simply answering questions.","DIRA 是代理協助資料產製流程、而非只是回答問題的有用例子。"]]
+      ],
+      "words": [["annotated","adj.","Marked with labels or notes that explain the data.","已標註的"],["candidate locations","n. phrase","Places selected as possible targets for examination.","候選地點"],["correlated","v.","Showed a statistical relationship with another measure.","呈現相關"],["prioritize","v.","To decide that one task should receive attention before another.","優先處理"],["accountability","n.","Responsibility for explaining and accepting the results of actions.","問責，責任歸屬"]]
+    },
+    {
+      "title": "Microsoft Explores Chopstick-Inspired Robots for Dense Datacenter Cables",
+      "zhTitle": "Microsoft 探索以筷子為靈感的機器人處理密集資料中心線纜",
+      "topic": "Robotics",
+      "source": "Microsoft Research",
+      "published": "2026-12-16",
+      "url": "https://www.microsoft.com/en-us/research/publication/chopstick-inspired-non-prehensile-manipulation-for-datacenter-automation/",
+      "paragraphs": [
+        [["Microsoft Research published a technical report on a robot tool for working around dense bundles of cables in datacenters.","Microsoft Research 發布了一份技術報告，介紹一種可在資料中心密集線纜束周圍作業的機器人工具。"],["The problem is unusually difficult because overlapping cables can block a target port, while grabbing one cable may cause entanglement or damage.","這個問題格外困難，因為重疊的線纜可能擋住目標連接埠，而抓取一條線纜可能造成纏繞或損壞。"]],
+        [["The proposed non-prehensile approach uses a chopstick-inspired tool that slides between cables and creates clearance around a transceiver port.","所提出的非抓取式方法使用以筷子為靈感的工具，在線纜之間滑動，並在收發器連接埠周圍製造空隙。"],["It is designed to move cables safely without explicit force sensing or a plan tailored to each individual cable.","它的設計可在不明確感測力量、也不需為每條個別線纜量身規劃的情況下安全移動線纜。"],["The researchers evaluated the method in randomized MuJoCo simulations and on a real dual-arm UR5e setup.","研究人員在隨機化的 MuJoCo 模擬中，以及真實的雙臂 UR5e 配置上評估了該方法。"]],
+        [["In the integrated experiment, one arm cleared cables while the other inserted a transceiver into the exposed port.","在整合實驗中，一隻手臂清理線纜，另一隻手臂將收發器插入露出的連接埠。"],["The report says the end-to-end insertion succeeded across different cable environments, showing a concrete maintenance task rather than a laboratory-only motion demo.","報告指出，端到端插入在不同線纜環境中成功，顯示的是具體維護任務，而不只是實驗室中的動作展示。"],["Such systems could eventually reduce the physical burden of repair work in large computing facilities.","這類系統最終可能減少大型運算設施中維修工作的體力負擔。"]],
+        [["The evidence is still narrow: the report does not establish reliability over the enormous variety of racks, cables, failures, and safety constraints in operational datacenters.","證據仍然有限：這份報告並未證明它能在實際資料中心中極多樣的機櫃、線纜、故障與安全限制下保持可靠。"],["Robots working near live equipment also need robust fault handling and human oversight.","在帶電設備附近工作的機器人也需要穩健的故障處理與人類監督。"],["The contribution is best understood as an early manipulation technique that may make a difficult automation problem more tractable.","這項貢獻最適合被理解為一種早期操作技術，可能使困難的自動化問題更容易處理。"]]
+      ],
+      "words": [["entanglement","n.","A state in which objects become twisted or caught together.","纏繞"],["non-prehensile","adj.","Moving an object without gripping it in a hand-like grasp.","非抓取式的"],["clearance","n.","Enough open space to move or fit something safely.","淨空，空隙"],["transceiver","n.","A device that can both send and receive electronic signals.","收發器"],["tractable","adj.","Possible to deal with or solve in practice.","可處理的"]]
+    },
+    {
+      "title": "Hugging Face Releases Tokenizers 1.0 for Faster Text Processing",
+      "zhTitle": "Hugging Face 發布 Tokenizers 1.0 以加快文字處理",
+      "topic": "Open-Source AI Tools",
+      "source": "Hugging Face",
+      "published": "2026-12-16",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "paragraphs": [
+        [["Hugging Face released Tokenizers 1.0, a major update to its open-source library for converting text into the smaller units that language models process.","Hugging Face 發布了 Tokenizers 1.0，這是其開源函式庫的重要更新，用於將文字轉換為語言模型處理的較小單位。"],["Tokenization is easy to overlook, but it affects training speed, inference cost, context usage, and how software handles multilingual text.","分詞很容易被忽略，但它會影響訓練速度、推論成本、上下文使用量，以及軟體處理多語言文字的方式。"]],
+        [["The new release moves the core library to a stable 1.0 version and emphasizes a more consistent API across supported languages.","這個新版本將核心函式庫推進到穩定的 1.0 版，並強調在支援的程式語言之間提供更一致的 API。"],["Hugging Face says it improves performance and correctness while expanding support for modern tokenizer formats and tooling.","Hugging Face 表示，它在擴大對現代分詞器格式與工具支援的同時，改善了效能與正確性。"],["The project is relevant beyond one model family because tokenizers are a shared layer in many natural-language systems.","這個專案與不只一個模型家族有關，因為分詞器是許多自然語言系統共用的一層。"]],
+        [["A dependable tokenizer can make an application feel faster and can prevent subtle discrepancies between training and production text processing.","可靠的分詞器能讓應用程式感覺更快，也能避免訓練與正式環境文字處理之間的細微差異。"],["It may be especially useful for developers who need reproducible preprocessing across different platforms.","它對需要在不同平台上重現前處理的開發者可能特別有用。"],["However, upgrading a foundational library can introduce compatibility issues for older code, model files, or custom tokenization rules.","不過，升級基礎函式庫可能為舊程式碼、模型檔案或自訂分詞規則帶來相容性問題。"]],
+        [["Performance claims should also be checked on the specific language, hardware, and workload of a real application.","效能宣稱也應在實際應用的特定語言、硬體與工作負載上加以檢查。"],["A faster tokenizer does not by itself make a language model more accurate or safer.","更快的分詞器本身不會讓語言模型更準確或更安全。"],["Still, this kind of infrastructure release matters because reliable low-level tools make higher-level AI work easier to build and audit.","儘管如此，這類基礎設施發布很重要，因為可靠的底層工具讓更高層的 AI 工作更容易建置與稽核。"]]
+      ],
+      "words": [["tokenization","n.","The process of splitting text into units a model can process.","分詞，詞元化"],["inference","n.","The stage when a trained model produces an output from an input.","推論"],["discrepancies","n.","Differences between things that should match.","差異，不一致"],["reproducible","adj.","Able to be repeated with the same method and result.","可重現的"],["compatibility","n.","The ability of systems or parts to work together correctly.","相容性"]]
+    }
+  ]
+}
