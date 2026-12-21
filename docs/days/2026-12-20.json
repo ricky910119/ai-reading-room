@@ -1,0 +1,457 @@
+{
+  "date": "2026-12-20",
+  "articles": [
+    {
+      "title": "Lyria 4 Lets Musicians Change One Part of a Song at a Time",
+      "zhTitle": "Lyria 4 讓音樂人一次只修改歌曲的一個部分",
+      "topic": "Music",
+      "source": "Google DeepMind",
+      "published": "2026-12-15",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "paragraphs": [
+        [
+          [
+            "Imagine recording a short guitar riff on your phone and wondering how it would sound with a string section.",
+            "想像你用手機錄下一小段吉他樂句，好奇加上弦樂聲部會是什麼感覺。"
+          ],
+          [
+            "With Google DeepMind’s new music model, Lyria 4, you can upload the recording and ask the model to build an arrangement around it.",
+            "有了 Google DeepMind 推出的新音樂模型 Lyria 4，你可以上傳錄音，請模型以這段旋律為主軸編曲。"
+          ],
+          [
+            "If you like the strings but find the drums too busy, you can ask for a simpler drum part.",
+            "如果你喜歡弦樂，卻覺得鼓點太密，就可以請它把鼓的部分改得簡單一點。"
+          ]
+        ],
+        [
+          [
+            "Google says the model draws up a plan before it generates the music.",
+            "據 Google 說明，模型會先擬好計畫，再生成音樂。"
+          ],
+          [
+            "The plan marks when each section begins and records details such as tempo, lyrics and the instruments playing at that point.",
+            "計畫會標出每個段落的起點，並記下當時的速度、歌詞和演奏的樂器等細節。"
+          ],
+          [
+            "That gives musicians a way to revise the second verse while keeping a favorite chorus.",
+            "這樣一來，音樂人就能修改第二段主歌，同時保留自己喜歡的副歌。"
+          ]
+        ],
+        [
+          [
+            "The editing tools vary from one Google product to another.",
+            "各項 Google 產品提供的編輯工具有所不同。"
+          ],
+          [
+            "Google Flow Music offers section editing, while the initial Gemini app preview leaves that feature for a later release.",
+            "Google Flow Music 已支援段落編輯，Gemini 應用程式的首波預覽版則要等後續更新才會加入這項功能。"
+          ],
+          [
+            "Google also acknowledges that tiny edits can be difficult when many sounds overlap.",
+            "Google 也坦言，當許多聲音重疊時，要做細微的修改仍有難度。"
+          ],
+          [
+            "A musician who wants to change just one beat may still need to finish the job by hand.",
+            "如果音樂人只想改動其中一拍，可能還是得自己動手調整。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "riff",
+          "n.",
+          "A short musical phrase that often repeats.",
+          "反覆出現的短樂句"
+        ],
+        [
+          "arrangement",
+          "n.",
+          "The way musical parts are written to fit together.",
+          "編曲"
+        ],
+        [
+          "tempo",
+          "n.",
+          "The speed of the beat in a piece of music.",
+          "樂曲的速度"
+        ],
+        [
+          "revise",
+          "v.",
+          "To change part of something to improve it.",
+          "修改"
+        ],
+        [
+          "overlap",
+          "v.",
+          "To happen partly or fully at the same time.",
+          "在時間上重疊"
+        ]
+      ]
+    },
+    {
+      "title": "Why AWS Quick Left One Cell Blank in a Sales Report",
+      "zhTitle": "AWS Quick 為什麼在銷售報表裡留了一格空白？",
+      "topic": "Data Analysis",
+      "source": "Amazon Web Services",
+      "published": "2026-12-17",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+      "paragraphs": [
+        [
+          [
+            "A store gives away free samples, but producing them costs money.",
+            "一家商店免費贈送樣品，但製作這些樣品需要成本。"
+          ],
+          [
+            "What should a sales report show for the profit margin on those samples?",
+            "銷售報表該如何顯示這些樣品的利潤率？"
+          ],
+          [
+            "That question came up when Amazon Web Services demonstrated how to build and edit a dashboard by chatting with AWS Quick.",
+            "Amazon Web Services（AWS）示範如何透過對話使用 AWS Quick 建立和編輯儀表板時，就遇到了這個問題。"
+          ]
+        ],
+        [
+          [
+            "Quick could already draft an analysis from a written request.",
+            "Quick 原本就能根據文字指令擬出初步分析。"
+          ],
+          [
+            "Now users can continue the conversation to change charts, add filters and inspect the formulas behind the numbers.",
+            "現在，使用者還能接著透過對話修改圖表、新增篩選條件，並檢視數字背後的公式。"
+          ],
+          [
+            "In a demonstration with fictional retail data, Quick calculated gross margin by subtracting the cost of goods from net sales and dividing the difference by net sales.",
+            "在這次使用虛構零售資料的示範中，Quick 先從銷售淨額扣除銷貨成本，再將差額除以銷售淨額，算出毛利率。"
+          ],
+          [
+            "For the samples, that meant dividing by zero, so Quick left the cell blank.",
+            "由於樣品的銷售淨額為零，計算時就會出現除以零的情況，因此 Quick 將該儲存格留白。"
+          ]
+        ],
+        [
+          [
+            "When the authors asked Quick to display zero instead, it made the change and issued a warning.",
+            "作者請 Quick 改為顯示零時，系統照做了，也提出警告。"
+          ],
+          [
+            "The samples now looked just like products sold at cost.",
+            "這下，樣品看起來和按成本價售出的商品一模一樣。"
+          ],
+          [
+            "Seeing the formula gives people a chance to question how the team arrived at a figure.",
+            "看得到公式，大家就有機會追問團隊是如何算出某個數字的。"
+          ],
+          [
+            "The team still has to agree on how to report free items.",
+            "團隊仍須就免費品在報表中的呈現方式達成共識。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "dashboard",
+          "n.",
+          "A screen that brings related figures and charts together.",
+          "儀表板"
+        ],
+        [
+          "inspect",
+          "v.",
+          "To look closely at something to check it.",
+          "仔細檢查"
+        ],
+        [
+          "fictional",
+          "adj.",
+          "Invented for an example or story.",
+          "虛構的"
+        ],
+        [
+          "gross margin",
+          "n.",
+          "The share of sales left after paying for the goods sold.",
+          "毛利率"
+        ],
+        [
+          "at cost",
+          "adv. phr.",
+          "For the same amount the seller paid to obtain or make the item.",
+          "以成本價"
+        ]
+      ]
+    },
+    {
+      "title": "When Can a Smaller AI Model Take Over a Coding Task?",
+      "zhTitle": "小型 AI 模型何時能接手寫程式的工作？",
+      "topic": "Coding Agents",
+      "source": "NVIDIA",
+      "published": "2026-12-17",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "paragraphs": [
+        [
+          [
+            "In one of NVIDIA’s coding tests, a developer had lost track of some website edits after switching to a different branch of a project.",
+            "在 NVIDIA 的一項程式設計測試中，有位開發者切換到專案的另一個分支後，找不到先前對網站所做的部分修改。"
+          ],
+          [
+            "A powerful AI model tracked down the missing changes.",
+            "一個能力較強的 AI 模型找到了遺失的修改紀錄。"
+          ],
+          [
+            "A cheaper model then took over, resolved a conflict between versions and restored the edits.",
+            "接著，成本較低的模型接手處理，解決了版本之間的衝突，並還原修改內容。"
+          ]
+        ],
+        [
+          [
+            "NVIDIA trained a third model, Nemotron 3.5 Decision, to judge when to make that handoff.",
+            "NVIDIA 訓練了第三個模型 Nemotron 3.5 Decision，負責判斷何時該交接。"
+          ],
+          [
+            "After each tool returns a result, the model reviews the work so far and scores how ready the smaller model is to take over.",
+            "每當工具傳回結果，這個模型就會檢視目前的進度，評估小型模型接手的時機是否成熟，並給出分數。"
+          ],
+          [
+            "Once the score crosses a chosen threshold, the smaller model gets the conversation history and finishes the job on its own.",
+            "一旦分數超過預設門檻，小型模型就會收到對話紀錄，獨自完成剩下的工作。"
+          ]
+        ],
+        [
+          [
+            "On Terminal-Bench 2.1, NVIDIA reports that fees for calling the coding models fell by 44.2% compared with using the powerful model alone.",
+            "NVIDIA 表示，在 Terminal-Bench 2.1 測試中，與全程使用能力較強的模型相比，呼叫程式設計模型的費用減少了 44.2%。"
+          ],
+          [
+            "Across two runs, the pair solved an average of 70 out of 89 tasks, against 69 for the powerful model alone.",
+            "在兩輪測試中，兩個模型合作時平均完成 89 項任務中的 70 項，單用能力較強的模型則完成 69 項。"
+          ],
+          [
+            "Those fees exclude the extra work of deciding when to switch.",
+            "這些費用未計入判斷何時切換模型所需的額外運算。"
+          ],
+          [
+            "On another test, DeepSWE 1.1, the pair cost less but solved a smaller share of tasks.",
+            "在另一項測試 DeepSWE 1.1 中，兩個模型合作的費用較低，但完成任務的比例也較低。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "lost track of",
+          "v. phr.",
+          "Could no longer tell where something was.",
+          "找不到某物的去向"
+        ],
+        [
+          "tracked down",
+          "phr. v.",
+          "Found something after searching for it.",
+          "追查到"
+        ],
+        [
+          "handoff",
+          "n.",
+          "The transfer of a task from one worker or system to another.",
+          "工作交接"
+        ],
+        [
+          "threshold",
+          "n.",
+          "The level a value must reach to trigger a change.",
+          "門檻值"
+        ],
+        [
+          "exclude",
+          "v.",
+          "To leave something out of a group or total.",
+          "不計入"
+        ]
+      ]
+    },
+    {
+      "title": "How Arm Is Helping AI Agents Talk to Factory Equipment",
+      "zhTitle": "Arm 如何幫助 AI 代理與工廠設備溝通",
+      "topic": "Robotics",
+      "source": "Anthropic",
+      "published": "2026-12-16",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "paragraphs": [
+        [
+          [
+            "A factory might buy a camera from one company and a robotic arm from another.",
+            "工廠可能向一家公司採購攝影機，再向另一家公司購買機械手臂。"
+          ],
+          [
+            "How could an AI agent find both devices on the network and coordinate their work?",
+            "AI 代理要怎麼在網路上找到這兩台設備，並協調它們的工作？"
+          ],
+          [
+            "Anthropic explained how it is working with Arm and HHMI’s Janelia Research Campus to tackle this problem through the Model Hardware Standard.",
+            "Anthropic 說明了該公司如何與 Arm 及 HHMI 的 Janelia 研究園區合作，透過模型硬體標準（MHS）解決這個問題。"
+          ]
+        ],
+        [
+          [
+            "The standard gives agents a common interface for operating equipment while allowing each device to keep its own safety limits.",
+            "這項標準提供共通的操作介面，讓代理能操控設備，同時保留每台設備各自的安全限制。"
+          ],
+          [
+            "Arm helped add networking features so an authorized agent can locate and operate a whole fleet of devices.",
+            "Arm 協助加入網路功能，讓獲得授權的代理能找到並操作一整批設備。"
+          ],
+          [
+            "The partners also considered devices that have little memory and run on very little power.",
+            "合作團隊也考量到記憶體有限、耗電量很低的設備。"
+          ],
+          [
+            "Anthropic says even the chip in a temperature sensor can run the software, eliminating the need for a separate computer to relay readings.",
+            "Anthropic 表示，就連溫度感測器裡的晶片也能執行這套軟體，無須另外用電腦轉傳讀數。"
+          ]
+        ],
+        [
+          [
+            "The project is still in research preview.",
+            "這個專案仍在研究預覽階段。"
+          ],
+          [
+            "Universal Robots has used the standard to let agents program its robotic arms and is working to bring that capability to customers.",
+            "Universal Robots 已利用這項標準讓代理為機械手臂編寫程式，目前正在設法讓客戶也能使用這項功能。"
+          ],
+          [
+            "The partners also plan to release the standard as open source.",
+            "合作夥伴也計畫以開源方式釋出這項標準。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "coordinate",
+          "v.",
+          "To organize different activities so they work well together.",
+          "協調"
+        ],
+        [
+          "interface",
+          "n.",
+          "A shared way for two systems to communicate.",
+          "介面"
+        ],
+        [
+          "authorized",
+          "adj.",
+          "Given permission to do something.",
+          "經授權的"
+        ],
+        [
+          "fleet",
+          "n.",
+          "A collection of machines managed as a group.",
+          "一批統一管理的設備"
+        ],
+        [
+          "relay",
+          "v.",
+          "To pass information from one place to another.",
+          "轉傳"
+        ]
+      ]
+    },
+    {
+      "title": "Who Gets to Test an AI Model Before It Goes Public?",
+      "zhTitle": "誰有機會在 AI 模型公開前參與測試？",
+      "topic": "AI Evaluation",
+      "source": "Hugging Face",
+      "published": "2026-12-17",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "paragraphs": [
+        [
+          [
+            "Suppose a public agency wants to use an AI assistant to answer questions in several local languages.",
+            "假設某個政府機關想用 AI 助理，以當地常用的幾種語言回答民眾問題。"
+          ],
+          [
+            "Where could it find researchers who know those languages and have experience testing AI systems?",
+            "機關可以去哪裡找既熟悉這些語言，又有 AI 系統測試經驗的研究人員？"
+          ],
+          [
+            "Hugging Face has published an interactive directory of 72 organizations involved in outside evaluations of AI models.",
+            "Hugging Face 公布了一份互動式名錄，收錄了 72 個參與 AI 模型外部評估的機構。"
+          ],
+          [
+            "Readers can browse by location, expertise and previous work with developers.",
+            "讀者可以依所在地、專業領域，以及過去與開發商合作的經驗來瀏覽名錄。"
+          ]
+        ],
+        [
+          [
+            "The authors also examined which groups had special access to models.",
+            "作者也調查了哪些團體曾獲得接觸模型的特殊權限。"
+          ],
+          [
+            "Public records showed that 28 organizations tested models before release.",
+            "公開紀錄顯示，有 28 個機構曾在模型發布前參與測試。"
+          ],
+          [
+            "Six had access to the developers’ internal systems and documents and could speak with their staff.",
+            "有 6 個機構能使用開發商的內部系統、查閱內部文件，並向員工請教。"
+          ],
+          [
+            "Three belonged to both groups, bringing the total to 31.",
+            "其中 3 個機構同時屬於這兩組，扣除重複後共計 31 個。"
+          ],
+          [
+            "Of those, 25 had headquarters in the United States or the United Kingdom.",
+            "這些機構當中，有 25 個的總部位於美國或英國。"
+          ]
+        ],
+        [
+          [
+            "The figures reflect what organizations have disclosed publicly.",
+            "這些數字反映的是各機構已公開揭露的資訊。"
+          ],
+          [
+            "Some partnerships may be missing, and an organization’s address tells us little about the languages its researchers speak.",
+            "有些合作關係可能未列入統計，單憑機構地址也很難知道研究人員會說哪些語言。"
+          ],
+          [
+            "For the agency, the directory offers a starting point for finding partners who understand the communities it serves.",
+            "對這個政府機關來說，可以從這份名錄著手，尋找了解當地民眾的合作夥伴。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "public agency",
+          "n. phr.",
+          "An organization that carries out government duties.",
+          "政府機關"
+        ],
+        [
+          "directory",
+          "n.",
+          "An organized list of people or organizations and their details.",
+          "名錄"
+        ],
+        [
+          "expertise",
+          "n.",
+          "Deep knowledge or skill in a particular area.",
+          "專業知識或技能"
+        ],
+        [
+          "internal",
+          "adj.",
+          "Used or available within an organization.",
+          "內部的"
+        ],
+        [
+          "disclosed",
+          "v.",
+          "Made information known to others.",
+          "揭露"
+        ]
+      ]
+    }
+  ]
+}

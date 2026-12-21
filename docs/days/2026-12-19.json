@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-19",
+  "articles": [
+    {
+      "title": "Google Research Uses Model Specializer for Faster AI Prototyping",
+      "zhTitle": "Google Research 用 Model Specializer 加快 AI 原型開發",
+      "topic": "Model Adaptation",
+      "source": "Google Research",
+      "published": "2026-12-18",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "paragraphs": [
+        [
+          ["A model that calls every online comment harmless could score over 99% on one of the tests Google Research studied.", "在 Google Research 研究的其中一項測試中，即使模型把每一則網路留言都判定為無害，正確率仍可能超過 99%。"],
+          ["Fewer than two comments in a thousand carried a harmful label.", "每一千則留言中，平均不到兩則被標示為有害。"],
+          ["That makes overall accuracy a poor guide to whether the model can spot abuse.", "在這種情況下，很難從整體正確率看出模型能否辨識辱罵言論。"]
+        ],
+        [
+          ["Google used this example to illustrate how Model Specializer helps experts adapt a language model to their own data.", "Google 用這個例子說明，Model Specializer 如何協助各領域的專家調整語言模型，讓模型適用於自己的資料。"],
+          ["The experimental agent removed duplicate comments and chose a measure that gave the two categories equal weight.", "這個實驗性的 AI 代理移除了重複留言，並選用讓兩類留言權重相同的評估指標。"],
+          ["It can also decide whether to improve the instructions or train the model further on examples.", "它也能判斷該改寫指令，還是用範例進一步訓練模型。"]
+        ],
+        [
+          ["In a simulated development environment, Google says the process took less than 90 minutes on average.", "Google 表示，在模擬開發環境中，整個流程平均耗時不到 90 分鐘。"],
+          ["Across five core tasks, scores improved in 76% of runs.", "在五項核心任務的測試中，有 76% 的試驗得到更高的分數。"],
+          ["When tuning failed to help, the agent kept the original model.", "如果調整沒有帶來改善，代理就會保留原本的模型。"]
+        ],
+        [
+          ["Faster prototyping could let researchers test more ideas before investing in a larger deployment.", "加快原型開發，讓研究人員有機會在投入資源擴大部署前，先測試更多想法。"],
+          ["They still need to check whether a model can recognize new forms of abuse as language changes.", "隨著語言用法改變，研究人員仍須檢查模型能否辨認新出現的辱罵方式。"]
+        ]
+      ],
+      "words": [
+        ["harmless", "adj.", "Unlikely to hurt anyone or cause damage.", "無害的"],
+        ["spot", "v.", "To notice something that may be difficult to see.", "察覺，辨識出"],
+        ["duplicate", "adj.", "Exactly the same as another item in a collection.", "重複的"],
+        ["equal weight", "n. phr.", "The same amount of influence on a result.", "相同的權重"],
+        ["prototyping", "n.", "The process of building an early version to test an idea.", "原型開發"]
+      ]
+    },
+    {
+      "title": "Google Research Highlights Mathematical Proof Discovery with Gemini",
+      "zhTitle": "Google Research 介紹 Gemini 如何尋找數學證明",
+      "topic": "Mathematical Reasoning",
+      "source": "Google Research",
+      "published": "2026-12-18",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "paragraphs": [
+        [
+          ["Imagine a map of towns connected by roads.", "想像有一張地圖，上面有許多以道路相連的城鎮。"],
+          ["You receive a stack of copies, each with a different road missing and all the town names erased.", "你拿到一疊地圖副本，每張都少了一條不同的道路，而且所有城鎮的名稱都被擦掉了。"],
+          ["If every road is missing from exactly one copy, can you work out how the towns were originally connected?", "如果每條路都恰好只在其中一張副本上消失，你能推斷出這些城鎮原本是怎麼相連的嗎？"]
+        ],
+        [
+          ["Mathematicians call this the edge reconstruction problem.", "數學家稱之為「邊重建問題」。"],
+          ["In a graph, the towns become points and the roads become edges.", "在圖論中，城鎮可以用頂點表示，道路則用邊表示。"],
+          ["Google Research reports that its Gemini agents found a proof that reconstruction is possible whenever a graph has at least 1,000 times as many edges as points.", "Google Research 表示，旗下的 Gemini 代理找到了證明，指出只要一張圖的邊數至少是頂點數的 1,000 倍，就能重建原圖。"],
+          ["For very large graphs, this lowers the number of edges needed for a guarantee.", "對規模極大的圖來說，這項成果降低了保證能重建原圖所需的邊數門檻。"],
+          ["The general question remains open for sparser networks.", "至於連線較稀疏的網路能否一律重建，仍是未解的問題。"]
+        ],
+        [
+          ["Google’s system, called Cogentic, divides the work among several agents.", "Google 的這套系統名為 Cogentic，由多個代理分工合作。"],
+          ["Some explore possible arguments while others look for counterexamples.", "有些代理探索可行的論證方式，另一些則尋找反例。"],
+          ["A fluent explanation can conceal a gap or an unstated assumption.", "一段流暢的解說可能掩蓋推理上的漏洞，或是未明說的假設。"],
+          ["Google says each result in its report went through expert review or a formal check with Lean 4, software that verifies mathematical proofs.", "Google 表示，報告中的每一項結果都經過專家審查，或由數學證明驗證軟體 Lean 4 進行形式化驗證。"]
+        ]
+      ],
+      "words": [
+        ["work out", "phr. v.", "To reach an answer by thinking through the evidence.", "推算出，推斷出"],
+        ["reconstruction", "n.", "The process of piecing together the original form of something.", "重建，還原"],
+        ["sparser", "adj.", "Having fewer connections for a given number of points.", "較稀疏的"],
+        ["counterexamples", "n.", "Examples that show a general claim can be false.", "反例"],
+        ["conceal", "v.", "To keep something from being noticed.", "掩蓋，隱藏"]
+      ]
+    },
+    {
+      "title": "NVIDIA Shows AI Agents Building and Testing Simulations",
+      "zhTitle": "NVIDIA 展示 AI 代理如何協助建構與測試模擬場景",
+      "topic": "Physics Simulation",
+      "source": "NVIDIA Blog",
+      "published": "2026-12-17",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "paragraphs": [
+        [
+          ["NVIDIA described several developer projects in which AI agents helped build simulations using Omniverse, Isaac Sim, and related libraries.", "NVIDIA 介紹了幾項開發專案，說明 AI 代理如何運用 Omniverse、Isaac Sim 和相關程式庫協助建構模擬場景。"],
+          ["In one project, developer Chungmin Liu wanted to turn a holiday picture into a field of falling dominoes.", "在其中一個專案中，開發者 Chungmin Liu 想把節慶圖片變成一大片依序倒下的骨牌。"],
+          ["His software could already handle about 2,000 of them.", "他的軟體原本就能模擬約 2,000 張骨牌。"]
+        ],
+        [
+          ["What would it take to reach 300,000?", "要把規模擴大到 30 萬張，需要做哪些改變？"],
+          ["Liu gave a coding agent small tasks and asked for measurements before accepting any claims about speed.", "Liu 把工作拆成小任務交給程式設計代理，並要求先提出實測數據，才肯採信任何有關速度的說法。"],
+          ["The investigation revealed a bottleneck.", "這番調查找出了一個效能瓶頸。"],
+          ["The program was updating the position of each domino separately.", "程式原本會逐一更新每張骨牌的位置。"],
+          ["Liu switched to a method that updates positions in batches while allowing each piece to move independently.", "Liu 改用可以批次更新位置的方法，同時讓每張骨牌仍能獨立移動。"]
+        ],
+        [
+          ["The agent wrote code and ran automated tests.", "代理撰寫程式碼並執行自動化測試。"],
+          ["Liu checked simulations of up to 100,000 dominoes for overlapping pieces and counted how many fell.", "Liu 在規模達 10 萬張骨牌的模擬中檢查骨牌是否互相重疊，並統計倒下的數量。"],
+          ["When he inspected larger scenes, he noticed some dominoes still standing.", "他接著查看規模更大的場景，發現有些骨牌還立著。"]
+        ],
+        [
+          ["A simulation that runs quickly can still represent physics poorly.", "模擬程式即使跑得快，也可能無法忠實呈現物理現象。"],
+          ["A speed test alone could never tell Liu where the chain reaction stopped or why.", "光靠測速，Liu 無從得知連鎖反應在哪裡中斷，也無法找出原因。"]
+        ]
+      ],
+      "words": [
+        ["measurements", "n.", "Numbers obtained by checking the size, speed or amount of something.", "實測數據"],
+        ["bottleneck", "n.", "A slow step that holds up the whole process.", "拖慢整體流程的瓶頸"],
+        ["in batches", "adv. phr.", "In groups of items handled together.", "分批地，成批地"],
+        ["overlapping", "adj.", "Covering part of the same space.", "彼此重疊的"],
+        ["chain reaction", "n. phr.", "A sequence in which one event sets off the next.", "連鎖反應"]
+      ]
+    },
+    {
+      "title": "NVIDIA Tests How Prompt Language Affects Arabic Speech Recognition",
+      "zhTitle": "NVIDIA 測試提示詞的語言如何影響阿拉伯語語音辨識",
+      "topic": "Speech Recognition",
+      "source": "Meshari Alaeena, NVIDIA",
+      "published": "2026-12-18",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "paragraphs": [
+        [
+          ["An English instruction asked a speech model to write down an Arabic recording using only Arabic letters.", "研究人員用英文下指令，要求語音模型只用阿拉伯字母，將一段阿拉伯語錄音轉寫成文字。"],
+          ["The answer came back in Tamil script.", "模型卻用坦米爾文字作答。"],
+          ["When NVIDIA’s Meshari Alaeena switched to an Arabic prompt, the transcript matched the reference after both texts went through the same cleanup process.", "NVIDIA 的 Meshari Alaeena 改用阿拉伯語提示詞後，將轉寫結果與參考文本按相同規則整理，兩者就完全一致了。"]
+        ],
+        [
+          ["Alaeena tested both prompts on 6,189 clips from the SADA collection, keeping the model and its settings fixed.", "Alaeena 固定模型與各項設定，針對 SADA 資料集中的 6,189 段錄音，分別測試這兩種提示詞。"],
+          ["The word error rate for Nemotron 3.5 Transcribe fell from 56.55% to 45.27%.", "Nemotron 3.5 Transcribe 的詞錯誤率從 56.55% 降至 45.27%。"],
+          ["This measure counts words the model adds, omits or replaces for every hundred words in the reference.", "這項指標計算的是，參考文本每一百個詞中，模型多加、遺漏或替換了多少個詞。"],
+          ["Much of the improvement came from clips where the model switched to the correct writing system.", "大部分的進步來自模型改用正確文字系統轉寫的那些錄音。"]
+        ],
+        [
+          ["The prompts also differed in wording.", "兩種提示詞的措辭也有差異。"],
+          ["To separate the two effects, Alaeena translated each instruction into the other language and repeated the test.", "為了區分兩種因素的影響，Alaeena 把兩道指令各自翻成另一種語言，再做一次測試。"],
+          ["Arabic helped in both cases, but the size of the gain depended on the wording.", "兩組測試中，使用阿拉伯語都有幫助，但改善幅度取決於措辭。"],
+          ["Since three regional varieties dominate this collection, developers should also test recordings from the communities they serve.", "由於這批錄音以三種地區方言為主，開發者還應使用實際服務社群的錄音來測試。"]
+        ]
+      ],
+      "words": [
+        ["script", "n.", "A set of written symbols used to record a language.", "文字系統"],
+        ["transcript", "n.", "A written record of what someone said.", "語音轉寫稿，逐字稿"],
+        ["omits", "v.", "Leaves out something that should be included.", "省略，遺漏"],
+        ["wording", "n.", "The particular words chosen to express an idea.", "措辭，用字"],
+        ["dominate", "v.", "To account for the largest share of something.", "占大多數，居主導地位"]
+      ]
+    },
+    {
+      "title": "Hugging Face Trains One Qwen4 Coding Adapter for Three Reasoning Levels",
+      "zhTitle": "Hugging Face 訓練出適用於三種推理強度的 Qwen4 程式設計適配器",
+      "topic": "Coding Agents",
+      "source": "Hugging Face",
+      "published": "2026-12-18",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "paragraphs": [
+        [
+          ["Some requests need a quick edit, while others require planning, tool use, testing, and debugging.", "有些需求只要稍作修改就能滿足，另一些則需要規劃、使用工具、測試與除錯。"],
+          ["The Pi coding agent lets developers choose how much effort a model should spend on a problem.", "Pi 程式設計代理讓開發者選擇模型解題時要投入多少推理資源。"],
+          ["Hugging Face found that gains from training Qwen4 at one setting did not reliably carry over to the other two.", "Hugging Face 發現，Qwen4 採用某一種設定訓練後，換到另外兩種設定時，未必也能看到成效。"]
+        ],
+        [
+          ["The team used a method called low-rank adaptation (LoRA) to train a single adapter for all three settings.", "團隊採用一種稱為低秩適應（LoRA）的方法，訓練出三種設定都能使用的適配器。"],
+          ["An adapter is a small set of extra weights that changes how a model behaves while leaving its original weights untouched.", "適配器是一小組額外的權重，能在保留原始權重的情況下改變模型的行為。"]
+        ],
+        [
+          ["The researchers faced a trade-off when choosing which version to release.", "研究人員在選擇要發布的版本時面臨取捨。"],
+          ["After 120 training steps, the model used 28% fewer output tokens per successful attempt, but its average score dropped by 12.8 percentage points.", "訓練 120 步後，模型每次成功解題所用的輸出詞元減少了 28%，但平均得分也下降了 12.8 個百分點。"],
+          ["Tokens are the small pieces of text a model generates.", "詞元是模型生成文字時使用的小單位。"]
+        ],
+        [
+          ["The team chose the version from step 140.", "團隊選用了訓練到第 140 步時的版本。"],
+          ["Across two benchmarks and three settings, it saved 19% of output tokens per successful attempt on average, with a score just 0.4 percentage points below the original model’s.", "綜合兩項基準測試與三種設定的結果，這個版本每次成功解題平均節省 19% 的輸出詞元，得分只比原始模型低 0.4 個百分點。"],
+          ["The drop reached 4.5 points on Terminal-Bench at low effort, so teams should check the setting they actually use.", "在低推理強度下，Terminal-Bench 的得分降幅達到 4.5 個百分點，因此各團隊仍應以實際使用的設定進行測試。"]
+        ]
+      ],
+      "words": [
+        ["debugging", "n.", "The work of finding and fixing errors in software.", "除錯"],
+        ["adapter", "n.", "An extra component that adjusts how a system works.", "適配器"],
+        ["untouched", "adj.", "Left in its original state.", "未經改動的"],
+        ["trade-off", "n.", "A choice that involves giving up one benefit to gain another.", "取捨，權衡"],
+        ["attempt", "n.", "A single effort to achieve a goal.", "一次嘗試"]
+      ]
+    }
+  ]
+}

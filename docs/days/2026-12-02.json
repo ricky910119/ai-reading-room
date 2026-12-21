@@ -1,0 +1,467 @@
+{
+  "date": "2026-12-02",
+  "articles": [
+    {
+      "title": "How a Robot Learns Which Details to Remember",
+      "zhTitle": "機器人如何學會記住關鍵細節",
+      "topic": "Robotics",
+      "source": "MIT News",
+      "published": "2026-12-01",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "paragraphs": [
+        [
+          [
+            "Imagine handing a robot a block and asking it to put the block back where it came from.",
+            "想像你把一塊積木交給機器人，請它將積木放回原處。"
+          ],
+          [
+            "A camera can show the robot what it is holding, but the answer may lie in a scene it saw several minutes earlier.",
+            "攝影機可以讓機器人看到自己手上拿著什麼，但答案可能藏在幾分鐘前看到的畫面裡。"
+          ]
+        ],
+        [
+          [
+            "Researchers at MIT and Carnegie Mellon University developed a way to teach robots which details to keep.",
+            "麻省理工學院與卡內基美隆大學的研究人員開發了一種方法，教機器人判斷該保留哪些細節。"
+          ],
+          [
+            "During training, two large AI models review video and identify where objects are.",
+            "訓練時，兩個大型 AI 模型分工檢視影片並辨識物件的位置。"
+          ],
+          [
+            "A smaller system called a Workspace Model learns to compress those observations into a short numerical record.",
+            "一個稱為 Workspace Model 的小型系統會學著將這些觀察結果壓縮成簡短的數值紀錄。"
+          ],
+          [
+            "The robot can then consult that record as it moves, without pausing to search through old footage.",
+            "接著，機器人就能一邊移動一邊查閱紀錄，無須停下來翻找過去的影像。"
+          ]
+        ],
+        [
+          [
+            "Across tests with a simulated arm and a real one, the researchers reported that the system successfully picked up and put away cubes about 92 percent of the time.",
+            "研究人員表示，在模擬與實體機械手臂的各項測試中，系統拿起並收好立方體的成功率約為 92%。"
+          ],
+          [
+            "That was roughly 25 percentage points above the closest competitor.",
+            "這比表現次佳的方法高出約 25 個百分點。"
+          ]
+        ],
+        [
+          [
+            "A busy kitchen would present a harder test.",
+            "忙碌的廚房會是更嚴峻的考驗。"
+          ],
+          [
+            "The system still needs more computing power as the sequence of observations grows, and a long afternoon of cooking could produce hours of footage.",
+            "觀察序列越長，系統需要的運算資源就越多，而一整個下午的烹飪過程可能會留下好幾個小時的影像。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "compress",
+          "v.",
+          "To fit information into a smaller form.",
+          "壓縮"
+        ],
+        [
+          "consult",
+          "v.",
+          "To check a source for information.",
+          "查閱"
+        ],
+        [
+          "footage",
+          "n.",
+          "Video recorded by a camera.",
+          "錄下的影像"
+        ],
+        [
+          "put away",
+          "phr. v.",
+          "To return something to its usual storage place.",
+          "收好，放回原處"
+        ],
+        [
+          "sequence",
+          "n.",
+          "A series of things in a particular order.",
+          "序列"
+        ]
+      ]
+    },
+    {
+      "title": "GenFocal Finds Local Storm Patterns in Global Climate Data",
+      "zhTitle": "GenFocal 從全球氣候資料找出區域風暴的規律",
+      "topic": "Climate Science",
+      "source": "Google Research",
+      "published": "2026-11-30",
+      "url": "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "paragraphs": [
+        [
+          [
+            "A coastal city planning a new sea wall needs to know how often powerful storms might strike over the next few decades.",
+            "一座準備興建新海堤的沿海城市，需要了解未來幾十年可能多常遭遇強烈風暴。"
+          ],
+          [
+            "Global climate simulations can miss these storms because a single square on their maps may cover a huge area.",
+            "全球氣候模擬可能漏掉這些風暴，因為地圖上的一個網格就可能涵蓋很大的區域。"
+          ]
+        ],
+        [
+          [
+            "Google Research released GenFocal, an open tool that adds regional detail to these projections.",
+            "Google Research 發布了 GenFocal，這項開放工具能替氣候推估補上區域細節。"
+          ],
+          [
+            "It learns from historical weather records how wind, heat and moisture tend to change together.",
+            "它從歷史天氣紀錄中學習風、熱與水氣通常如何相互連動。"
+          ],
+          [
+            "Starting with daily climate data, it generates several possible weather patterns at two-hour intervals on a grid with cells about 25 kilometers across.",
+            "它以每日氣候資料為起點，每兩小時產生多種可能的天氣型態，每個網格的寬度約為 25 公里。"
+          ]
+        ],
+        [
+          [
+            "In one test covering 2010 through 2019, the original simulation produced just 17 North Atlantic tropical cyclones.",
+            "在一項涵蓋 2010 年至 2019 年的測試中，原始模擬只產生了 17 個北大西洋熱帶氣旋。"
+          ],
+          [
+            "The researchers counted 80 after applying GenFocal, close to the 78 in a reconstruction of historical weather.",
+            "研究人員套用 GenFocal 後數出 80 個，接近歷史天氣重建資料中的 78 個。"
+          ]
+        ],
+        [
+          [
+            "The dates of the simulated storms differed from those of the actual events.",
+            "模擬風暴發生的日期與真實風暴並不相同。"
+          ],
+          [
+            "For a city estimating long-term risk, a realistic count can still be useful.",
+            "對於正在評估長期風險的城市來說，接近實況的風暴次數仍有參考價值。"
+          ],
+          [
+            "The comparison leaves open how well the method will perform as the climate continues to change.",
+            "隨著氣候持續變化，這種方法未來的表現如何，仍有待觀察。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "coastal",
+          "adj.",
+          "Located near the sea.",
+          "沿海的"
+        ],
+        [
+          "projections",
+          "n.",
+          "Estimates of how conditions may develop in the future.",
+          "推估結果"
+        ],
+        [
+          "moisture",
+          "n.",
+          "Water present in the air or a material.",
+          "水氣，水分"
+        ],
+        [
+          "intervals",
+          "n.",
+          "Gaps in time between repeated events.",
+          "時間間隔"
+        ],
+        [
+          "leaves open",
+          "v. phrase",
+          "Allows a question to remain unanswered.",
+          "讓問題仍有待釐清"
+        ]
+      ]
+    },
+    {
+      "title": "IBM’s Document Models Keep Tables and Headings in Place",
+      "zhTitle": "IBM 文件模型保留表格與標題的位置",
+      "topic": "Document AI",
+      "source": "IBM Granite",
+      "published": "2026-11-30",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "paragraphs": [
+        [
+          [
+            "Suppose you copy a financial report into a text file and every number survives, but the columns disappear.",
+            "假設你將一份財務報告複製到純文字檔裡，所有數字都保留下來，欄位卻消失了。"
+          ],
+          [
+            "How would you tell which figures belong to this year?",
+            "你要怎麼分辨哪些數字屬於今年？"
+          ]
+        ],
+        [
+          [
+            "IBM released two open models called Granite Docling V2 to preserve the structure that gives those numbers meaning.",
+            "IBM 發布了兩款名為 Granite Docling V2 的開放模型，用來保留賦予這些數字意義的文件結構。"
+          ],
+          [
+            "Each model reads a page and records the position, type and reading order of elements such as headings, tables and equations.",
+            "每款模型都能閱讀整頁文件，記錄標題、表格、方程式等元素的位置、類型與閱讀順序。"
+          ],
+          [
+            "A program can then turn this record into a web page or extract just the tables for further analysis.",
+            "程式接著可以把紀錄轉成網頁，也可以只擷取表格，供進一步分析。"
+          ]
+        ],
+        [
+          [
+            "IBM says its larger model performed best across ten tests of document conversion.",
+            "IBM 表示，較大的模型在十項文件轉換測試中的整體表現最佳。"
+          ],
+          [
+            "The smaller version processed 18.49 pages per second on a single NVIDIA H100 graphics processor in the company’s tests.",
+            "在該公司的測試中，較小的版本使用單一 NVIDIA H100 圖形處理器，每秒可處理 18.49 頁。"
+          ],
+          [
+            "It spends extra effort on pages with dense text or small print.",
+            "遇到文字密集或字體細小的頁面時，它會投入更多運算資源。"
+          ]
+        ],
+        [
+          [
+            "A library digitizing its archives might value that speed.",
+            "正在將館藏數位化的圖書館可能很重視這種處理速度。"
+          ],
+          [
+            "Before choosing a model, librarians could check how often it links a figure to the wrong column on their oldest scans, where faded lines make boundaries hard to see.",
+            "選擇模型之前，館員可以拿年代最久的掃描檔測試，看看模型多常把數字歸到錯誤的欄位，因為這些檔案上的線條已經褪色，難以看清欄位邊界。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "preserve",
+          "v.",
+          "To keep a feature from being lost or changed.",
+          "保留，維持"
+        ],
+        [
+          "extract",
+          "v.",
+          "To take a selected part out of a larger whole.",
+          "擷取"
+        ],
+        [
+          "dense",
+          "adj.",
+          "Closely packed into a small space.",
+          "密集的"
+        ],
+        [
+          "digitizing",
+          "v.",
+          "Converting physical material into computer files.",
+          "將資料數位化"
+        ],
+        [
+          "faded",
+          "adj.",
+          "Having lost some color or brightness over time.",
+          "褪色的"
+        ]
+      ]
+    },
+    {
+      "title": "AWS Greenlight Checks an AI Agent’s Next Move",
+      "zhTitle": "AWS Greenlight 在 AI 代理行動前檢查規則",
+      "topic": "AI Agents",
+      "source": "Amazon Web Services",
+      "published": "2026-12-01",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+      "paragraphs": [
+        [
+          [
+            "A customer asks for a refund, and an AI assistant finds the right order.",
+            "一名顧客要求退款，AI 助理也找到了正確的訂單。"
+          ],
+          [
+            "Before money changes hands, who checks whether the customer has already received a replacement?",
+            "在款項轉手之前，誰來確認顧客是否已經收到替換商品？"
+          ]
+        ],
+        [
+          [
+            "Amazon Web Services introduced a preview of Greenlight, a service that checks proposed actions against rules a business has approved.",
+            "亞馬遜網路服務推出 Greenlight 預覽版，這項服務會依照企業核准的規則，檢查代理打算採取的行動。"
+          ],
+          [
+            "The check takes place outside the AI agent before each action runs.",
+            "每項行動執行前，都由 AI 代理以外的系統進行檢查。"
+          ],
+          [
+            "A retailer could require the agent to look up earlier exchanges before issuing any refund.",
+            "零售商可以規定，代理在辦理任何退款前都得先查詢過去的換貨紀錄。"
+          ]
+        ],
+        [
+          [
+            "Writing those rules can be tricky when experienced staff follow procedures that nobody has written down.",
+            "如果資深員工遵循的流程從來沒有人寫下來，要訂出這些規則就有點棘手。"
+          ],
+          [
+            "AWS says Greenlight can examine records of past agent activity and draft rules for people to review.",
+            "AWS 表示，Greenlight 可以檢視代理過去的活動紀錄，草擬規則供人員審查。"
+          ],
+          [
+            "It can also flag cases where two instructions conflict.",
+            "當兩項指示互相矛盾時，它也能標示出來。"
+          ]
+        ],
+        [
+          [
+            "Past behavior can be a misleading guide, however.",
+            "不過，過往行為也可能帶來誤導。"
+          ],
+          [
+            "A temporary exception during a holiday rush might look like standard practice in December’s records.",
+            "在十二月的紀錄中，假期購物潮期間的臨時例外措施看起來可能像是日常慣例。"
+          ],
+          [
+            "The people reviewing a proposed rule still need to understand why the business made that exception and when it should expire.",
+            "審查規則草案的人員仍須了解，企業當時為何破例，以及這項例外措施應該何時失效。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "refund",
+          "n.",
+          "Money returned to a customer after a purchase.",
+          "退款"
+        ],
+        [
+          "changes hands",
+          "idiom",
+          "Passes from one person or group to another.",
+          "轉手"
+        ],
+        [
+          "look up",
+          "phr. v.",
+          "To search a record for a specific fact.",
+          "查詢"
+        ],
+        [
+          "draft",
+          "v.",
+          "To write an initial version for others to consider.",
+          "草擬"
+        ],
+        [
+          "expire",
+          "v.",
+          "To reach the end of a period of validity.",
+          "到期，失效"
+        ]
+      ]
+    },
+    {
+      "title": "Who Shares AI Datasets, and Whose Data Gets Downloaded?",
+      "zhTitle": "誰在分享 AI 資料集？大家下載的又是誰的資料？",
+      "topic": "Open Data",
+      "source": "Hugging Face",
+      "published": "2026-11-30",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "paragraphs": [
+        [
+          [
+            "An independent researcher with a laptop can publish a dataset on the same platform as a large research institute.",
+            "一位只有一台筆電的獨立研究者，也能和大型研究機構在同一個平台上發布資料集。"
+          ],
+          [
+            "How much attention does each receive?",
+            "兩者分別能得到多少關注？"
+          ],
+          [
+            "Hugging Face explored this question in its fall report on open AI projects.",
+            "Hugging Face 在介紹開放 AI 專案的秋季報告中探討了這個問題。"
+          ]
+        ],
+        [
+          [
+            "Individual users accounted for 81 percent of dataset uploads on the platform.",
+            "個人使用者占平台資料集上傳總量的 81%。"
+          ],
+          [
+            "Organizations contributed the remaining 19 percent, yet their datasets attracted half of all downloads recorded to date.",
+            "組織貢獻了其餘的 19%，但旗下資料集卻占歷來總下載次數的一半。"
+          ],
+          [
+            "The contrast shows how different the picture can look depending on whether we count contributions or downloads.",
+            "這項差異顯示，統計貢獻量或下載量，可能會呈現出截然不同的面貌。"
+          ]
+        ],
+        [
+          [
+            "The report also identified a shift in what people share.",
+            "報告也發現，人們分享的內容正在轉變。"
+          ],
+          [
+            "The number of datasets containing geographic information grew nearly nineteenfold in a year.",
+            "含有地理資訊的資料集數量在一年內增至將近原來的十九倍。"
+          ],
+          [
+            "A researcher looking for satellite images or maps may therefore have a wider selection to explore.",
+            "因此，尋找衛星影像或地圖的研究人員可能有更多選擇。"
+          ]
+        ],
+        [
+          [
+            "Download counts have limits as a measure of influence.",
+            "用下載次數衡量影響力有其侷限。"
+          ],
+          [
+            "One team might download the same collection repeatedly, while another might download it once and use it for years.",
+            "有的團隊可能反覆下載同一批資料，另一個團隊卻可能只下載一次就用了好幾年。"
+          ],
+          [
+            "The figures also leave out projects shared privately or hosted elsewhere.",
+            "這些數字也沒有涵蓋私下分享或存放在其他平台的專案。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "independent",
+          "adj.",
+          "Working without being part of a larger organization.",
+          "獨立的"
+        ],
+        [
+          "accounted for",
+          "phr. v.",
+          "Made up a particular share of a total.",
+          "占了"
+        ],
+        [
+          "to date",
+          "adv. phrase",
+          "Up to the time being discussed.",
+          "截至當時"
+        ],
+        [
+          "shift",
+          "n.",
+          "A change in direction or pattern.",
+          "轉變"
+        ],
+        [
+          "leave out",
+          "phr. v.",
+          "To exclude something from a group or count.",
+          "未納入，遺漏"
+        ]
+      ]
+    }
+  ]
+}

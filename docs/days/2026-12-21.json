@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-21",
+  "articles": [
+    {
+      "title": "Gemini Helium Aims to Make Repeated Coding Tasks Cheaper",
+      "zhTitle": "Gemini Helium 以降低重複程式設計任務的成本為目標",
+      "topic": "AI models",
+      "source": "Google DeepMind",
+      "published": "2026-12-18",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "paragraphs": [
+        [
+          [
+            "How much does it cost to fix a bug twice?",
+            "同一個程式錯誤修了兩次，得花多少錢？"
+          ],
+          [
+            "For a software team that asks an AI assistant to make hundreds of small edits, the answer depends partly on how often developers have to undo its work.",
+            "如果軟體團隊請 AI 助理做數百處小修改，成本有一部分取決於開發人員多常需要撤銷這些修改。"
+          ],
+          [
+            "Google has introduced Gemini Helium, a model designed for tasks that people or other AI agents request frequently.",
+            "Google 推出了 Gemini Helium，專門處理人類或其他 AI 代理經常交辦的任務。"
+          ]
+        ],
+        [
+          [
+            "Google compared Helium with its earlier Hydrogen model in internal coding tests.",
+            "Google 在內部程式設計測試中，將 Helium 與前一款模型 Hydrogen 進行比較。"
+          ],
+          [
+            "Developers canceled or reversed edits 40% less often with Helium, according to the company.",
+            "據 Google 表示，使用 Helium 時，開發人員取消或撤銷修改的頻率降低了 40%。"
+          ],
+          [
+            "Google also recorded a 54% drop in repeated file reads.",
+            "Google 也記錄到重複讀取檔案的次數減少了 54%。"
+          ],
+          [
+            "With the model’s reasoning effort set to medium, Google estimated that coding costs fell by 20% to 30%.",
+            "當模型的推理強度設為中等時，Google 估計程式設計成本下降了 20% 至 30%。"
+          ]
+        ],
+        [
+          [
+            "Those figures give teams a reason to look beyond the price of generating an answer.",
+            "這些數字提醒團隊，除了產生答案的費用，還有其他成本值得關注。"
+          ],
+          [
+            "A change that takes seconds to produce can take an afternoon to review.",
+            "一項幾秒鐘就能完成的修改，可能得花整個下午審查。"
+          ],
+          [
+            "An edit that a developer keeps may still contain a subtle error.",
+            "即使開發人員保留了某項修改，其中仍可能藏著不易察覺的錯誤。"
+          ],
+          [
+            "A useful follow-up would track how many accepted changes pass tests and how often someone has to revisit them a week later.",
+            "值得進一步追蹤的是，有多少獲採用的修改通過測試，以及一週後有多常需要回頭處理。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "undo",
+          "v.",
+          "To return something to the state it was in before a change.",
+          "復原、撤銷"
+        ],
+        [
+          "internal",
+          "adj.",
+          "Done within the organization itself.",
+          "內部的"
+        ],
+        [
+          "estimated",
+          "v.",
+          "Calculated an approximate figure from available information.",
+          "估算"
+        ],
+        [
+          "subtle",
+          "adj.",
+          "Hard to notice at first.",
+          "不易察覺的"
+        ],
+        [
+          "revisit",
+          "v.",
+          "To look at something again after some time has passed.",
+          "重新檢視"
+        ]
+      ]
+    },
+    {
+      "title": "What Four Cameras Reveal About a Robot’s Reach",
+      "zhTitle": "四台攝影機如何記錄機器人伸手取物的動作",
+      "topic": "Robotics",
+      "source": "Unitree Robotics",
+      "published": "2026-12-17",
+      "url": "https://huggingface.co/blog/unitreerobotics/unifolm-wbt-smpl-dataset-v30",
+      "paragraphs": [
+        [
+          [
+            "Imagine reaching for a cup at the back of a shelf.",
+            "想像一下，你要伸手拿架子深處的杯子。"
+          ],
+          [
+            "Your fingers close around the cup, but your feet, hips and shoulders also help you reach it without losing your balance.",
+            "你用手指握住杯子，雙腳、髖部和肩膀也會一起配合，讓你拿到杯子又不失去平衡。"
+          ],
+          [
+            "Unitree Robotics has released a collection of recordings that lets researchers study how a humanoid robot coordinates movements like these.",
+            "宇樹科技發布了一套動作紀錄，讓研究人員能探討人形機器人如何協調這類動作。"
+          ]
+        ],
+        [
+          [
+            "The third version of the UnifoLM-WBT dataset contains more than 300 hours of activity from Unitree’s G1 robot.",
+            "第三版 UnifoLM-WBT 資料集收錄了宇樹 G1 機器人超過 300 小時的活動紀錄。"
+          ],
+          [
+            "It covers 213 tasks in eight settings, including kitchens, offices and shops.",
+            "資料涵蓋廚房、辦公室、商店等八種場景，共有 213 項任務。"
+          ],
+          [
+            "Four synchronized cameras show the scene from the robot’s head and wrists.",
+            "四台同步攝影機從機器人的頭部和手腕拍下現場畫面。"
+          ],
+          [
+            "Each frame also includes a record of the human operator’s posture.",
+            "每一格畫面也都附有人類操作員的姿勢紀錄。"
+          ]
+        ],
+        [
+          [
+            "A researcher could compare the moment the operator leans forward with the movement of the robot’s joints.",
+            "研究人員可以比對操作員向前傾的那一刻與機器人各關節的動作。"
+          ],
+          [
+            "That comparison could help explain why a grasp fails even when the fingers appear to move correctly.",
+            "這種比對或許能解釋，為什麼手指的動作看似正確，機器人卻仍抓不住物品。"
+          ]
+        ],
+        [
+          [
+            "The recordings document what happened under human control.",
+            "這些紀錄呈現的是人類操控機器人時的情況。"
+          ],
+          [
+            "To measure what a robot has learned, researchers would still need to see it handle unfamiliar objects on its own.",
+            "要衡量機器人學會了什麼，研究人員仍得觀察它如何獨自操作陌生物品。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "humanoid",
+          "adj.",
+          "Shaped like a human being.",
+          "人形的"
+        ],
+        [
+          "coordinates",
+          "v.",
+          "Makes several parts work together smoothly.",
+          "協調"
+        ],
+        [
+          "synchronized",
+          "adj.",
+          "Timed so that separate recordings match moment by moment.",
+          "時間同步的"
+        ],
+        [
+          "posture",
+          "n.",
+          "The way someone holds their body.",
+          "姿勢"
+        ],
+        [
+          "grasp",
+          "n.",
+          "The act of taking hold of an object.",
+          "抓握"
+        ]
+      ]
+    },
+    {
+      "title": "When Do Twenty AI Agents Beat Five?",
+      "zhTitle": "二十個 AI 代理何時能勝過五個？",
+      "topic": "AI agents",
+      "source": "The Anthropic Institute",
+      "published": "2026-12-15",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "paragraphs": [
+        [
+          [
+            "Anthropic gave several teams of AI agents three hours to speed up one step in the process of training a model.",
+            "Anthropic 給幾組 AI 代理三個小時，讓它們加快模型訓練過程中的一個步驟。"
+          ],
+          [
+            "That step runs over and over, so even a small saving can add up over the course of a training run.",
+            "這個步驟會反覆執行，因此即使每次只省下一點時間，整個訓練過程累積下來也很可觀。"
+          ]
+        ],
+        [
+          [
+            "Some agents adjusted settings in the code while others looked for redundant operations they could remove.",
+            "有些代理調整程式碼裡的設定，另一些則尋找可以移除的多餘運算。"
+          ],
+          [
+            "They could build on discoveries made by their teammates.",
+            "代理還可以利用隊友的發現繼續改進。"
+          ],
+          [
+            "According to Anthropic, the five-agent team got the step running at about 1.5 times its original speed.",
+            "據 Anthropic 表示，五個代理組成的團隊把這個步驟的執行速度提升到原來的約 1.5 倍。"
+          ],
+          [
+            "The team of twenty reached that mark in about half the time and finished at roughly 1.9 times the original speed.",
+            "二十個代理組成的團隊用大約一半的時間就達到同一水準，最後把速度提升到原來的約 1.9 倍。"
+          ]
+        ],
+        [
+          [
+            "For a researcher facing a deadline, reaching the same result sooner could leave room for another experiment.",
+            "對面臨期限壓力的研究人員而言，提早取得同樣的成果，可能就有時間多做一次實驗。"
+          ],
+          [
+            "The trade-off is that four times as many agents were working to get there.",
+            "代價是需要動用四倍數量的代理。"
+          ]
+        ],
+        [
+          [
+            "The task also gave the agents plenty of ideas to test in parallel.",
+            "這項任務也讓代理有許多構想可以同時測試。"
+          ],
+          [
+            "A project where each experiment depends on the previous result gives extra agents fewer opportunities to help.",
+            "如果一個專案中的每項實驗都得等前一次的結果出爐，增加代理能幫上忙的機會就會少得多。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "add up",
+          "phr. v.",
+          "To grow into a significant total over time.",
+          "累積起來"
+        ],
+        [
+          "redundant",
+          "adj.",
+          "Unnecessary because something else already does the job.",
+          "多餘的"
+        ],
+        [
+          "build on",
+          "phr. v.",
+          "To use earlier work as a starting point for further progress.",
+          "在⋯⋯的基礎上發展"
+        ],
+        [
+          "trade-off",
+          "n.",
+          "A gain that comes with a cost or a disadvantage.",
+          "取捨、權衡"
+        ],
+        [
+          "in parallel",
+          "adv. phrase",
+          "At the same time as another activity.",
+          "同時、並行地"
+        ]
+      ]
+    },
+    {
+      "title": "Tucano 3 Fits More Portuguese Into the Same Space",
+      "zhTitle": "Tucano 3 讓相同的空間容納更多葡萄牙文",
+      "topic": "Open language models",
+      "source": "Polygl0t",
+      "published": "2026-12-16",
+      "url": "https://huggingface.co/blog/Polygl0t/tucano3",
+      "paragraphs": [
+        [
+          [
+            "A page of Portuguese can take up more or less space inside a language model depending on how the software divides the words.",
+            "一頁葡萄牙文在語言模型裡會占用多少空間，取決於軟體如何切分單字。"
+          ],
+          [
+            "The program that does the dividing is called a tokenizer.",
+            "負責切分的程式稱為詞元切分器。"
+          ],
+          [
+            "It turns a sentence into small units called tokens, each of which might represent a word or just part of one.",
+            "它把句子切分成稱為「詞元」的小單位，每個詞元可能代表一個單字，也可能只是單字的一部分。"
+          ]
+        ],
+        [
+          [
+            "The Polygl0t team released twelve Tucano 3 models adapted from the multilingual Qwen family.",
+            "Polygl0t 團隊發布了十二款改自多語言 Qwen 系列的 Tucano 3 模型。"
+          ],
+          [
+            "The researchers replaced the original tokenizer with one designed for Portuguese.",
+            "研究人員把原有的詞元切分器換成專為葡萄牙文設計的版本。"
+          ],
+          [
+            "In their tests, it needed 17.5% fewer tokens than the Qwen 3 tokenizer to represent the same Portuguese text.",
+            "在團隊的測試中，處理相同的葡萄牙文時，新版所需的詞元比 Qwen 3 的切分器少了 17.5%。"
+          ],
+          [
+            "That leaves room for more of a long document before the model reaches its input limit.",
+            "這讓模型在達到輸入上限前，能夠讀進長文件中更多的內容。"
+          ]
+        ],
+        [
+          [
+            "The advantage disappeared when the researchers switched languages.",
+            "研究人員換了語言之後，這項優勢就消失了。"
+          ],
+          [
+            "The new tokenizer needed 7.8% more tokens for English and 24.8% more for computer code.",
+            "新的切分器處理英文時多用了 7.8% 的詞元，處理程式碼時則多用了 24.8%。"
+          ],
+          [
+            "For a team building a Portuguese programming tutor, the mix of explanations and code examples could determine which system is more efficient.",
+            "如果團隊正在開發一款用葡萄牙文教人寫程式的家教工具，文字解說和程式範例各占多少，可能就決定了哪套系統效率較高。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "take up",
+          "phr. v.",
+          "To occupy a certain amount of space or time.",
+          "占用"
+        ],
+        [
+          "represent",
+          "v.",
+          "To stand for something in another form.",
+          "代表、表示"
+        ],
+        [
+          "adapted from",
+          "v. phrase",
+          "Changed from an existing version to suit a new purpose.",
+          "改編自、改造自"
+        ],
+        [
+          "multilingual",
+          "adj.",
+          "Able to work with several languages.",
+          "多語言的"
+        ],
+        [
+          "determine",
+          "v.",
+          "To decide or strongly influence the result.",
+          "決定、左右"
+        ]
+      ]
+    },
+    {
+      "title": "How a Refinery Cut the Time It Takes to Put AI Models to Work",
+      "zhTitle": "煉油廠如何縮短 AI 模型上線的準備時間",
+      "topic": "Industry",
+      "source": "Amazon Web Services, GS Caltex and GS Neotek",
+      "published": "2026-12-17",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "paragraphs": [
+        [
+          [
+            "At GS Caltex, a South Korean energy company, machine learning models predict both the quantity and the quality of a refinery’s output.",
+            "在南韓能源公司 GS Caltex，機器學習模型會預測煉油廠的產品產量與品質。"
+          ],
+          [
+            "Each time a data scientist finished a model, engineers had to adapt the code so the plant could use it.",
+            "每當資料科學家完成一個模型，工程師就得修改程式碼，工廠才能使用。"
+          ]
+        ],
+        [
+          [
+            "Working with GS Neotek, the company created a common template for that work.",
+            "GS Caltex 與 GS Neotek 合作，為這項工作建立了共用範本。"
+          ],
+          [
+            "An AI agent helps investigate problems that vary from project to project, such as errors during training.",
+            "AI 代理協助調查各專案遇到的不同問題，例如訓練期間發生的錯誤。"
+          ],
+          [
+            "When the same fix helps several teams, a person reviews it for possible inclusion in the template.",
+            "同一種修正方法若對幾個團隊都有幫助，就會有人審查，評估是否把它納入範本。"
+          ],
+          [
+            "An engineer still has to approve each release before the model can guide plant operations.",
+            "每次發布前仍須經工程師核准，模型才能用來指引工廠的運作。"
+          ]
+        ],
+        [
+          [
+            "The team used records of code changes to estimate the hours spent moving eleven projects onto the shared system.",
+            "團隊利用程式碼變更紀錄，估算將十一個專案移轉到共用系統所需的工時。"
+          ],
+          [
+            "A job that once took a week had a median time of 4.3 hours, with individual projects ranging from 1.1 to 9.8 hours.",
+            "過去要花一週的工作，如今所需時間的中位數為 4.3 小時，各專案介於 1.1 至 9.8 小時之間。"
+          ]
+        ],
+        [
+          [
+            "The case study leaves one question open.",
+            "這份案例研究留下一個未解的問題。"
+          ],
+          [
+            "Since the team introduced several changes together, how much time would the template alone have saved?",
+            "由於團隊同時推動了多項改變，如果只採用範本，又能省下多少時間？"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "refinery",
+          "n.",
+          "A plant that processes a raw material such as oil into usable products.",
+          "煉油廠、精煉廠"
+        ],
+        [
+          "template",
+          "n.",
+          "A reusable pattern for doing similar work.",
+          "範本"
+        ],
+        [
+          "investigate",
+          "v.",
+          "To examine a problem carefully to find its cause.",
+          "調查、查明"
+        ],
+        [
+          "inclusion",
+          "n.",
+          "The act of making something part of a larger whole.",
+          "納入"
+        ],
+        [
+          "median",
+          "adj.",
+          "Describing the middle value when numbers are put in order.",
+          "中位數的"
+        ]
+      ]
+    }
+  ]
+}
