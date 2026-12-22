@@ -1,0 +1,454 @@
+{
+  "date": "2026-12-22",
+  "articles": [
+    {
+      "title": "Claude Opus 5.6 and Sonnet 5.6 Add Stronger Spatial Workflows",
+      "zhTitle": "Claude Opus 5.6 與 Sonnet 5.6 加強空間任務能力",
+      "topic": "Frontier models",
+      "source": "Anthropic",
+      "published": "2026-12-21",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "paragraphs": [
+        [
+          [
+            "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 for coding, analysis, and visual work.",
+            "Anthropic 發布了用於程式設計、分析與視覺工作的 Claude Opus 5.6 與 Claude Sonnet 5.6。"
+          ],
+          [
+            "The company places particular emphasis on spatial tasks, where a model must understand position, shape, and layout.",
+            "該公司特別強調空間任務，也就是模型必須理解位置、形狀與版面的工作。"
+          ],
+          [
+            "These skills matter when an agent reads a crowded chart, changes a web interface, or works with a 3D design.",
+            "當代理要閱讀密集圖表、修改網頁介面或處理 3D 設計時，這些能力就很重要。"
+          ]
+        ],
+        [
+          [
+            "In Anthropic’s internal test, Opus 5.6 built a working virtual computer in three of five ten-minute attempts.",
+            "在 Anthropic 的內部測試中，Opus 5.6 在五次各十分鐘的嘗試中，有三次建出了可運作的虛擬電腦。"
+          ],
+          [
+            "The previous Opus 5.5 did not complete that task within the same limit.",
+            "前一代 Opus 5.5 在相同時限內沒有完成該任務。"
+          ],
+          [
+            "For routine document checking, Anthropic says Sonnet 5.6 found 94% of planted errors in a 540-page test set, compared with 65% for Sonnet 5.5.",
+            "就例行文件檢查而言，Anthropic 表示 Sonnet 5.6 在一份 540 頁的測試資料中找出 94% 的預先植入錯誤，Sonnet 5.5 則為 65%。"
+          ]
+        ],
+        [
+          [
+            "Those are vendor-run evaluations, so they show a useful direction rather than an independent ranking.",
+            "這些是廠商自行執行的評測，因此呈現的是有用的方向，並非獨立排名。"
+          ],
+          [
+            "Anthropic also says some high-risk requests may be redirected to earlier models by new safeguards.",
+            "Anthropic 也表示，部分高風險請求可能會因新的防護措施而被轉交給較早期的模型。"
+          ],
+          [
+            "Teams should test both the quality of an answer and the effect of those safeguards on their actual workflow.",
+            "團隊應同時測試答案品質，以及這些防護措施對真實工作流程的影響。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "spatial",
+          "adj.",
+          "Related to position, distance, shape, or space.",
+          "空間的"
+        ],
+        [
+          "crowded",
+          "adj.",
+          "Containing many things in too little space.",
+          "密集的、擁擠的"
+        ],
+        [
+          "attempts",
+          "n.",
+          "Efforts to do or achieve something.",
+          "嘗試"
+        ],
+        [
+          "planted errors",
+          "n. phrase",
+          "Mistakes deliberately put into material for a test.",
+          "預先植入的錯誤"
+        ],
+        [
+          "safeguards",
+          "n.",
+          "Measures intended to reduce risk or prevent harm.",
+          "防護措施"
+        ]
+      ]
+    },
+    {
+      "title": "GPT-Live-1.2 Lets Voice Agents See While They Talk",
+      "zhTitle": "GPT-Live-1.2 讓語音代理在對話時同步看見畫面",
+      "topic": "Multimodal AI",
+      "source": "OpenAI",
+      "published": "2026-12-18",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "paragraphs": [
+        [
+          [
+            "OpenAI introduced GPT-Live-1.2, a model that can listen, speak, and process live video at the same time.",
+            "OpenAI 推出了 GPT-Live-1.2，這是一個能同時聆聽、說話並處理即時影像的模型。"
+          ],
+          [
+            "This full-duplex setup differs from a turn-taking system that must finish listening before it responds.",
+            "這種全雙工架構不同於必須先聽完才能回應的輪替式系統。"
+          ],
+          [
+            "A person could show the model a partially assembled shelf and ask for help while continuing to work.",
+            "使用者可以把組裝到一半的層架展示給模型看，同時繼續動手並尋求協助。"
+          ]
+        ],
+        [
+          [
+            "OpenAI says the model scored higher than or tied other models on four of five video benchmarks and four of five voice benchmarks that it evaluated.",
+            "OpenAI 表示，該模型在其評估的五項影片基準中有四項得分更高或持平，在五項語音基準中也有四項如此。"
+          ],
+          [
+            "It is now the default voice model for several paid ChatGPT plans, with live video and screen sharing on iOS and Android.",
+            "它現在是數個付費 ChatGPT 方案的預設語音模型，並在 iOS 與 Android 提供即時影像與螢幕分享。"
+          ],
+          [
+            "Developers can also adjust a setting called speech eagerness to make an API agent speak sooner or leave more room for pauses.",
+            "開發者還可以調整名為 speech eagerness 的設定，讓 API 代理更早開口，或預留更多停頓空間。"
+          ]
+        ],
+        [
+          [
+            "Real-time help can be valuable during repair, translation, or accessibility tasks.",
+            "即時協助在維修、翻譯或無障礙任務中可能很有價值。"
+          ],
+          [
+            "It also raises the importance of permission and attention.",
+            "它也提高了權限與注意力管理的重要性。"
+          ],
+          [
+            "OpenAI states that the camera activates only when a user turns on live video, yet a helpful visual agent can still misunderstand an unclear scene or act on an incomplete instruction.",
+            "OpenAI 表示，只有使用者開啟即時影像時相機才會啟用，但即使是有幫助的視覺代理仍可能誤解不清楚的場景，或依據不完整指令採取行動。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "full-duplex",
+          "adj.",
+          "Allowing communication in both directions at the same time.",
+          "全雙工的"
+        ],
+        [
+          "turn-taking",
+          "n.",
+          "A pattern in which participants speak or act one after another.",
+          "輪替式互動"
+        ],
+        [
+          "assembled",
+          "adj.",
+          "Put together from separate parts.",
+          "組裝完成的"
+        ],
+        [
+          "benchmarks",
+          "n.",
+          "Standard tests used for comparison.",
+          "基準測試"
+        ],
+        [
+          "pauses",
+          "n.",
+          "Short periods of silence or waiting.",
+          "停頓"
+        ]
+      ]
+    },
+    {
+      "title": "Microsoft SOLO Trains Agents From Records of Earlier Work",
+      "zhTitle": "Microsoft SOLO 從既有工作紀錄訓練代理",
+      "topic": "Agent research",
+      "source": "Microsoft Research",
+      "published": "2026-12-21",
+      "url": "https://www.microsoft.com/en-us/research/publication/solo-self-supervised-on-policy-rl-from-offline-agent-interactions/",
+      "paragraphs": [
+        [
+          [
+            "Teaching an AI agent through reinforcement learning usually requires an environment where it can try actions and receive feedback.",
+            "以強化學習教導 AI 代理，通常需要一個能讓它嘗試動作並接收回饋的環境。"
+          ],
+          [
+            "For a real customer-support tool or business workflow, creating a safe and realistic practice environment can take substantial effort.",
+            "對真實的客服工具或商業工作流程而言，建立安全又逼真的練習環境可能需要相當多的心力。"
+          ]
+        ],
+        [
+          [
+            "Microsoft Research introduced SOLO, a method that starts with recordings of earlier agent interactions.",
+            "Microsoft Research 提出了 SOLO，一種從先前代理互動紀錄開始的方法。"
+          ],
+          [
+            "The method changes an action or observation in a stored sequence into a plausible alternative.",
+            "這個方法會把儲存序列中的某個動作或觀察改成合理的替代方案。"
+          ],
+          [
+            "The agent receives a reward for identifying the altered part in one response.",
+            "代理若能在一次回應中辨識出被改動的部分，就會獲得獎勵。"
+          ],
+          [
+            "The aim is to teach it how actions influence later events without rebuilding the original environment.",
+            "目標是教會它動作如何影響後續事件，而不必重建原本的環境。"
+          ]
+        ],
+        [
+          [
+            "The authors report that SOLO outperformed behavior-cloning and world-modeling baselines on agent benchmarks.",
+            "作者報告指出，SOLO 在代理基準上優於行為複製與世界模型等基線方法。"
+          ],
+          [
+            "They also report better transfer to harder or new tasks in the same environment.",
+            "他們也報告，在同一環境中面對更困難或新的任務時，SOLO 的遷移表現較佳。"
+          ],
+          [
+            "The publication is an early research result, and recorded interactions can miss rare failures or changes in a live system.",
+            "這份發表屬於早期研究成果，而既有互動紀錄可能會漏掉罕見失敗情況或即時系統中的變化。"
+          ],
+          [
+            "Independent replications across different workplaces would show how broadly the method applies.",
+            "在不同工作場域的獨立重現研究，將能顯示這個方法的適用範圍有多廣。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "reinforcement learning",
+          "n. phrase",
+          "A learning method that improves actions using rewards or penalties.",
+          "強化學習"
+        ],
+        [
+          "substantial",
+          "adj.",
+          "Large in amount, size, or importance.",
+          "相當大的"
+        ],
+        [
+          "plausible",
+          "adj.",
+          "Seeming reasonable or likely to be true.",
+          "合理可信的"
+        ],
+        [
+          "altered",
+          "adj.",
+          "Changed from the original form.",
+          "被改動的"
+        ],
+        [
+          "baselines",
+          "n.",
+          "Reference methods used to compare a new method.",
+          "基線方法"
+        ]
+      ]
+    },
+    {
+      "title": "AWS Shows How to Check Whether an AI Judge Agrees With Experts",
+      "zhTitle": "AWS 示範如何檢查 AI 評審是否符合專家判斷",
+      "topic": "Agent evaluation",
+      "source": "Amazon Web Services",
+      "published": "2026-12-21",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "paragraphs": [
+        [
+          [
+            "A company can use one language model to score the work of another language model.",
+            "公司可以用一個語言模型來評分另一個語言模型的工作。"
+          ],
+          [
+            "This approach is called an LLM-as-a-judge, and it can review many agent sessions faster than a human team can.",
+            "這種方法稱為 LLM-as-a-judge，它能比人類團隊更快地審查大量代理工作階段。"
+          ],
+          [
+            "The difficult question is whether the automated judge values the same things as the people who understand the business.",
+            "困難的問題在於，這個自動評審是否重視與真正了解業務的人相同的事情。"
+          ]
+        ],
+        [
+          [
+            "Amazon Web Services published a workflow for calibrating a judge against subject-matter experts.",
+            "Amazon Web Services 發布了一套流程，用來讓評審與領域專家進行校準。"
+          ],
+          [
+            "It begins with a set of stored agent sessions selected to include ordinary cases and edge cases.",
+            "流程先從一組儲存的代理工作階段開始，其中要包含一般案例與邊緣案例。"
+          ],
+          [
+            "Experts then define the expected business outcome and score what the agent actually did.",
+            "接著專家定義預期的業務結果，並為代理實際做出的行動評分。"
+          ],
+          [
+            "A team compares those ratings with the judge’s ratings before changing the judge’s instructions.",
+            "團隊會先比較這些評分與 AI 評審的評分，再修改評審的指令。"
+          ]
+        ],
+        [
+          [
+            "The example concerns an insurance claims assistant.",
+            "範例涉及一個保險理賠助理。"
+          ],
+          [
+            "A response might sound clear and helpful while failing to answer whether a policy actually covers the damage.",
+            "一份回應可能聽起來清楚又有幫助，卻沒有回答保單是否真的涵蓋該項損害。"
+          ],
+          [
+            "AWS argues that optimizing against such a judge could improve a dashboard score while leaving real task completion unchanged.",
+            "AWS 主張，若針對這類評審進行最佳化，儀表板分數可能會提高，但真實任務完成度仍維持不變。"
+          ]
+        ],
+        [
+          [
+            "The procedure can make evaluations more traceable, but it does not remove expert judgment.",
+            "這套程序能讓評估更可追溯，但無法取代專家判斷。"
+          ],
+          [
+            "A calibration set can become outdated when policy, customers, or agent tools change.",
+            "當保單、客戶或代理工具改變時，校準資料集也可能過時。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "automated judge",
+          "n. phrase",
+          "A system that evaluates outputs without a person scoring each one.",
+          "自動化評審"
+        ],
+        [
+          "calibrating",
+          "v.",
+          "Adjusting a measure so it matches a trusted reference.",
+          "校準"
+        ],
+        [
+          "edge cases",
+          "n. phrase",
+          "Unusual situations that may expose weaknesses in a system.",
+          "邊緣案例"
+        ],
+        [
+          "claims",
+          "n.",
+          "Formal requests to an insurer for payment or coverage.",
+          "理賠申請"
+        ],
+        [
+          "traceable",
+          "adj.",
+          "Able to be followed back to its source or evidence.",
+          "可追溯的"
+        ]
+      ]
+    },
+    {
+      "title": "Liquid AI Uses Draft Trees to Speed Small Models on Devices",
+      "zhTitle": "Liquid AI 以草稿樹加速裝置端小型模型",
+      "topic": "Open-source inference",
+      "source": "Liquid AI",
+      "published": "2026-12-21",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "paragraphs": [
+        [
+          [
+            "A small language model on a phone often has enough intelligence for a task, but it may still generate text too slowly.",
+            "手機上的小型語言模型往往有足夠的能力完成任務，但產生文字的速度仍可能太慢。"
+          ],
+          [
+            "Liquid AI released two DFlash2 draft models for its LFM3 family to address that delay.",
+            "Liquid AI 為其 LFM3 系列發布了兩個 DFlash2 草稿模型來處理這個延遲問題。"
+          ]
+        ],
+        [
+          [
+            "The method uses speculative decoding.",
+            "這個方法使用推測式解碼。"
+          ],
+          [
+            "A smaller drafter predicts several future tokens, and the main model checks the predictions in a single pass.",
+            "較小的草稿模型預測數個後續詞元，主模型再一次檢查這些預測。"
+          ],
+          [
+            "DFlash2 keeps several candidate paths instead of one, creating a tree that can branch when the drafter is uncertain.",
+            "DFlash2 不只保留一條候選路徑，而是在草稿模型不確定時建立可分岔的樹狀結構。"
+          ],
+          [
+            "The target model accepts only the predictions that match its own distribution.",
+            "目標模型只接受符合其自身分布的預測。"
+          ]
+        ],
+        [
+          [
+            "Liquid AI reports 1,353 generated tokens per second for LFM3-1.7B on an Apple M5 Max, 3.4 times the reported baseline.",
+            "Liquid AI 報告指出，LFM3-1.7B 在 Apple M5 Max 上每秒可生成 1,353 個詞元，是其基準值的 3.4 倍。"
+          ],
+          [
+            "On a Galaxy S26 Ultra, the company reports 178 tokens per second, 4.5 times the baseline.",
+            "該公司報告，在 Galaxy S26 Ultra 上每秒可生成 178 個詞元，是基準值的 4.5 倍。"
+          ]
+        ],
+        [
+          [
+            "The measurements use the company’s own engine, a batch size of one, 4-bit models, and selected sampling settings.",
+            "這些測量採用該公司的推論引擎、單一批次大小、4 位元模型與特定抽樣設定。"
+          ],
+          [
+            "Those details matter because speed can change with a different chip, prompt length, model setting, or number of simultaneous users.",
+            "這些細節很重要，因為不同的晶片、提示長度、模型設定或同時使用者數量都可能改變速度。"
+          ],
+          [
+            "The release is a useful open implementation, yet independent tests on ordinary phones would provide a clearer picture of daily performance.",
+            "這個發布是有用的開放實作，但在一般手機上的獨立測試能更清楚呈現日常效能。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "speculative decoding",
+          "n. phrase",
+          "A method that guesses future tokens and checks them in batches.",
+          "推測式解碼"
+        ],
+        [
+          "drafter",
+          "n.",
+          "A smaller model that proposes possible next tokens.",
+          "草稿模型"
+        ],
+        [
+          "candidate paths",
+          "n. phrase",
+          "Possible sequences that a system considers before choosing one.",
+          "候選路徑"
+        ],
+        [
+          "distribution",
+          "n.",
+          "The pattern of probabilities assigned to possible outcomes.",
+          "機率分布"
+        ],
+        [
+          "simultaneous",
+          "adj.",
+          "Happening at the same time.",
+          "同時發生的"
+        ]
+      ]
+    }
+  ]
+}
+
