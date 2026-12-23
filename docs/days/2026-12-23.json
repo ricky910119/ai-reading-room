@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-23",
+  "articles": [
+    {
+      "title": "Google Tests a Security Agent That Watches AI Actions",
+      "zhTitle": "Google 測試監控 AI 行動的安全代理",
+      "topic": "AI safety",
+      "source": "Google DeepMind",
+      "published": "2026-12-21",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "paragraphs": [
+        [
+          [
+            "An AI agent that can read files, run commands, and visit websites has more ways to be useful than a chatbot.",
+            "能讀取檔案、執行指令並瀏覽網站的 AI 代理，比聊天機器人有更多發揮用途的方式。"
+          ],
+          [
+            "It also has more chances to misuse a permission after encountering a misleading instruction.",
+            "它在遇到誤導性指令後，也有更多機會誤用某項權限。"
+          ],
+          [
+            "Google DeepMind has published an early assessment of a security oversight agent designed to inspect actions before an autonomous agent carries them out.",
+            "Google DeepMind 發布了一份早期評估，介紹一個安全監督代理，其設計目標是在自主代理執行行動前先進行檢查。"
+          ]
+        ],
+        [
+          [
+            "The system combines ordinary security rules, selected AI reasoning, and existing Google security tools.",
+            "這套系統結合一般安全規則、選擇性 AI 推理與既有的 Google 安全工具。"
+          ],
+          [
+            "Routine actions can pass silently, while high-stakes actions can be blocked or paused for approval.",
+            "例行行動可以安靜通過，高風險行動則可能被阻擋或暫停等待核准。"
+          ],
+          [
+            "Google says that, in testing by Gray Swan AI, the approach reduced successful prompt-injection attacks by nearly three times when used with existing safeguards.",
+            "Google 表示，在 Gray Swan AI 的測試中，這套方法搭配既有防護措施時，成功的提示注入攻擊減少到接近原本的三分之一。"
+          ]
+        ],
+        [
+          [
+            "The company also reports that nearly 99% of actions in its live internal workflows passed without interruption.",
+            "該公司也報告，其內部即時工作流程中接近 99% 的行動能不受干擾地通過。"
+          ],
+          [
+            "That balance between protection and interruption is central to an agent’s usefulness.",
+            "在保護與干擾之間取得平衡，是代理是否實用的關鍵。"
+          ],
+          [
+            "The evidence is an early company assessment, and no single monitor can stop every attack or mistake.",
+            "這些證據屬於早期的公司評估，而且沒有任何單一監控系統能阻止所有攻擊或錯誤。"
+          ],
+          [
+            "Teams should still limit permissions and provide review for actions that are difficult to reverse.",
+            "團隊仍應限制權限，並為難以復原的行動提供審查機制。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "misuse",
+          "v.",
+          "To use something in an unsuitable or harmful way.",
+          "誤用"
+        ],
+        [
+          "misleading",
+          "adj.",
+          "Likely to cause someone to believe something untrue.",
+          "誤導性的"
+        ],
+        [
+          "inspect",
+          "v.",
+          "To examine carefully.",
+          "檢查"
+        ],
+        [
+          "interruption",
+          "n.",
+          "A pause that stops an activity from continuing.",
+          "中斷"
+        ],
+        [
+          "reverse",
+          "v.",
+          "To undo the effect of an earlier action.",
+          "復原、撤回"
+        ]
+      ]
+    },
+    {
+      "title": "OpenAI Measures What Researchers Miss When Agents Run Experiments",
+      "zhTitle": "OpenAI 衡量代理執行實驗時研究人員遺漏的資訊",
+      "topic": "Human oversight",
+      "source": "OpenAI",
+      "published": "2026-12-18",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "paragraphs": [
+        [
+          [
+            "An agent can write code, change an experiment, and interpret part of the resulting data.",
+            "代理可以撰寫程式碼、修改實驗，並解讀部分產生的資料。"
+          ],
+          [
+            "Those actions may save researchers time, but they can also alter what an experiment is actually testing.",
+            "這些行動或許能為研究人員節省時間，但也可能改變實驗真正測試的內容。"
+          ],
+          [
+            "OpenAI studied how its researchers supervise such decisions in internal AI research workflows.",
+            "OpenAI 研究了其研究人員如何在內部 AI 研究工作流程中監督這類決策。"
+          ]
+        ],
+        [
+          [
+            "The company used a classifier on 150,000 internal context windows from April through November.",
+            "該公司在四月至十一月的 15 萬個內部上下文片段上使用分類器。"
+          ],
+          [
+            "It estimates that the number of research-design decisions made by Codex increased sixteenfold, while traffic increased eightfold.",
+            "研究估計，Codex 做出的研究設計決策數量增加了十六倍，而流量增加了八倍。"
+          ],
+          [
+            "In a separate survey, researchers answered questions about actions their agents had taken in a recent session.",
+            "在另一項調查中，研究人員回答有關其代理近期工作階段中所採取行動的問題。"
+          ],
+          [
+            "For decisions that participants rated most important, the correct answer rate was 51%.",
+            "對於參與者評為最重要的決策，答對率為 51%。"
+          ]
+        ],
+        [
+          [
+            "The result does not show that researchers were absent when the decisions occurred.",
+            "這個結果不代表研究人員在決策發生時不在場。"
+          ],
+          [
+            "OpenAI notes that the questions were asked afterward and cover only one part of the research process.",
+            "OpenAI 指出，問題是在事後提出，且只涵蓋研究流程的一部分。"
+          ],
+          [
+            "Still, the study gives a concrete reason to design agents that record their reasoning, surface consequential choices, and make review easier.",
+            "不過，這項研究具體說明了設計能記錄推理、凸顯重要選擇並讓審查更容易的代理之必要性。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "alter",
+          "v.",
+          "To change something, often in a small but meaningful way.",
+          "改變"
+        ],
+        [
+          "supervise",
+          "v.",
+          "To oversee work and make sure it is done properly.",
+          "監督"
+        ],
+        [
+          "classifier",
+          "n.",
+          "A system that assigns items to categories.",
+          "分類器"
+        ],
+        [
+          "separate survey",
+          "n. phrase",
+          "A different set of questions given to a group of people.",
+          "另一項調查"
+        ],
+        [
+          "consequential",
+          "adj.",
+          "Important because it can produce serious results.",
+          "影響重大的"
+        ]
+      ]
+    },
+    {
+      "title": "Anthropic Reports That Researchers Are Managing More AI Agents",
+      "zhTitle": "Anthropic 報告研究人員正管理更多 AI 代理",
+      "topic": "AI research operations",
+      "source": "Anthropic",
+      "published": "2026-12-21",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "paragraphs": [
+        [
+          [
+            "Anthropic has published new internal data on how AI is changing its research and development work.",
+            "Anthropic 發布了新的內部資料，說明 AI 如何改變其研究與開發工作。"
+          ],
+          [
+            "The report separates work where agents carry out most of a task under human supervision from work that is fully autonomous.",
+            "該報告區分了代理在人工監督下完成大部分任務的工作，以及完全自主的工作。"
+          ]
+        ],
+        [
+          [
+            "According to Anthropic, about 75% of analysis and building tasks were at its Automation Level 4 or above in October.",
+            "據 Anthropic 表示，十月約有 75% 的分析與建置任務達到其自動化等級 4 或更高。"
+          ],
+          [
+            "At that level, people set high-level direction, supervise, correct course, and approve results while AI drives the task toward completion.",
+            "在這個等級中，人們設定高層方向、監督、修正方向並核准成果，而 AI 推動任務走向完成。"
+          ],
+          [
+            "The share was far lower for deciding tasks, such as choosing what to work on next.",
+            "對於決策型任務，例如選擇下一步該做什麼，這個比例則低得多。"
+          ]
+        ],
+        [
+          [
+            "The company says code output per contributor reached roughly 150 times its 2021–2024 average in November.",
+            "該公司表示，十一月每位貢獻者的程式碼產出約達到 2021 至 2024 年平均值的 150 倍。"
+          ],
+          [
+            "It also reports that safety and risk-mitigation work has been less automated than model development.",
+            "它也報告指出，安全與風險緩解工作比模型開發較少自動化。"
+          ]
+        ],
+        [
+          [
+            "These are internal measures, and increased activity does not by itself establish a matching increase in scientific progress.",
+            "這些是內部衡量指標，活動增加本身不代表科學進展也等幅提升。"
+          ],
+          [
+            "The report’s useful lesson is that automation depends strongly on whether goals are clear enough to specify and evaluate.",
+            "這份報告有用的啟示是，自動化高度取決於目標是否足夠明確，以便指定和評估。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "autonomous",
+          "adj.",
+          "Able to operate without direct human control.",
+          "自主的"
+        ],
+        [
+          "carry out",
+          "phr. v.",
+          "To perform or complete a task.",
+          "執行、完成"
+        ],
+        [
+          "correct course",
+          "phr. v.",
+          "To change direction after noticing a problem.",
+          "修正方向"
+        ],
+        [
+          "contributor",
+          "n.",
+          "A person who adds work to a project.",
+          "貢獻者"
+        ],
+        [
+          "mitigation",
+          "n.",
+          "An action that reduces harm or risk.",
+          "緩解措施"
+        ]
+      ]
+    },
+    {
+      "title": "IBM Explores a Way for Language Models to Vote Using Temporary Weight Edits",
+      "zhTitle": "IBM 探索讓語言模型以暫時權重編輯進行投票的方法",
+      "topic": "Model research",
+      "source": "IBM Research",
+      "published": "2026-12-21",
+      "url": "https://research.ibm.com/blog/how-a-new-hypernetwork-enables-llms-to-get-answers-by-voting",
+      "paragraphs": [
+        [
+          [
+            "A trained language model normally keeps the same parameters, or weights, for every question it answers.",
+            "已訓練的語言模型通常會在回答每一個問題時維持相同的參數，也就是權重。"
+          ],
+          [
+            "Changing those weights can adapt a model to a new task, but conventional fine-tuning can be expensive and may cause it to forget earlier knowledge.",
+            "改變這些權重能讓模型適應新任務，但傳統微調可能昂貴，也可能讓模型忘記先前的知識。"
+          ]
+        ],
+        [
+          [
+            "IBM Research and University of Minnesota researchers describe a distributional hypernetwork that creates temporary edits for a model at inference time.",
+            "IBM Research 與明尼蘇達大學研究人員描述了一種分布式超網路，它能在推論時為模型建立暫時性的編輯。"
+          ],
+          [
+            "A hypernetwork is a neural network that generates changes to another network’s weights.",
+            "超網路是一種能產生另一個網路權重變化的神經網路。"
+          ],
+          [
+            "Instead of making one permanent update, the method generates several lightweight edits for one input.",
+            "這個方法不是做出一項永久更新，而是針對單一輸入產生多個輕量編輯。"
+          ],
+          [
+            "Each temporarily edited version proposes an answer, and the system can choose the answer that appears most often.",
+            "每個暫時編輯後的版本都提出一個答案，系統可以選擇出現次數最多的答案。"
+          ]
+        ],
+        [
+          [
+            "The authors report that this consensus approach was competitive with, and often better than, asking one unchanged model repeatedly.",
+            "作者報告指出，這種共識方法與反覆詢問同一個未改動模型相比具有競爭力，且往往表現更好。"
+          ],
+          [
+            "The model then returns to its normal state, avoiding a permanent change for each request.",
+            "模型之後會回到正常狀態，避免因每個請求而進行永久變更。"
+          ]
+        ],
+        [
+          [
+            "The work is research rather than a production feature.",
+            "這項工作是研究成果，尚非產品功能。"
+          ],
+          [
+            "Generating several versions adds computation, and a majority answer can still be wrong when each version shares the same blind spot.",
+            "產生多個版本會增加運算量，而且當每個版本都有相同盲點時，多數答案仍可能是錯的。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "parameters",
+          "n.",
+          "Values inside a model that shape how it produces outputs.",
+          "模型內影響輸出方式的數值"
+        ],
+        [
+          "conventional",
+          "adj.",
+          "Following an established or common method.",
+          "傳統的"
+        ],
+        [
+          "hypernetwork",
+          "n.",
+          "A neural network that produces weights or edits for another network.",
+          "為另一個網路產生權重或編輯的神經網路"
+        ],
+        [
+          "consensus",
+          "n.",
+          "An answer or decision supported by most members of a group.",
+          "共識"
+        ],
+        [
+          "blind spot",
+          "n. phrase",
+          "A weakness or area that someone or something fails to notice.",
+          "盲點"
+        ]
+      ]
+    },
+    {
+      "title": "MS-SWIFT 5.0 Brings Agentic Training Workflows Into One Framework",
+      "zhTitle": "MS-SWIFT 5.0 將代理訓練工作流程整合到同一框架",
+      "topic": "Open-source tools",
+      "source": "ModelScope Open Source Community",
+      "published": "2026-12-21",
+      "url": "https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age",
+      "paragraphs": [
+        [
+          [
+            "Training a model often means combining data preparation, a training library, compute infrastructure, evaluation, and experiment tracking.",
+            "訓練模型通常意味著要結合資料準備、訓練函式庫、運算基礎設施、評估與實驗追蹤。"
+          ],
+          [
+            "Changing one part of that setup can require rewriting scripts or learning a new collection of commands.",
+            "改變其中一個部分，可能需要重寫腳本，或學習一整套新的指令。"
+          ]
+        ],
+        [
+          [
+            "The ModelScope open-source community presented MS-SWIFT 5.0 as a framework intended to connect those stages.",
+            "ModelScope 開源社群介紹 MS-SWIFT 5.0，作為一個旨在串聯這些階段的框架。"
+          ],
+          [
+            "The project supports Transformers and Megatron backends and can run locally, through Ray, or on remote services.",
+            "此專案支援 Transformers 與 Megatron 後端，也能在本機、透過 Ray 或遠端服務執行。"
+          ],
+          [
+            "Its new development line includes agentic reinforcement learning with sandboxes and external evaluation harnesses.",
+            "新的開發分支包含使用沙盒與外部評估框架的代理式強化學習。"
+          ]
+        ],
+        [
+          [
+            "The release also describes TrainBench, a web interface where an agent can help plan experiments, inspect results, and use information about the current GPU environment.",
+            "該發布也介紹了 TrainBench，一個網頁介面，代理可以協助規劃實驗、檢查結果，並使用目前 GPU 環境的資訊。"
+          ],
+          [
+            "This could reduce setup friction for researchers testing a new model or training method.",
+            "這可能降低研究人員測試新模型或訓練方法時的設定摩擦。"
+          ]
+        ],
+        [
+          [
+            "The v5 line is still described as the development option, while version 4 remains the stable choice for existing scripts.",
+            "v5 分支仍被描述為開發選項，而版本 4 仍是既有腳本的穩定選擇。"
+          ],
+          [
+            "A framework can simplify many interfaces without making model experiments automatically reliable.",
+            "框架可以簡化許多介面，但不會讓模型實驗自動變得可靠。"
+          ],
+          [
+            "Users still need to inspect data quality, choose meaningful evaluations, and reproduce important results.",
+            "使用者仍須檢查資料品質、選擇有意義的評估，並重現重要結果。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "infrastructure",
+          "n.",
+          "The underlying systems and resources needed for work.",
+          "基礎設施"
+        ],
+        [
+          "backends",
+          "n.",
+          "The underlying software systems that perform processing.",
+          "後端系統"
+        ],
+        [
+          "sandboxes",
+          "n.",
+          "Isolated environments for testing software safely.",
+          "沙盒環境"
+        ],
+        [
+          "harnesses",
+          "n.",
+          "Sets of tools used to run and evaluate a system.",
+          "測試與評估工具組"
+        ],
+        [
+          "friction",
+          "n.",
+          "Difficulty or extra effort that slows a process.",
+          "阻力、額外麻煩"
+        ]
+      ]
+    }
+  ]
+}
+
