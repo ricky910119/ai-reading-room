@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-24",
+  "articles": [
+    {
+      "title": "OpenAI Previews Editable AI Animation Workflows",
+      "zhTitle": "OpenAI 預覽可編輯的 AI 動畫工作流程",
+      "topic": "Creative AI",
+      "source": "OpenAI",
+      "published": "2026-12-23",
+      "url": "https://openai.com/index/animating-worlds/",
+      "paragraphs": [
+        [
+          [
+            "OpenAI has released a research preview about using AI to create and refine editable animated worlds.",
+            "OpenAI 發布了一項研究預覽，介紹如何用 AI 創作並修改可編輯的動畫世界。"
+          ],
+          [
+            "The company describes a workflow in which a model helps build scenes, animate characters, and revise details such as lighting and timing.",
+            "該公司描述了一種工作流程：模型協助建立場景、讓角色動起來，並修改光線與時間安排等細節。"
+          ],
+          [
+            "The emphasis is not merely on generating a short clip, but on retaining controls that artists can adjust after the first result appears.",
+            "重點不只是生成一段短片，而是在初步成果出現後仍保留讓創作者調整的控制項。"
+          ]
+        ],
+        [
+          [
+            "Animation requires many related decisions about movement, materials, cameras, and the relationship between one scene and another.",
+            "動畫需要對動作、材質、鏡頭，以及不同場景之間的關係做出許多彼此相關的決定。"
+          ],
+          [
+            "OpenAI says advances in coding and tool use let its models work across these connected tasks.",
+            "OpenAI 表示，程式設計與工具使用的進展讓其模型能跨越這些相連的任務工作。"
+          ],
+          [
+            "It also reports using GPT-Ada to turn an animated-film world into playable game prototypes.",
+            "它也表示曾使用 GPT-Ada，將動畫電影世界轉為可遊玩的遊戲原型。"
+          ]
+        ],
+        [
+          [
+            "If reliable, this kind of system could give small teams more room to experiment before expensive production work begins.",
+            "若能可靠運作，這類系統可讓小型團隊在昂貴的製作工作開始前，有更多空間實驗。"
+          ],
+          [
+            "However, this is a company preview rather than an independent comparison of production quality, cost, or artist control.",
+            "然而，這是公司預覽，而非對製作品質、成本或創作者控制權的獨立比較。"
+          ],
+          [
+            "Generating coherent assets is also different from delivering a finished film or game that meets a team’s creative and legal requirements.",
+            "生成連貫的素材，也不同於交付一部符合團隊創意與法律要求的完成電影或遊戲。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "editable",
+          "adj.",
+          "Able to be changed after it is created.",
+          "可編輯的"
+        ],
+        [
+          "workflow",
+          "n.",
+          "An organized sequence of steps used to complete work.",
+          "工作流程"
+        ],
+        [
+          "retaining",
+          "v.",
+          "Keeping something instead of losing or removing it.",
+          "保留"
+        ],
+        [
+          "prototype",
+          "n.",
+          "An early model used to test an idea.",
+          "原型"
+        ],
+        [
+          "coherent",
+          "adj.",
+          "Logically connected and easy to understand as a whole.",
+          "連貫的"
+        ]
+      ]
+    },
+    {
+      "title": "Anthropic Explores a Shared Library for Formal Mathematics",
+      "zhTitle": "Anthropic 探索形式化數學的共享資料庫",
+      "topic": "AI for science",
+      "source": "Anthropic",
+      "published": "2026-12-23",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "paragraphs": [
+        [
+          [
+            "Anthropic has published a guest research article by quantum topologist David Jordan on building a shared, machine-checkable library of mathematics.",
+            "Anthropic 發布了量子拓撲學家 David Jordan 的客座研究文章，討論建立共享且可由機器檢查的數學資料庫。"
+          ],
+          [
+            "The proposed “golden library” would collect definitions, theorems, and proofs in a form that software can verify.",
+            "所謂的「黃金資料庫」將蒐集定義、定理與證明，並以軟體能驗證的形式保存。"
+          ],
+          [
+            "The work uses Lean, a formal proof assistant in which each logical step must satisfy precise rules.",
+            "這項工作使用 Lean；它是一種形式化證明輔助工具，每一個邏輯步驟都必須符合精確規則。"
+          ]
+        ],
+        [
+          [
+            "Jordan describes using Claude to help formalize parts of current research in quantum topology and to build tools for testing mathematical libraries.",
+            "Jordan 說明如何使用 Claude 協助將量子拓撲的部分當前研究形式化，並建立測試數學資料庫的工具。"
+          ],
+          [
+            "Formalization can make a claim easier to inspect, reuse, and connect to related results.",
+            "形式化可以讓一項主張更容易被檢查、重複使用，並連結到相關成果。"
+          ],
+          [
+            "The article reports random spot checks of several outside AI-generated libraries, where reviewers found some critical or major errors.",
+            "文章報告了對多個外部 AI 生成資料庫的隨機抽查，審查者發現其中存在一些重大或關鍵錯誤。"
+          ]
+        ],
+        [
+          [
+            "That finding matters because a proof that looks persuasive in ordinary language may still contain a gap.",
+            "這個發現很重要，因為一段用一般語言看似有說服力的證明仍可能包含缺口。"
+          ],
+          [
+            "The vision remains ambitious: coverage, notation, and community governance would all need long-term human work.",
+            "這個願景仍很宏大：涵蓋範圍、記號系統與社群治理都需要長期的人類投入。"
+          ],
+          [
+            "Machine checking can strengthen verification, but it does not decide which questions mathematicians should pursue or explain why a result is interesting.",
+            "機器檢查能加強驗證，但它無法決定數學家應追求哪些問題，也無法說明一項結果為何有趣。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "machine-checkable",
+          "adj.",
+          "Able to be verified by a computer system.",
+          "可由機器檢查的"
+        ],
+        [
+          "theorem",
+          "n.",
+          "A statement shown to be true through logical reasoning.",
+          "定理"
+        ],
+        [
+          "precise",
+          "adj.",
+          "Exact and carefully stated.",
+          "精確的"
+        ],
+        [
+          "formalization",
+          "n.",
+          "The process of expressing ideas in a strict formal system.",
+          "形式化"
+        ],
+        [
+          "persuasive",
+          "adj.",
+          "Able to make someone believe or agree with something.",
+          "有說服力的"
+        ]
+      ]
+    },
+    {
+      "title": "IBM Tests Shared Context Memory for More Efficient Transformers",
+      "zhTitle": "IBM 測試為 Transformer 共享上下文記憶以提升效率",
+      "topic": "Model efficiency",
+      "source": "IBM Research",
+      "published": "2026-12-16",
+      "url": "https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter",
+      "paragraphs": [
+        [
+          [
+            "IBM Research and Cornell collaborators describe a looped prediction transformer, or LPT, designed to use context memory more efficiently.",
+            "IBM Research 與康乃爾大學合作研究人員介紹一種迴圈式預測 Transformer，或稱 LPT，其設計目標是更有效率地使用上下文記憶。"
+          ],
+          [
+            "Context memory stores information from earlier tokens so that a model can use it while producing later ones.",
+            "上下文記憶會儲存較早的 token 資訊，讓模型在產生後續內容時可以使用。"
+          ],
+          [
+            "It is useful, but it can become a bottleneck when models handle long inputs or many requests at once.",
+            "它很有用，但當模型處理長輸入或同時處理大量請求時，也可能成為瓶頸。"
+          ]
+        ],
+        [
+          [
+            "The researchers combine looping, which reuses model parameters over iterations, with a mechanism that shares cache memory across those iterations.",
+            "研究人員將迴圈機制——在多次迭代中重複使用模型參數——與跨迭代共享快取記憶的機制結合。"
+          ],
+          [
+            "IBM reports that this architecture improved quality relative to a standard looped transformer in its experiments.",
+            "IBM 報告指出，在其實驗中，這個架構相較於標準迴圈式 Transformer 提升了品質。"
+          ],
+          [
+            "It says a single GPU could handle roughly two to nearly five times as many simultaneous requests in the tested settings.",
+            "它表示，在測試設定中，單一 GPU 可處理約兩倍到接近五倍的同時請求。"
+          ]
+        ],
+        [
+          [
+            "The accompanying paper reports throughput gains of up to 90 percent, particularly for larger models with tighter memory limits.",
+            "隨附論文報告指出，吞吐量最高可提升 90%，尤其是在記憶體限制較緊的大型模型上。"
+          ],
+          [
+            "These are experimental results, not a guarantee that every deployment will become faster or cheaper.",
+            "這些是實驗結果，並不保證每一種部署都會變得更快或更便宜。"
+          ],
+          [
+            "Serving performance also depends on hardware, software, workload patterns, and the trade-offs introduced by a new architecture.",
+            "服務效能也取決於硬體、軟體、工作負載模式，以及新架構帶來的取捨。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "bottleneck",
+          "n.",
+          "A point that limits the speed or capacity of a process.",
+          "瓶頸"
+        ],
+        [
+          "iterations",
+          "n.",
+          "Repeated cycles of a process.",
+          "迭代"
+        ],
+        [
+          "cache",
+          "n.",
+          "A temporary store of data for faster reuse.",
+          "快取"
+        ],
+        [
+          "simultaneous",
+          "adj.",
+          "Happening at the same time.",
+          "同時的"
+        ],
+        [
+          "throughput",
+          "n.",
+          "The amount of work a system completes in a period of time.",
+          "吞吐量"
+        ]
+      ]
+    },
+    {
+      "title": "Google Uses Decision Models to Make Agent Interfaces More Predictable",
+      "zhTitle": "Google 以決策模型讓代理介面更可預測",
+      "topic": "Agent interfaces",
+      "source": "Google Developers Blog",
+      "published": "2026-12-21",
+      "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "paragraphs": [
+        [
+          [
+            "Google has described an experimental extension for A2UI, an open protocol that lets an AI agent describe an interface while an application renders native components.",
+            "Google 介紹了 A2UI 的實驗性擴充功能；A2UI 是一項開放協定，讓 AI 代理描述介面，而應用程式繪製原生元件。"
+          ],
+          [
+            "Ordinarily, a language model may write both the content and much of the interface description.",
+            "一般而言，語言模型可能同時撰寫內容與大部分介面描述。"
+          ],
+          [
+            "The new approach assigns bounded choices, such as selecting a template or slot, to a decision model instead.",
+            "新方法改由決策模型負責有限範圍的選擇，例如挑選範本或欄位。"
+          ]
+        ],
+        [
+          [
+            "A developer supplies the available options, and the decision model returns a choice and a probability for each typed question.",
+            "開發者提供可用選項，決策模型則針對每個具型別的問題回傳選擇與機率。"
+          ],
+          [
+            "Because it can select only registered components, it cannot invent an unfamiliar interface element outside that catalog.",
+            "由於它只能選擇已登錄的元件，它無法在目錄之外憑空創造陌生的介面元素。"
+          ],
+          [
+            "Google says parallel batches of choices can make structured screens appear sooner than fully generative interface writing.",
+            "Google 表示，平行處理的一批選擇，可讓結構化畫面比完全生成式的介面撰寫更早出現。"
+          ]
+        ],
+        [
+          [
+            "In its test of 16 structured screens, Google reports similar pass rates to A2UI Express with far fewer input tokens.",
+            "在對 16 個結構化畫面的測試中，Google 報告指出，其通過率與 A2UI Express 相近，但使用的輸入 token 少得多。"
+          ],
+          [
+            "The figures are vendor-reported and concern a narrow benchmark, so they do not settle how the pattern will work for every product.",
+            "這些數字由廠商自行報告，且針對狹窄的基準測試，因此無法定論這個模式在每項產品上的表現。"
+          ],
+          [
+            "Still, constraining choices is a useful way to make an agent’s visible behavior easier for users and developers to anticipate.",
+            "不過，限制選擇範圍是讓使用者與開發者更容易預期代理可見行為的一種實用方法。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "renders",
+          "v.",
+          "Produces or displays something in a particular form.",
+          "呈現、繪製"
+        ],
+        [
+          "bounded",
+          "adj.",
+          "Limited within clear boundaries.",
+          "受限的"
+        ],
+        [
+          "registered",
+          "adj.",
+          "Officially listed in a system.",
+          "已登錄的"
+        ],
+        [
+          "parallel",
+          "adj.",
+          "Happening at the same time in separate paths.",
+          "平行的"
+        ],
+        [
+          "anticipate",
+          "v.",
+          "To expect or prepare for something before it happens.",
+          "預期"
+        ]
+      ]
+    },
+    {
+      "title": "A Small Benchmark Studies What Agents Lose at Each Handoff",
+      "zhTitle": "小型基準研究代理在每次交接中遺失了什麼",
+      "topic": "Open agent research",
+      "source": "Hugging Face Community",
+      "published": "2026-12-23",
+      "url": "https://huggingface.co/blog/prabhatkr/agent-handoff-bench",
+      "paragraphs": [
+        [
+          [
+            "A Hugging Face community article introduces Agent Handoff Bench, a small open benchmark for asking whether multi-agent systems preserve a task across repeated handoffs.",
+            "一篇 Hugging Face 社群文章介紹 Agent Handoff Bench，這是一個小型開放基準，用來詢問多代理系統能否在反覆交接中保留任務。"
+          ],
+          [
+            "In a handoff, one agent passes an instruction or intermediate result to another agent.",
+            "在交接中，一個代理把指令或中間結果傳給另一個代理。"
+          ],
+          [
+            "That design can divide work, but a vague or altered message may gradually move the team away from the original goal.",
+            "這種設計可以分工，但模糊或遭更動的訊息可能逐漸讓團隊偏離原始目標。"
+          ]
+        ],
+        [
+          [
+            "The project compares free-text handoffs, plain JSON, and a structured role card called the Agent Bridge.",
+            "該專案比較自由文字交接、純 JSON，以及稱為 Agent Bridge 的結構化角色卡。"
+          ],
+          [
+            "In one run with one 7B model, the authors report that the role-card method retained correct results through chains of up to 64 agents on their synthetic tasks.",
+            "在以一個 7B 模型進行的一次執行中，作者報告指出，角色卡方法在其合成任務上，經過最多 64 個代理的鏈條仍保留正確結果。"
+          ],
+          [
+            "They also release the task generator, scorer, and per-run scores so that others can rerun the comparisons.",
+            "他們也釋出任務產生器、評分器與每次執行的分數，讓其他人能重新執行比較。"
+          ]
+        ],
+        [
+          [
+            "The open materials make the benchmark useful as a teaching and replication resource.",
+            "這些開放材料使該基準可作為教學與重現研究的資源。"
+          ],
+          [
+            "But the authors call it a pilot: its samples are small, it uses one model and one run, and the real-request set is limited.",
+            "但作者稱它為試點研究：樣本很小、只使用一個模型與一次執行，且真實請求集合有限。"
+          ],
+          [
+            "Its results therefore suggest a question worth testing, rather than proving that one handoff format is best for all multi-agent systems.",
+            "因此，它的結果提出了一個值得測試的問題，而不是證明某一種交接格式最適合所有多代理系統。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "handoff",
+          "n.",
+          "The transfer of work or information from one person or system to another.",
+          "交接"
+        ],
+        [
+          "intermediate",
+          "adj.",
+          "Existing between the start and final result.",
+          "中間的"
+        ],
+        [
+          "gradually",
+          "adv.",
+          "Slowly over time or in small steps.",
+          "逐漸地"
+        ],
+        [
+          "synthetic",
+          "adj.",
+          "Made for testing rather than taken directly from the real world.",
+          "合成的"
+        ],
+        [
+          "replication",
+          "n.",
+          "Repeating a study to check whether its result holds.",
+          "重現研究"
+        ]
+      ]
+    }
+  ]
+}
+
