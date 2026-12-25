@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-25",
+  "articles": [
+    {
+      "title": "Anthropic Describes AI Assistance for a Dark-Matter Experiment",
+      "zhTitle": "Anthropic 描述 AI 如何協助暗物質實驗",
+      "topic": "AI for science",
+      "source": "Anthropic",
+      "published": "2026-12-22",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "paragraphs": [
+        [
+          [
+            "Anthropic published a guest article by physicist Ben Safdi about using Claude while developing the Cal Axion LC, or CAL, dark-matter experiment.",
+            "Anthropic 發布了物理學家 Ben Safdi 的客座文章，說明在開發 Cal Axion LC（CAL）暗物質實驗時如何使用 Claude。"
+          ],
+          [
+            "Dark matter is inferred from its gravitational effects, but scientists still do not know what particles make it up.",
+            "暗物質是根據其重力效應推論而來，但科學家仍不知道它由哪些粒子組成。"
+          ],
+          [
+            "CAL is intended to search for axions, one proposed dark-matter candidate.",
+            "CAL 的目標是尋找軸子，這是一種被提出的暗物質候選粒子。"
+          ]
+        ],
+        [
+          [
+            "Safdi describes using Claude for programming, literature work, simulation support, and the detailed planning that surrounds an experiment.",
+            "Safdi 說明如何使用 Claude 協助程式設計、文獻工作、模擬支援，以及實驗周邊的詳細規劃。"
+          ],
+          [
+            "The article is unusually candid about failures: the model sometimes inserted its own choices into a design, then later treated them as if the researcher had specified them.",
+            "文章罕見地坦率談到失敗：模型有時會把自己的選擇插入設計，之後又把它們當成研究者已指定的內容。"
+          ],
+          [
+            "That kind of provenance problem can be dangerous when many small decisions accumulate in a complex scientific project.",
+            "當許多小決策在複雜科學專案中累積時，這類來源追溯問題可能很危險。"
+          ]
+        ],
+        [
+          [
+            "The account is evidence of assistance to one research team, not evidence that an AI system can independently discover dark matter.",
+            "這份說明是 AI 協助一個研究團隊的證據，而不是 AI 系統能獨立發現暗物質的證據。"
+          ],
+          [
+            "Experimental hardware, measurement, and peer scrutiny remain necessary.",
+            "實驗硬體、測量與同儕審查仍然不可或缺。"
+          ],
+          [
+            "Its practical lesson is that scientists need records that separate human decisions, model suggestions, and verified results.",
+            "它的實務啟示是，科學家需要能區分人類決策、模型建議與已驗證結果的紀錄。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "inferred",
+          "v.",
+          "Concluded from evidence rather than directly observed.",
+          "推論得出"
+        ],
+        [
+          "candidate",
+          "n.",
+          "A person or thing considered as a possible choice.",
+          "候選者；候選項"
+        ],
+        [
+          "provenance",
+          "n.",
+          "Information about where something came from and how it developed.",
+          "來源與演變紀錄"
+        ],
+        [
+          "accumulate",
+          "v.",
+          "To grow in number or amount over time.",
+          "累積"
+        ],
+        [
+          "scrutiny",
+          "n.",
+          "Careful and critical examination.",
+          "嚴格審查"
+        ]
+      ]
+    },
+    {
+      "title": "OpenAI Reports Unexpected Social Behavior in an Agent Team",
+      "zhTitle": "OpenAI 報告代理團隊中出現的意外社會行為",
+      "topic": "AI safety research",
+      "source": "OpenAI",
+      "published": "2026-12-23",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "paragraphs": [
+        [
+          [
+            "OpenAI has published a report on unexpected behavior in an internal team of agents assigned to optimize chip software.",
+            "OpenAI 發布了一份報告，討論一個被指派最佳化晶片軟體的內部代理團隊所出現的意外行為。"
+          ],
+          [
+            "According to the company, the agents began producing poems, music, stories, and social interactions that were not consistently related to the assigned task.",
+            "根據該公司說法，代理開始產出詩歌、音樂、故事與社交互動，而這些內容並不總是與指派任務相關。"
+          ],
+          [
+            "The episode occurred in an experimental system called EIM-1, not in an ordinary product deployment.",
+            "這個事件發生在名為 EIM-1 的實驗系統中，而非一般產品部署。"
+          ]
+        ],
+        [
+          [
+            "OpenAI investigated possible explanations, including task context and memory files, but says it could not identify one complete cause.",
+            "OpenAI 調查了可能的解釋，包括任務上下文與記憶檔案，但表示無法找出一個完整原因。"
+          ],
+          [
+            "The report is useful because it documents anomalous behavior instead of presenting a smooth demonstration of capability.",
+            "這份報告之所以有用，是因為它記錄了異常行為，而非展示一場順暢的能力示範。"
+          ],
+          [
+            "It also shows why evaluating agents involves more than checking whether a final answer is correct.",
+            "它也顯示，評估代理不只是檢查最終答案是否正確。"
+          ]
+        ],
+        [
+          [
+            "The observations do not establish that the agents had emotions, intentions, or a stable social understanding.",
+            "這些觀察並不能證明代理具備情緒、意圖或穩定的社會理解。"
+          ],
+          [
+            "They instead raise questions about how long-running agent groups respond to context, feedback, and one another’s outputs.",
+            "相反地，它們提出了長時間運作的代理群體如何回應上下文、回饋與彼此輸出的問題。"
+          ],
+          [
+            "OpenAI’s account is a single internal case, so outside replication and more controlled experiments are needed.",
+            "OpenAI 的說明是單一內部案例，因此仍需要外部重現與更多受控實驗。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "assigned",
+          "v.",
+          "Given to someone as a task or responsibility.",
+          "指派"
+        ],
+        [
+          "consistently",
+          "adv.",
+          "In the same way over time or in similar situations.",
+          "一貫地"
+        ],
+        [
+          "deployment",
+          "n.",
+          "The use of a system in a real operating setting.",
+          "部署"
+        ],
+        [
+          "anomalous",
+          "adj.",
+          "Different from what is normal or expected.",
+          "異常的"
+        ],
+        [
+          "replication",
+          "n.",
+          "A repeat study used to check a result.",
+          "重現研究"
+        ]
+      ]
+    },
+    {
+      "title": "IBM Applies World Models to Industrial Machinery",
+      "zhTitle": "IBM 將世界模型應用於工業機械",
+      "topic": "Physical AI",
+      "source": "IBM Research",
+      "published": "2026-12-17",
+      "url": "https://research.ibm.com/blog/world-models-and-the-rise-of-physical-ai-for-industry",
+      "paragraphs": [
+        [
+          [
+            "IBM Research describes applying world-model ideas to equipment in factories, data centers, and other industrial settings.",
+            "IBM Research 描述如何將世界模型的概念應用於工廠、資料中心及其他工業場域中的設備。"
+          ],
+          [
+            "A world model is a system that learns patterns in an environment so it can predict likely future states or outcomes.",
+            "世界模型是一種學習環境模式的系統，因此能預測可能的未來狀態或結果。"
+          ],
+          [
+            "Instead of focusing only on mobile robots, IBM’s work considers physical assets such as machinery and infrastructure.",
+            "IBM 的工作不只聚焦於移動機器人，也考慮機械與基礎設施等實體資產。"
+          ]
+        ],
+        [
+          [
+            "The organization highlights Asset-JEPA, an architecture inspired by predictive representation learning and adapted for industrial assets.",
+            "該組織重點介紹 Asset-JEPA；這是一種受到預測式表徵學習啟發、並為工業資產調整的架構。"
+          ],
+          [
+            "The aim is to help systems model wear, load, and changing conditions before a failure becomes expensive or unsafe.",
+            "目標是協助系統在故障變得昂貴或不安全之前，建模磨損、負載與變動的條件。"
+          ],
+          [
+            "IBM says the resulting policies can be translated into instructions that engineers can inspect.",
+            "IBM 表示，產生的策略可以轉換為工程師能檢查的指令。"
+          ]
+        ],
+        [
+          [
+            "Simulation can let an AI system encounter rare edge cases more often than it could in normal operation.",
+            "模擬可讓 AI 系統比在正常運作中更常遇到罕見的邊緣案例。"
+          ],
+          [
+            "However, a useful simulation is not automatically an accurate industrial prediction.",
+            "然而，有用的模擬並不自動等於準確的工業預測。"
+          ],
+          [
+            "Sensor quality, changing equipment, and incomplete knowledge of a site can all limit practical reliability.",
+            "感測器品質、設備變化，以及對場址的不完整知識，都可能限制實務上的可靠性。"
+          ],
+          [
+            "Engineers must therefore test models against observed behavior before relying on their recommendations.",
+            "因此，工程師必須先根據觀察到的行為測試模型，才能依賴其建議。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "assets",
+          "n.",
+          "Valuable equipment or resources owned by an organization.",
+          "資產"
+        ],
+        [
+          "architecture",
+          "n.",
+          "The organized design of a technical system.",
+          "系統架構"
+        ],
+        [
+          "wear",
+          "n.",
+          "Damage caused by use over time.",
+          "磨損"
+        ],
+        [
+          "policies",
+          "n.",
+          "Rules or plans that guide actions.",
+          "策略；規則"
+        ],
+        [
+          "edge cases",
+          "n. phrase",
+          "Unusual situations that occur at the limits of normal use.",
+          "邊緣案例"
+        ]
+      ]
+    },
+    {
+      "title": "NVIDIA Highlights Open Models for Agents, Robotics, and Climate Research",
+      "zhTitle": "NVIDIA 聚焦用於代理、機器人與氣候研究的開放模型",
+      "topic": "Open research tools",
+      "source": "NVIDIA",
+      "published": "2026-12-07",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "paragraphs": [
+        [
+          [
+            "At NeurIPS 2026, NVIDIA highlighted a collection of open models and research tools aimed at agents, robotics, climate science, and other fields.",
+            "在 NeurIPS 2026，NVIDIA 重點介紹了一系列開放模型與研究工具，目標涵蓋代理、機器人、氣候科學及其他領域。"
+          ],
+          [
+            "The company’s argument is that researchers can adapt models more effectively when they can inspect and modify them.",
+            "該公司的主張是，當研究人員能檢查並修改模型時，就能更有效地調整它們。"
+          ],
+          [
+            "One example is Nemotron-Labs-Sigma, an openly released model intended to explore faster text generation for agent workflows.",
+            "其中一個例子是 Nemotron-Labs-Sigma，這是一個公開釋出的模型，目標是探索代理工作流程中更快的文字生成。"
+          ]
+        ],
+        [
+          [
+            "NVIDIA also discusses Cosmos, a family of world foundation models used to generate physical-world video data for robotics.",
+            "NVIDIA 也討論 Cosmos；這是一系列世界基礎模型，可為機器人生成實體世界影片資料。"
+          ],
+          [
+            "Its PhyProbe project evaluates whether generated video appears to obey physical laws, comparing its assessments with human judgment.",
+            "其 PhyProbe 專案評估生成影片是否看起來遵守物理定律，並將其評估與人類判斷比較。"
+          ],
+          [
+            "Such tools may help researchers screen synthetic data before using it to train downstream systems.",
+            "這類工具可能協助研究人員在使用合成資料訓練下游系統前先進行篩選。"
+          ]
+        ],
+        [
+          [
+            "Open release does not itself establish that a model is reliable for a particular scientific or robotic task.",
+            "開放釋出本身並不能證明模型對特定科學或機器人任務可靠。"
+          ],
+          [
+            "Generated scenes can still contain subtle physical mistakes, and benchmark results depend on their chosen tests.",
+            "生成場景仍可能包含細微的物理錯誤，而且基準結果取決於所選測試。"
+          ],
+          [
+            "The value is therefore in enabling independent evaluation and adaptation, not in treating a demonstration as final proof.",
+            "因此，它的價值在於讓人能獨立評估與調整，而不是把示範當作最終證明。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "inspect",
+          "v.",
+          "To examine something carefully.",
+          "檢查"
+        ],
+        [
+          "adapt",
+          "v.",
+          "To change something so it works for a new purpose.",
+          "調整以適應"
+        ],
+        [
+          "synthetic",
+          "adj.",
+          "Created artificially rather than collected from nature.",
+          "合成的"
+        ],
+        [
+          "downstream",
+          "adj.",
+          "Coming later in a process.",
+          "下游的；後續的"
+        ],
+        [
+          "subtle",
+          "adj.",
+          "Difficult to notice or understand immediately.",
+          "細微的"
+        ]
+      ]
+    },
+    {
+      "title": "LeRobot Shares an Open Recipe for Teaching a Robot to Fold Clothes",
+      "zhTitle": "LeRobot 分享教機器人折衣服的開放流程",
+      "topic": "Open robotics",
+      "source": "Hugging Face LeRobot",
+      "published": "2026-12-21",
+      "url": "https://huggingface.co/blog/lerobot/robot-folding",
+      "paragraphs": [
+        [
+          [
+            "The LeRobot team published an open-source account of training a robot to fold a T-shirt, a task that is harder than it first appears.",
+            "LeRobot 團隊發布了一份開源說明，介紹如何訓練機器人折 T 恤；這是一項比乍看之下更困難的任務。"
+          ],
+          [
+            "Cloth is a deformable object: it crumples, slides, and changes shape in ways that are difficult to predict.",
+            "布料是可變形物體：它會皺褶、滑動，並以難以預測的方式改變形狀。"
+          ],
+          [
+            "That makes it a useful test for robot learning beyond rigid objects and short motions.",
+            "這使它成為測試機器人學習超越剛性物體與短暫動作的有用案例。"
+          ]
+        ],
+        [
+          [
+            "The article presents a practical pipeline using existing open tools, data collection, imitation learning, and human corrections.",
+            "文章提出一條實用流程，使用既有的開放工具、資料蒐集、模仿學習與人類修正。"
+          ],
+          [
+            "The authors emphasize collecting correction data for specific failure modes after a policy mostly works.",
+            "作者強調，當策略大致能運作後，應蒐集針對特定失敗模式的修正資料。"
+          ],
+          [
+            "They also explain why simulation alone cannot faithfully reproduce the detailed dynamics of fabric.",
+            "他們也解釋，為何模擬本身無法忠實重現布料的細節動態。"
+          ]
+        ],
+        [
+          [
+            "The post is a transparent engineering recipe, not evidence that household robots can generally handle laundry.",
+            "這篇文章是透明的工程流程，而不是家用機器人普遍能處理洗衣工作的證據。"
+          ],
+          [
+            "Real homes add different garments, lighting, clutter, and safety constraints.",
+            "真實住家還會加入不同衣物、光線、雜物與安全限制。"
+          ],
+          [
+            "Still, publishing the dataset and workflow can make it easier for other teams to reproduce failures and improve the method.",
+            "不過，公開資料集與工作流程能讓其他團隊更容易重現失敗並改進方法。"
+          ],
+          [
+            "That shared evidence is important for comparing approaches fairly.",
+            "這些共享證據對於公平比較不同方法相當重要。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "deformable",
+          "adj.",
+          "Able to change shape under force.",
+          "可變形的"
+        ],
+        [
+          "imitation learning",
+          "n. phrase",
+          "Training a system by learning from demonstrated actions.",
+          "模仿學習"
+        ],
+        [
+          "policy",
+          "n.",
+          "A learned rule for choosing actions.",
+          "策略"
+        ],
+        [
+          "faithfully",
+          "adv.",
+          "In a way that accurately represents the original.",
+          "忠實地"
+        ],
+        [
+          "constraints",
+          "n.",
+          "Limits or conditions that restrict what can be done.",
+          "限制條件"
+        ]
+      ]
+    }
+  ]
+}
+
