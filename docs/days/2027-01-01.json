@@ -1,0 +1,429 @@
+{
+  "date": "2027-01-01",
+  "articles": [
+    {
+      "title": "Banyan Helps AI Agents Find Public Data",
+      "zhTitle": "Banyan 協助 AI 代理尋找公開資料",
+      "topic": "Open agent tools",
+      "source": "Hugging Face",
+      "published": "2026-12-30",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "paragraphs": [
+        [
+          [
+            "Finding reliable public data can be surprisingly difficult for an AI agent, even when the information is freely available online.",
+            "即使資訊在線上免費公開，AI 代理要找到可靠的公共資料仍可能出乎意料地困難。"
+          ],
+          [
+            "Different publishers use different names, units, tables, and interfaces for similar measurements.",
+            "不同發布機構可能對類似的測量資料使用不同名稱、單位、表格與介面。"
+          ],
+          [
+            "Hugging Face and collaborators introduced Agentic Resource Discovery 1.0 alongside Banyan, a service that helps agents locate data sources.",
+            "Hugging Face 與合作夥伴推出 Agentic Resource Discovery 1.0 及 Banyan 服務，協助代理定位資料來源。"
+          ]
+        ],
+        [
+          [
+            "Banyan describes more than 125,000 variables from public sources, including government statistics and international organizations.",
+            "Banyan 描述超過 12.5 萬個公開來源的變數，包括政府統計與國際組織資料。"
+          ],
+          [
+            "Its catalog tells an agent what a variable measures and where to obtain it, while the actual numbers remain with the publisher.",
+            "它的目錄告訴代理變數測量什麼以及該從哪裡取得，實際數值仍由發布機構提供。"
+          ],
+          [
+            "The authors report that discovery reduced average completion time by 65% across their tests on 18 multi-step questions.",
+            "作者報告，在針對 18 個多步驟問題的測試中，資料探索使平均完成時間降低了 65%。"
+          ]
+        ],
+        [
+          [
+            "A shared discovery system could reduce repetitive searching and help smaller models work with unfamiliar datasets.",
+            "共享的探索系統可減少重複搜尋，並協助較小的模型使用陌生資料集。"
+          ],
+          [
+            "However, the reported gains come from a project-designed evaluation with a limited question set.",
+            "然而，報告中的提升來自專案自行設計的評估，問題數量也有限。"
+          ],
+          [
+            "Agents must still check whether a source is current, whether its definitions fit the question, and whether the returned values are interpreted correctly.",
+            "代理仍必須檢查來源是否最新、定義是否符合問題，以及是否正確解讀回傳數值。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "publishers",
+          "n.",
+          "People or organizations that make information available.",
+          "發布機構"
+        ],
+        [
+          "variables",
+          "n.",
+          "Quantities or features that can be measured.",
+          "變數"
+        ],
+        [
+          "catalog",
+          "n.",
+          "An organized collection of descriptions or entries.",
+          "目錄"
+        ],
+        [
+          "repetitive",
+          "adj.",
+          "Repeated many times in a similar way.",
+          "重複的"
+        ],
+        [
+          "interpreted",
+          "v.",
+          "Understood or explained in a particular way.",
+          "解讀"
+        ]
+      ]
+    },
+    {
+      "title": "Kreflux Tests an Open Model for Ranking AI Answers",
+      "zhTitle": "Kreflux 測試開放模型以評比 AI 回答",
+      "topic": "Open model evaluation",
+      "source": "Kreflux AI",
+      "published": "2026-12-30",
+      "url": "https://huggingface.co/blog/Kreflux/kreflux-reward-27b",
+      "paragraphs": [
+        [
+          [
+            "Kreflux AI has released Kreflux-Reward-27B, an open-weight model designed to rank answers to the same prompt.",
+            "Kreflux AI 釋出 Kreflux-Reward-27B，這是一個開放權重模型，用來比較同一提示下的不同回答。"
+          ],
+          [
+            "A reward model assigns a score to an answer, allowing a system to compare candidate responses without asking another model to write a full explanation.",
+            "獎勵模型會為回答評分，讓系統不必要求另一個模型撰寫完整解釋，就能比較候選回應。"
+          ],
+          [
+            "The text-only model is built on Qwen3.5-27B and released under the Apache 2.0 license.",
+            "這個純文字模型以 Qwen3.5-27B 為基礎，並採用 Apache 2.0 授權釋出。"
+          ]
+        ],
+        [
+          [
+            "The developers say they trained it on 7,023 preference pairs ranked by people.",
+            "開發者表示，他們使用了 7,023 組由人類評比的偏好配對進行訓練。"
+          ],
+          [
+            "In their own RewardBench 2 evaluation, the model reached an overall score of 79.33, compared with 75.21 for their smaller model.",
+            "在他們自己的 RewardBench 2 評估中，該模型整體得到 79.33 分，而較小模型得到 75.21 分。"
+          ],
+          [
+            "They also report a trade-off: the larger model needs more memory and scores answers more slowly on their tested GPU.",
+            "他們也報告了一項取捨：在所測試的 GPU 上，較大模型需要更多記憶體，評分速度也較慢。"
+          ]
+        ],
+        [
+          [
+            "The score measures relative preference for answers to the same prompt, so it should not be treated as an absolute measure of truth.",
+            "這個分數衡量的是同一提示下不同答案的相對偏好，因此不應視為衡量真實性的絕對標準。"
+          ],
+          [
+            "The authors report weaker performance on precise instruction following, such as strict formatting constraints.",
+            "作者報告指出，模型在精確遵循指令方面表現較弱，例如嚴格的格式限制。"
+          ],
+          [
+            "The results come from the project team and depend on its benchmark settings; users still need task-specific tests and independent checks.",
+            "這些結果來自專案團隊，並取決於其基準測試設定；使用者仍需進行特定任務測試與獨立檢查。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "rank",
+          "v.",
+          "To arrange items according to their relative quality or position.",
+          "排序、評比"
+        ],
+        [
+          "candidate",
+          "n.",
+          "An option being considered for selection.",
+          "候選項"
+        ],
+        [
+          "preference",
+          "n.",
+          "A choice showing that one option is favored over another.",
+          "偏好"
+        ],
+        [
+          "trade-off",
+          "n.",
+          "A situation where improving one thing requires accepting a cost elsewhere.",
+          "取捨"
+        ],
+        [
+          "constraints",
+          "n.",
+          "Limits or requirements that restrict what is possible.",
+          "限制條件"
+        ]
+      ]
+    },
+    {
+      "title": "AWS Explains Managed Agent Sessions for OpenAI Models",
+      "zhTitle": "AWS 解說適用於 OpenAI 模型的代管代理工作階段",
+      "topic": "AI agents",
+      "source": "Amazon Web Services",
+      "published": "2026-12-28",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "paragraphs": [
+        [
+          [
+            "AWS published a practical guide to Amazon Bedrock Managed Agents for OpenAI, a service in preview for running longer agent tasks.",
+            "AWS 發布 Amazon Bedrock Managed Agents for OpenAI 的實務指南，這是一項可執行較長代理任務的預覽服務。"
+          ],
+          [
+            "An agent typically repeats a loop of deciding what to do, calling a tool, and examining the result.",
+            "代理通常會反覆執行一個循環，決定下一步、呼叫工具並檢查結果。"
+          ],
+          [
+            "AWS says its service manages that loop using OpenAI’s Codex harness while customers provide the instructions, tools, and permissions.",
+            "AWS 表示，這項服務使用 OpenAI 的 Codex 執行框架來管理該循環，而客戶提供指令、工具與權限。"
+          ]
+        ],
+        [
+          [
+            "The guide says model inference and session state remain on Amazon Bedrock, while tools run on compute controlled by the customer.",
+            "指南指出，模型推論和工作階段狀態留在 Amazon Bedrock，而工具在客戶控制的運算環境中執行。"
+          ],
+          [
+            "Its example follows an invoice through an initial review and a later correction within the same session.",
+            "範例展示一張發票在同一工作階段中經過初次審查與後續更正。"
+          ],
+          [
+            "Keeping context across turns could reduce the work involved in building workflows that last beyond one request.",
+            "跨回合保留上下文，可以減少建置超過單次請求的工作流程所需的工作。"
+          ]
+        ],
+        [
+          [
+            "This article is a walkthrough of an existing preview, and AWS makes the claims about its own service.",
+            "這篇文章是既有預覽服務的操作解說，其中的服務功能由 AWS 自行說明。"
+          ],
+          [
+            "Teams still need to limit tool access, check sensitive actions, and evaluate costs before relying on an agent.",
+            "團隊仍須限制工具存取、檢查敏感操作並評估成本，才能依賴代理。"
+          ],
+          [
+            "A retained session does not make the agent’s conclusions accurate or ensure that its permissions are appropriate.",
+            "保留工作階段不會自動讓代理的結論正確，也不保證其權限適當。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "harness",
+          "n.",
+          "The software that organizes how an agent uses a model and tools.",
+          "執行框架"
+        ],
+        [
+          "permissions",
+          "n.",
+          "Rules that determine what a user or system may access.",
+          "權限"
+        ],
+        [
+          "inference",
+          "n.",
+          "The process of using a trained model to produce an output.",
+          "推論"
+        ],
+        [
+          "invoice",
+          "n.",
+          "A document requesting payment for goods or services.",
+          "發票"
+        ],
+        [
+          "walkthrough",
+          "n.",
+          "An explanation that takes a reader through a process.",
+          "操作解說"
+        ]
+      ]
+    },
+    {
+      "title": "LingYu Releases More Real-World Robot Demonstrations",
+      "zhTitle": "LingYu 釋出更多真實世界機器人示範資料",
+      "topic": "Open robotics data",
+      "source": "LingYu Robotics",
+      "published": "2026-12-30",
+      "url": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-v110-47-tasks",
+      "paragraphs": [
+        [
+          [
+            "LingYu Robotics announced version 1.1.0 of its real-world robotics dataset, adding demonstrations of two-armed manipulation.",
+            "LingYu Robotics 宣布真實世界機器人資料集的 1.1.0 版，新增雙臂操作示範。"
+          ],
+          [
+            "The new release contains 53.05 hours of recordings across 2,683 episodes, covering 47 tasks and seven application scenarios.",
+            "新版本包含 53.05 小時的紀錄、2,683 個片段，涵蓋 47 項任務及七種應用情境。"
+          ],
+          [
+            "A human operator controlled the robot remotely while its observations and actions were recorded.",
+            "人類操作員遠端控制機器人，同時記錄其觀察與動作。"
+          ]
+        ],
+        [
+          [
+            "Examples include household organization and other sequences in which several steps must be completed in order.",
+            "例子包括居家整理及其他必須依序完成多個步驟的連續任務。"
+          ],
+          [
+            "Such longer demonstrations may help researchers study how a robot maintains a goal as its surroundings change.",
+            "這類較長的示範或許能協助研究人員探討機器人如何在環境變化時維持目標。"
+          ],
+          [
+            "The project also describes improvements intended to make preprocessing and temporal alignment more flexible.",
+            "該專案也描述了旨在讓前處理及時間對齊更加靈活的改進。"
+          ]
+        ],
+        [
+          [
+            "The dataset is useful as training material and as a starting point for reproducible research.",
+            "這份資料集可作為訓練材料，以及可重現研究的起點。"
+          ],
+          [
+            "Its release alone does not establish that a learned policy will succeed with unfamiliar objects, homes, or robot hardware.",
+            "資料集的發布本身無法證明學得的策略能在陌生物件、住家或機器人硬體上成功。"
+          ],
+          [
+            "Researchers still need independent evaluations, safety checks, and careful attention to the data's collection conditions.",
+            "研究人員仍需要獨立評估、安全檢查，並仔細注意資料蒐集的條件。"
+          ],
+          [
+            "Those tests can reveal which skills transfer beyond the examples and which ones depend on the original setup.",
+            "這些測試可以揭示哪些技能能夠應用於示範之外，以及哪些技能依賴原始設定。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "manipulation",
+          "n.",
+          "The controlled handling or movement of objects.",
+          "操作物件"
+        ],
+        [
+          "episodes",
+          "n.",
+          "Separate recorded sequences of activity.",
+          "紀錄片段"
+        ],
+        [
+          "remotely",
+          "adv.",
+          "From a distance using a connection.",
+          "遠端地"
+        ],
+        [
+          "temporal alignment",
+          "n. phrase",
+          "Matching events or data according to their timing.",
+          "時間對齊"
+        ],
+        [
+          "reproducible",
+          "adj.",
+          "Able to be repeated and checked by others.",
+          "可重現的"
+        ]
+      ]
+    },
+    {
+      "title": "A Challenge Explores Training Language Models Without Backpropagation",
+      "zhTitle": "挑戰賽探索不使用反向傳播的語言模型訓練",
+      "topic": "Model training",
+      "source": "FINAL-Bench and VIDRAFT",
+      "published": "2026-12-26",
+      "url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on",
+      "paragraphs": [
+        [
+          [
+            "FINAL-Bench and VIDRAFT describe a challenge in which participants submit datasets for training language models using an engine called EGNIUM.",
+            "FINAL-Bench 與 VIDRAFT 介紹一項挑戰賽，參與者提交資料集，使用名為 EGNIUM 的引擎訓練語言模型。"
+          ],
+          [
+            "The organizers say the engine runs on CPUs and uses a method that does not rely on backpropagation.",
+            "主辦者表示，這個引擎能在 CPU 上執行，並使用不依賴反向傳播的方法。"
+          ],
+          [
+            "Backpropagation is the common training process that sends error information backward through a network to adjust its weights.",
+            "反向傳播是常見的訓練過程，會將錯誤資訊向後傳遞到網路中，以調整其權重。"
+          ]
+        ],
+        [
+          [
+            "The challenge asks contributors to prepare data for one of many subject areas, then evaluates models trained on those submissions.",
+            "這項挑戰要求參與者為眾多領域之一準備資料，再評估根據這些提交內容訓練的模型。"
+          ],
+          [
+            "The idea could encourage experiments on training efficiency and on how dataset quality affects outcomes.",
+            "這個構想可能促進關於訓練效率以及資料集品質如何影響結果的實驗。"
+          ],
+          [
+            "It may also lower the hardware barrier for some researchers who want to study small language models.",
+            "它也可能降低部分希望研究小型語言模型的研究人員所面臨的硬體門檻。"
+          ]
+        ],
+        [
+          [
+            "The speed and performance comparisons in the announcement are organizer measurements under selected conditions.",
+            "公告中的速度與效能比較，是主辦者在特定條件下進行的測量。"
+          ],
+          [
+            "They do not establish that the method matches the quality or scale of modern frontier models.",
+            "這些比較無法證明該方法達到現代前沿模型的品質或規模。"
+          ],
+          [
+            "Independent replication and transparent details about model size, training data, and evaluation are needed to judge the broader claims.",
+            "要判斷更廣泛的主張，仍需要獨立重現，以及模型規模、訓練資料和評估方式的透明細節。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "datasets",
+          "n.",
+          "Collections of information prepared for analysis or training.",
+          "資料集"
+        ],
+        [
+          "backpropagation",
+          "n.",
+          "A method that sends errors backward to adjust model weights.",
+          "反向傳播"
+        ],
+        [
+          "contributors",
+          "n.",
+          "People who provide work or material to a project.",
+          "參與貢獻者"
+        ],
+        [
+          "barrier",
+          "n.",
+          "Something that makes progress or access more difficult.",
+          "門檻"
+        ],
+        [
+          "replication",
+          "n.",
+          "Repeating an investigation to check its findings.",
+          "重現研究"
+        ]
+      ]
+    }
+  ]
+}
