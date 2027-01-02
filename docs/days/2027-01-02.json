@@ -1,0 +1,433 @@
+{
+  "date": "2027-01-02",
+  "articles": [
+    {
+      "title": "Arcee Releases Two Open-Weight Base Models",
+      "zhTitle": "Arcee 發布兩個開放權重基礎模型",
+      "topic": "Open language models",
+      "source": "Arcee AI",
+      "published": "2027-01-01",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "paragraphs": [
+        [
+          [
+            "Arcee AI released Neo-Flash-Base and Neo-Lite-Base, two open-weight language models in its second generation of pretrained systems.",
+            "Arcee AI 發布 Neo-Flash-Base 與 Neo-Lite-Base，兩者都是其第二代預訓練系統中的開放權重語言模型。"
+          ],
+          [
+            "These are base models, which learn broad patterns from data before additional training for particular applications.",
+            "它們是基礎模型，會先從資料學習廣泛的模式，再針對特定應用進行額外訓練。"
+          ],
+          [
+            "The company also published details about the architecture and training process.",
+            "該公司也公布了架構與訓練過程的細節。"
+          ]
+        ],
+        [
+          [
+            "Neo-Flash has 426 billion total parameters, but it uses only a subset of them on each pass.",
+            "Neo-Flash 總共有 4,260 億個參數，但每次運算只會使用其中一部分。"
+          ],
+          [
+            "Its looped design repeats selected layers, so the amount of computation per token includes those repeated passes.",
+            "它的迴圈式設計會重複使用部分網路層，因此每個 token 的計算量也包含這些重複運算。"
+          ],
+          [
+            "Arcee reports training the model on 18 trillion tokens in about 19 days using 2,016 GPUs.",
+            "Arcee 報告指出，該模型使用 2,016 個 GPU，在約 19 天內以 18 兆個 token 進行訓練。"
+          ]
+        ],
+        [
+          [
+            "The approach gives researchers another way to study the relationship between model size, training resources, and coding performance.",
+            "這種方法讓研究人員多了一個途徑，研究模型大小、訓練資源與程式設計表現之間的關係。"
+          ],
+          [
+            "However, the comparisons in the announcement come from Arcee and depend on its selected evaluations.",
+            "不過，公告中的比較由 Arcee 提供，結果也取決於它選擇的評估。"
+          ],
+          [
+            "Open weights support independent testing, yet operating a model of this size still requires substantial hardware and careful safety evaluation.",
+            "開放權重有助於獨立測試，但執行如此大規模的模型仍需要大量硬體與仔細的安全評估。"
+          ],
+          [
+            "Practical performance will also depend on how developers adapt the base model.",
+            "實際表現也取決於開發者如何調整基礎模型。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "pretrained",
+          "adj.",
+          "Trained on broad data before being adapted for a particular task.",
+          "預先訓練的"
+        ],
+        [
+          "architecture",
+          "n.",
+          "The structure and organization of a technical system.",
+          "架構"
+        ],
+        [
+          "parameters",
+          "n.",
+          "Values learned by a model that shape its output.",
+          "參數"
+        ],
+        [
+          "subset",
+          "n.",
+          "A smaller group taken from a larger set.",
+          "子集"
+        ],
+        [
+          "substantial",
+          "adj.",
+          "Large enough to be important or noticeable.",
+          "大量的"
+        ]
+      ]
+    },
+    {
+      "title": "River Releases a Large Open-Weight Base Model",
+      "zhTitle": "River 釋出大型開放權重基礎模型",
+      "topic": "Open-weight models",
+      "source": "River AI",
+      "published": "2026-12-31",
+      "url": "https://river.ai/river-1-base",
+      "paragraphs": [
+        [
+          [
+            "River AI released River-1-Base, a pretrained language model with weights available for others to download.",
+            "River AI 釋出 River-1-Base，這是一個可供他人下載權重的預訓練語言模型。"
+          ],
+          [
+            "The company reports 2.66 trillion total parameters, with 52.8 billion active for each token processed.",
+            "該公司表示，模型總共有 2.66 兆個參數，每處理一個 token 時會啟用其中的 528 億個。"
+          ],
+          [
+            "This arrangement is called a mixture of experts, because only selected parts of the model are used for a given piece of input.",
+            "這種安排稱為專家混合架構，因為處理特定輸入時只會使用模型中選定的部分。"
+          ]
+        ],
+        [
+          [
+            "River says the model supports a context window of one million tokens and was trained on 15.42 trillion tokens.",
+            "River 表示，該模型支援一百萬個 token 的上下文視窗，並使用 15.42 兆個 token 訓練。"
+          ],
+          [
+            "It also reports strong results on its own comparisons of prediction loss, a measure of how well a model predicts held-out text.",
+            "它也報告指出，在自家對預測損失的比較中取得良好結果，這項指標衡量模型預測保留測試文字的能力。"
+          ],
+          [
+            "Access to the weights gives research teams an opportunity to study the design and adapt it to their own work.",
+            "開放取得權重讓研究團隊有機會研究這種設計，並將它調整到自己的工作。"
+          ]
+        ],
+        [
+          [
+            "However, this is a base model, which means it has not been specifically trained to act as a conversational assistant.",
+            "然而，這是一個基礎模型，代表它尚未接受專門作為對話助理的訓練。"
+          ],
+          [
+            "Its enormous size makes running and adapting it costly, and its custom license has conditions that users should review.",
+            "它龐大的規模使執行與調整的成本很高，而其客製授權條款包含使用者應先檢視的條件。"
+          ],
+          [
+            "The company’s efficiency claims and benchmark comparisons require independent testing across practical applications.",
+            "該公司的效率主張和基準比較仍需要透過不同實務應用的獨立測試來確認。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "active",
+          "adj.",
+          "In use for a particular calculation or step.",
+          "啟用的"
+        ],
+        [
+          "held-out",
+          "adj.",
+          "Kept separate from training for later testing.",
+          "保留供測試的"
+        ],
+        [
+          "mixture of experts",
+          "n. phrase",
+          "A model design that selects parts of a larger network for each input.",
+          "專家混合架構"
+        ],
+        [
+          "prediction loss",
+          "n. phrase",
+          "A score indicating how poorly a model predicts data.",
+          "預測損失"
+        ],
+        [
+          "custom license",
+          "n. phrase",
+          "A legal permission with terms written for a particular release.",
+          "客製授權條款"
+        ]
+      ]
+    },
+    {
+      "title": "AWS Tests Inference Settings on Customers’ Own Clusters",
+      "zhTitle": "AWS 在客戶自身叢集上測試 AI 推論設定",
+      "topic": "AI infrastructure",
+      "source": "Amazon Web Services",
+      "published": "2026-12-30",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "paragraphs": [
+        [
+          [
+            "AWS announced that SageMaker inference recommendations can now test language-model serving configurations on a customer’s HyperPod cluster.",
+            "AWS 宣布 SageMaker 推論建議功能現在可在客戶的 HyperPod 叢集上測試語言模型的服務設定。"
+          ],
+          [
+            "Serving means running a trained model so that an application can send requests and receive answers.",
+            "服務化指的是執行已訓練的模型，讓應用程式能傳送請求並接收答案。"
+          ],
+          [
+            "The choice of settings affects response time, throughput, and cost.",
+            "設定的選擇會影響回應時間、吞吐量與成本。"
+          ]
+        ],
+        [
+          [
+            "AWS says its recommendation job temporarily adds a node to the cluster and measures candidate setups against a specified workload.",
+            "AWS 表示，其建議工作會暫時在叢集中新增節點，並根據指定工作負載衡量候選設定。"
+          ],
+          [
+            "The job then returns ranked configurations and deployment files, while leaving the decision to deploy with the customer.",
+            "工作接著回傳排序後的設定與部署檔案，由客戶決定是否部署。"
+          ],
+          [
+            "For example, a team can choose to prioritize throughput or the time until a model begins responding.",
+            "例如，團隊可選擇優先考量吞吐量，或模型開始回應前所需的時間。"
+          ]
+        ],
+        [
+          [
+            "This could help engineers compare practical trade-offs using hardware and traffic that resemble their own environment.",
+            "這可以幫助工程師使用類似自身環境的硬體與流量，比較實務上的取捨。"
+          ],
+          [
+            "The published measurements are AWS examples, and results vary with the model, traffic pattern, and software version.",
+            "公布的數據是 AWS 的範例，結果會隨模型、流量模式與軟體版本而變化。"
+          ],
+          [
+            "Benchmarking also consumes resources and can incur costs, so teams should review quotas and repeat tests when conditions change.",
+            "基準測試也會消耗資源並可能產生費用，因此團隊應檢查配額，並在條件變化時重新測試。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "configurations",
+          "n.",
+          "Different arrangements of system settings.",
+          "設定組合"
+        ],
+        [
+          "throughput",
+          "n.",
+          "The amount of work completed within a period.",
+          "吞吐量"
+        ],
+        [
+          "workload",
+          "n.",
+          "The requests and tasks a system must handle.",
+          "工作負載"
+        ],
+        [
+          "prioritize",
+          "v.",
+          "To give one objective greater importance.",
+          "優先考量"
+        ],
+        [
+          "quotas",
+          "n.",
+          "Limits on the amount of a resource available.",
+          "配額"
+        ]
+      ]
+    },
+    {
+      "title": "A DuckDB Tutorial Combines SQL With Language-Model Analysis",
+      "zhTitle": "DuckDB 教學結合 SQL 與語言模型分析",
+      "topic": "Open data tools",
+      "source": "Pratik Patel, Hugging Face Community",
+      "published": "2026-12-31",
+      "url": "https://huggingface.co/blog/prpatel/calling-llms-from-duckdb-part-5s-pipeline-in-one-s",
+      "paragraphs": [
+        [
+          [
+            "A Hugging Face community tutorial shows how to call a language model from a DuckDB database query.",
+            "一篇 Hugging Face 社群教學展示如何在 DuckDB 資料庫查詢中呼叫語言模型。"
+          ],
+          [
+            "DuckDB is a database tool for analyzing tables, and the tutorial uses a community extension called Flock to connect it to a model provider.",
+            "DuckDB 是分析表格的資料庫工具，這篇教學使用名為 Flock 的社群擴充功能將它連接到模型供應商。"
+          ],
+          [
+            "The example begins with a large collection of product reviews and selects a smaller set of complaints for the model to analyze.",
+            "範例從大量商品評論開始，選出較少的一組抱怨內容供模型分析。"
+          ]
+        ],
+        [
+          [
+            "The model identifies themes or labels individual reviews, and SQL then counts those labels.",
+            "模型辨識主題或為個別評論加上標籤，接著由 SQL 計算這些標籤的數量。"
+          ],
+          [
+            "This combination lets a developer use a model for language understanding while keeping ordinary counting inside the database.",
+            "這種組合讓開發者使用模型理解語言，同時把一般計數工作留在資料庫中。"
+          ],
+          [
+            "The author says smaller batches avoided malformed labels in the example, while larger batches sometimes lost some results.",
+            "作者表示，在該範例中較小批次避免了格式錯誤的標籤，而較大的批次有時會遺失部分結果。"
+          ]
+        ],
+        [
+          [
+            "The demonstration is a technical walkthrough rather than evidence that every production pipeline will work reliably.",
+            "這項示範是一篇技術操作教學，無法證明每條正式環境的資料管線都能可靠運作。"
+          ],
+          [
+            "Exact SQL counts can still summarize incorrect model labels, so teams should inspect samples and test classification quality.",
+            "即使 SQL 計數精確，也可能統計到模型給出的錯誤標籤，因此團隊應檢查樣本並測試分類品質。"
+          ],
+          [
+            "Costs, access credentials, data privacy, and the choice of provider also matter when sending records to an external service.",
+            "將資料傳送到外部服務時，成本、存取憑證、資料隱私與供應商選擇也都很重要。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "query",
+          "n.",
+          "A request for information from a database.",
+          "資料庫查詢"
+        ],
+        [
+          "extension",
+          "n.",
+          "An additional component that adds features to software.",
+          "擴充功能"
+        ],
+        [
+          "themes",
+          "n.",
+          "Repeated subjects or ideas found across material.",
+          "主題"
+        ],
+        [
+          "batches",
+          "n.",
+          "Groups of items processed together.",
+          "批次"
+        ],
+        [
+          "classification",
+          "n.",
+          "The process of assigning items to categories.",
+          "分類"
+        ]
+      ]
+    },
+    {
+      "title": "Vernier Adds Local Detail to Weather Forecasts",
+      "zhTitle": "Vernier 為天氣預報增添在地細節",
+      "topic": "AI for weather",
+      "source": "Allen Institute for AI",
+      "published": "2026-12-07",
+      "url": "https://allenai.org/blog/weather-downscaling",
+      "paragraphs": [
+        [
+          [
+            "The Allen Institute for AI released Vernier, an open research model that adds local detail to existing weather forecasts.",
+            "Allen Institute for AI 發布 Vernier，這是一個開放研究模型，可為現有天氣預報增添在地細節。"
+          ],
+          [
+            "It takes forecasts from the U.S. National Oceanic and Atmospheric Administration and produces maps on a 100-meter grid.",
+            "它採用美國國家海洋暨大氣總署的預報，製作 100 公尺網格地圖。"
+          ],
+          [
+            "This process, called downscaling, estimates finer patterns from a broader prediction.",
+            "這個稱為降尺度的過程，會根據較廣泛的預測估計更細微的模式。"
+          ]
+        ],
+        [
+          [
+            "The model combines satellite-derived information about the land with observations from weather stations and a physics-based estimate.",
+            "此模型結合衛星取得的地表資訊、氣象站觀測資料，以及以物理為基礎的估計。"
+          ],
+          [
+            "Ai2 reports that, at stations and months held out from training, Vernier reduced near-surface wind errors by 59% in its evaluation.",
+            "Ai2 報告指出，在訓練時保留不用的氣象站與月份資料上，Vernier 在評估中將近地面風速誤差降低了 59%。"
+          ],
+          [
+            "It can also provide a range of possible outcomes, helping users consider uncertainty.",
+            "它也能提供一系列可能結果，協助使用者考量不確定性。"
+          ]
+        ],
+        [
+          [
+            "These findings apply to the tested region and conditions, and cannot guarantee accuracy for every location or storm.",
+            "這些發現適用於測試區域與條件，無法保證對每個地點或風暴都準確。"
+          ],
+          [
+            "Weather stations are unevenly distributed, so predictions between them still need scrutiny.",
+            "氣象站分布不均，因此站點之間的預測仍需審慎檢查。"
+          ],
+          [
+            "Ai2 has released the code and model weights, allowing other researchers to inspect and test the approach independently.",
+            "Ai2 已釋出程式碼與模型權重，讓其他研究人員能獨立檢查並測試這種方法。"
+          ],
+          [
+            "Independent checks remain important before forecasts guide critical decisions.",
+            "在預報用來指引重要決策之前，獨立檢查仍然重要。"
+          ]
+        ]
+      ],
+      "words": [
+        [
+          "downscaling",
+          "n.",
+          "Estimating fine local detail from a broader forecast.",
+          "降尺度"
+        ],
+        [
+          "grid",
+          "n.",
+          "A set of regularly spaced cells covering an area.",
+          "網格"
+        ],
+        [
+          "observations",
+          "n.",
+          "Measurements collected by watching or recording conditions.",
+          "觀測資料"
+        ],
+        [
+          "uncertainty",
+          "n.",
+          "The degree to which an outcome is not known.",
+          "不確定性"
+        ],
+        [
+          "scrutiny",
+          "n.",
+          "Careful and critical examination.",
+          "仔細檢查"
+        ]
+      ]
+    }
+  ]
+}
